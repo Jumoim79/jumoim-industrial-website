@@ -123,3 +123,13 @@
 - 首页「Selected work」展示前 3 个（随形水路镶件、铝合金 3D 打印支架、CNC 铝合金壳体）；业务页关联案例随 `related` 自动更新。
 
 > 同轮补充：随形水路业务页头图 services/conformal-cooling-main.webp 也换成业主那张实拍（透明示范镶件＋金属打印镶件，ssets/cases-src/conformal-cooling-hero-source.jpeg，640×480 → cover 1600×1100，2.5× 放大＋锐化，脚本 scripts/fix-images8.mjs）；全部图片缓存版本升至 ?v=9。
+
+## 第九轮：首页头图更换（2026-12 末）
+
+| 站点文件 | 新图 | 来源与处理 |
+| --- | --- | --- |
+| `public/images/home/hero-mold.webp`（首页 Hero 右侧主图 + 默认 og:image） | CNC 主轴精铣大型钢制模仁型腔（1200×1080 原图） | `D:\下载图片\c10417417ea70fb286…jpg`（按修改时间排序第 17 张）；cover 到 **1600×1200（4:3）**，饱和 0.95，1.33× 放大＋锐化，webp q80（154 KB）。原图副本存 `assets/home/hero-source.webp`，脚本 `scripts/hero-image.mjs`。 |
+
+缓存版本全部 `?v=9` → **`?v=10`**（`src/config/pages.ts`、`src/content/cases/registry.ts`、`src/app/[locale]/page.tsx`、`contact/page.tsx`）。
+
+同目录其它候选（未采用，可随时替换）：#5 明亮 CNC 车间全景（1080×810）、#18 三坐标测头对模架（1080×610）、#10 两瓣模具实拍（1000×722）、#9 两瓣模具（800×800）。

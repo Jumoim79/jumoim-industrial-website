@@ -22,7 +22,7 @@ export const caseRegistry: CaseRegistryItem[] = [
   {
     slug: "printed-conformal-cooling-insert",
     division: "conformalCooling",
-    cover: "/images/cases/printed-conformal-cooling-insert.webp?v=9",
+    cover: "/images/cases/printed-conformal-cooling-insert.webp?v=10",
     gallery: [],
     related: ["conformalCooling", "metal3d"],
     featured: true,
@@ -31,7 +31,7 @@ export const caseRegistry: CaseRegistryItem[] = [
   {
     slug: "aluminium-3d-printed-bracket",
     division: "metal3d",
-    cover: "/images/cases/aluminium-3d-printed-bracket.webp?v=9",
+    cover: "/images/cases/aluminium-3d-printed-bracket.webp?v=10",
     gallery: [],
     related: ["metal3d", "cnc"],
     featured: true,
@@ -40,7 +40,7 @@ export const caseRegistry: CaseRegistryItem[] = [
   {
     slug: "cnc-machined-aluminium-housing",
     division: "cnc",
-    cover: "/images/cases/cnc-machined-aluminium-housing.webp?v=9",
+    cover: "/images/cases/cnc-machined-aluminium-housing.webp?v=10",
     gallery: [],
     related: ["cnc", "quality"],
     featured: true,
@@ -49,7 +49,7 @@ export const caseRegistry: CaseRegistryItem[] = [
   {
     slug: "stamping-die-set",
     division: "metalMold",
-    cover: "/images/cases/stamping-die-set.webp?v=9",
+    cover: "/images/cases/stamping-die-set.webp?v=10",
     gallery: [],
     related: ["metalMold", "quality"],
     featured: false,
@@ -58,7 +58,7 @@ export const caseRegistry: CaseRegistryItem[] = [
   {
     slug: "mold-core-cnc-machining",
     division: "plasticMold",
-    cover: "/images/cases/mold-core-cnc-machining.webp?v=9",
+    cover: "/images/cases/mold-core-cnc-machining.webp?v=10",
     gallery: [],
     related: ["plasticMold", "cnc"],
     featured: false,
