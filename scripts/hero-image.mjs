@@ -20,8 +20,9 @@ function walk(d, a = []) {
 const files = walk(dir).filter((f) => statSync(f).size > 10000).sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs);
 const src = files[16];
 const m = await sharp(src).metadata();
+const ext = /\.png$/i.test(src) ? ".png" : /\.jpe?g$/i.test(src) ? ".jpg" : ".webp";
 mkdirSync(resolve(root, "assets/home"), { recursive: true });
-copyFileSync(src, resolve(root, "assets/home/hero-source" + /\.png$/i.test(src) ? ".png" : ".webp"));
+copyFileSync(src, resolve(root, "assets/home/hero-source" + ext));
 const w = 1600, h = 1200;
 const scale = Math.max(w / m.width, h / m.height);
 const target = resolve(root, "public/images/home/hero-mold.webp");
