@@ -1,42 +1,34 @@
 import Link from "next/link";
-import {useLocale} from "next-intl";
 
 
-export default function Footer(){
+export default function Footer({
+locale
+}:{
+locale:string
+}){
 
 
-const locale = useLocale();
+return(
 
-
-return (
-
-<footer className="site-footer">
+<footer>
 
 
 <div className="footer-container">
 
 
-<div className="footer-column">
-
+<div>
 
 <h3>
-
 JUMOIM
-
 </h3>
 
 
 <p>
+Precision Mold & Advanced Manufacturing Solutions
+</p>
 
-{
-locale==="zh"
-?
-"精密模具与先进制造解决方案，为全球工业客户提供高品质制造服务。"
-:
-"Precision mold and advanced manufacturing solutions for global industrial customers."
-
-}
-
+<p>
+Plastic Mold • Metal Tooling • CNC Machining
 </p>
 
 
@@ -44,127 +36,57 @@ locale==="zh"
 
 
 
-<div className="footer-column">
-
+<div>
 
 <h4>
-
-{
-locale==="zh"
-?
-"制造能力"
-:
-"Manufacturing"
-
-}
-
+Services
 </h4>
 
 
-
-<Link href={`/${locale}/capabilities`}>
-
-{
-locale==="zh"
-?
-"精密塑胶模具"
-:
-"Plastic Injection Mold"
-
-}
-
+<Link href={`/${locale}/injection-molding`}>
+Plastic Injection Mold
 </Link>
 
 
-<Link href={`/${locale}/capabilities`}>
-
-{
-locale==="zh"
-?
-"金属模具"
-:
-"Metal Mold"
-
-}
-
+<Link href={`/${locale}/metal-mold`}>
+Metal Stamping Mold
 </Link>
 
 
-
-<Link href={`/${locale}/cnc`}>
-
+<Link href={`/${locale}/cnc-machining`}>
 CNC Machining
-
 </Link>
 
 
-
-<Link href={`/${locale}/capabilities`}>
-
+<Link href={`/${locale}/metal-3d-printing`}>
 Metal 3D Printing
-
 </Link>
-
 
 
 </div>
 
 
 
-
-
-<div className="footer-column">
-
+<div>
 
 <h4>
-
-{
-locale==="zh"
-?
-"快速链接"
-:
-"Quick Links"
-
-}
-
+Company
 </h4>
 
 
-
-<Link href={`/${locale}`}>
-
-Home
-
-</Link>
-
-
-<Link href={`/${locale}/case-studies`}>
-
-Case Studies
-
+<Link href={`/${locale}/about`}>
+About
 </Link>
 
 
 <Link href={`/${locale}/quality-control`}>
-
 Quality
-
 </Link>
 
 
-<Link href={`/${locale}/blog`}>
-
-Blog
-
+<Link href={`/${locale}/case-studies`}>
+Case Studies
 </Link>
-
-
-<Link href={`/${locale}/rfq`}>
-
-Contact Us
-
-</Link>
-
 
 
 </div>
@@ -172,66 +94,22 @@ Contact Us
 
 
 
-
-
-<div className="footer-column">
-
+<div>
 
 <h4>
-
-{
-locale==="zh"
-?
-"联系我们"
-:
-"Contact"
-
-}
-
+Contact
 </h4>
 
 
-
 <p>
-
 Email:
-
-<br/>
-
-<a href="mailto:rfq@jumoim.com">
-
-rfq@jumoim.com
-
-</a>
-
+sales@jumoim.com
 </p>
 
 
-
 <p>
-
 WhatsApp:
-
-<br/>
-
-<a href="#">
-
-Contact Engineer
-
-</a>
-
-</p>
-
-
-
-<p>
-
-Response Time:
-
-<br/>
-
-Within 24 Hours
-
++86 xxx xxxx xxxx
 </p>
 
 
@@ -243,18 +121,16 @@ Within 24 Hours
 
 
 
-<div className="footer-bottom">
+<div className="copyright">
 
-
-© {new Date().getFullYear()} JUMOIM.
-All Rights Reserved.
-
+© 2026 JUMOIM Technology. All Rights Reserved.
 
 </div>
 
 
 </footer>
 
-);
+
+)
 
 }

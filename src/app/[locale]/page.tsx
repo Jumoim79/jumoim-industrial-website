@@ -1,107 +1,63 @@
 import Image from "next/image";
 import Link from "next/link";
-import {getTranslations} from "next-intl/server";
-
-
-export default async function HomePage(){
-
-const t = await getTranslations();
-
 
 
 const capabilities = [
+  {
+    title:"Precision Plastic Injection Mold",
+    text:
+    "High precision injection molds with advanced tooling technology and conformal cooling solutions.",
+    image:
+    "/images/home/plastic-mold-home.webp",
+    link:"/mold"
+  },
+
+  {
+    title:"Precision Metal Mold & Tooling",
+    text:
+    "Reliable stamping dies and metal tooling solutions for automotive, electronics and industrial applications.",
+    image:
+    "/images/home/metal-mold-home.webp",
+    link:"/mold"
+  },
+
+  {
+    title:"CNC Machining & Precision Parts",
+    text:
+    "High accuracy CNC machining and metal additive manufacturing for complex industrial components.",
+    image:
+    "/images/home/cnc-machining-home.webp",
+    link:"/cnc"
+  }
+
+];
+
+
+
+const advantages=[
 
 {
-title:
-"Precision Plastic Injection Mold",
-
-description:
-"High precision injection molds with advanced conformal cooling technology for improved cycle efficiency and part consistency.",
-
+title:"Conformal Cooling Technology",
+text:
+"Optimized cooling channel design improves cycle efficiency and part quality.",
 image:
-"/images/home/plastic-mold-home.webp",
-
-link:
-"/mold"
+"/images/home/conformal-cooling-home.webp"
 },
 
 
 {
-title:
-"Precision Metal Mold & Tooling",
-
-description:
-"Precision stamping molds and tooling solutions for demanding industrial applications.",
-
+title:"Engineering Quality Control",
+text:
+"Professional inspection processes ensure stable manufacturing performance.",
 image:
-"/images/home/metal-mold-home.webp",
-
-link:
-"/mold"
-},
-
-
-{
-title:
-"CNC Machining & Precision Parts",
-
-description:
-"High accuracy CNC machining for prototypes and production components.",
-
-image:
-"/images/home/cnc-machining-home.webp",
-
-link:
-"/cnc"
-},
-
-
-{
-title:
-"Metal 3D Printing",
-
-description:
-"Advanced metal additive manufacturing for complex industrial components.",
-
-image:
-"/images/home/metal-3d-printing-home.webp",
-
-link:
-"/cnc"
-},
-
-
-{
-title:
-"Conformal Cooling Technology",
-
-description:
-"Optimized cooling channels improve mold performance and reduce cycle time.",
-
-image:
-"/images/home/conformal-cooling-home.webp",
-
-link:
-"/mold"
-},
-
-
-{
-title:
-"Quality Control",
-
-description:
-"Professional inspection processes ensure stable manufacturing quality.",
-
-image:
-"/images/home/quality-control-home.webp",
-
-link:
-"/quality-control"
+"/images/home/quality-control-home.webp"
 }
 
 ];
 
+
+
+export default function HomePage(){
 
 
 return (
@@ -111,44 +67,85 @@ return (
 
 {/* HERO */}
 
-<section className="hero-section">
+<section className="relative min-h-[680px] flex items-center overflow-hidden">
 
 
-<div className="hero-content">
+<Image
+
+src="/images/home/hero-mold.webp"
+
+alt="JUMOIM precision mold manufacturing"
+
+fill
+
+priority
+
+className="object-cover"
+
+/>
 
 
-<h1>
+<div className="absolute inset-0 bg-slate-950/70"/>
 
-{t("Hero.title")}
+
+
+<div className="container relative z-10">
+
+
+<div className="max-w-3xl text-white">
+
+
+<h1 className="text-white">
+
+Precision Mold &
+
+<br/>
+
+Advanced Manufacturing
+
+<br/>
+
+Solutions
 
 </h1>
 
 
-<p>
 
-{t("Hero.description")}
+<p className="mt-8 text-lg text-slate-200 max-w-2xl">
+
+
+JUMOIM provides precision injection molds,
+metal tooling, CNC machining and advanced
+manufacturing solutions for global industrial customers.
+
 
 </p>
 
 
 
-<div className="hero-buttons">
+<div className="flex gap-5 mt-10">
 
 
 <Link
+
 href="/rfq"
-className="primary-button"
+
+className="btn-primary"
+
 >
 
-{t("Hero.button")}
+Request Engineering Quote
 
 </Link>
 
 
 
 <Link
+
 href="/capabilities"
-className="secondary-button"
+
+className="btn-secondary bg-white/10 text-white border-white/30"
+
 >
 
 Explore Capabilities
@@ -156,33 +153,14 @@ Explore Capabilities
 </Link>
 
 
-</div>
-
 
 </div>
 
 
-
-<div className="hero-image">
-
-
-<Image
-
-src="/images/home/hero-mold.webp"
-
-alt="JUMOIM precision injection mold manufacturing and advanced tooling"
-
-width={900}
-
-height={650}
-
-priority
-
-/>
+</div>
 
 
 </div>
-
 
 
 </section>
@@ -194,22 +172,26 @@ priority
 {/* CAPABILITIES */}
 
 
-<section className="capabilities-section">
+<section className="section">
 
 
-<div className="section-title">
+<div className="container">
+
+
+<div className="mb-16">
 
 
 <h2>
 
-{t("Home.services")}
+Core Manufacturing Capabilities
 
 </h2>
 
 
-<p>
+<p className="mt-4">
 
-Advanced manufacturing solutions for global industrial customers.
+Precision tooling and manufacturing solutions
+for demanding industrial applications.
 
 </p>
 
@@ -218,23 +200,131 @@ Advanced manufacturing solutions for global industrial customers.
 
 
 
+<div className="space-y-20">
 
 
-<div className="capability-grid">
+{capabilities.map((item,index)=>(
 
 
-{
+<div
 
-capabilities.map((item)=>(
+key={item.title}
+
+className={`grid md:grid-cols-2 gap-12 items-center ${
+index%2===1
+?
+"md:flex-row-reverse"
+:
+""
+}`}
+
+>
+
+
+<div className="image-card">
+
+
+<Image
+
+src={item.image}
+
+alt={item.title}
+
+width={900}
+
+height={600}
+
+className="w-full"
+
+/>
+
+
+</div>
+
+
+
+<div>
+
+
+<h3 className="text-3xl">
+
+{item.title}
+
+</h3>
+
+
+<p className="mt-5 text-lg">
+
+{item.text}
+
+</p>
+
 
 
 <Link
 
 href={item.link}
 
+className="inline-block mt-8 text-blue-600 font-semibold"
+
+>
+
+Learn More →
+
+</Link>
+
+
+</div>
+
+
+</div>
+
+
+))}
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+{/* ENGINEERING ADVANTAGE */}
+
+
+<section className="section bg-industrial">
+
+
+<div className="container">
+
+
+<h2>
+
+Engineering Technology & Quality
+
+</h2>
+
+
+
+<div className="grid md:grid-cols-2 gap-10 mt-12">
+
+
+{advantages.map(item=>(
+
+
+<div
+
 key={item.title}
 
-className="capability-card"
+className="card"
 
 >
 
@@ -243,20 +333,16 @@ className="capability-card"
 
 src={item.image}
 
-alt={`JUMOIM ${item.title} manufacturing solution`}
+alt={item.title}
 
-width={600}
+width={700}
 
-height={420}
+height={450}
 
 />
 
 
-
-<div className="card-content">
-
-
-<h3>
+<h3 className="mt-6">
 
 {item.title}
 
@@ -265,7 +351,7 @@ height={420}
 
 <p>
 
-{item.description}
+{item.text}
 
 </p>
 
@@ -273,19 +359,18 @@ height={420}
 </div>
 
 
-</Link>
+))}
 
 
-))
 
-
-}
+</div>
 
 
 </div>
 
 
 </section>
+
 
 
 
@@ -294,56 +379,48 @@ height={420}
 {/* CASES */}
 
 
-<section className="cases-section">
+<section className="section">
+
+
+<div className="container">
 
 
 <h2>
 
-{t("Home.cases")}
+Manufacturing Case Studies
 
 </h2>
 
 
-<div className="case-grid">
+
+<div className="grid md:grid-cols-3 gap-8 mt-12">
+
+
+{[1,2,3].map(i=>(
 
 
 <Image
 
-src="/images/home/case-01-home.webp"
+key={i}
 
-alt="JUMOIM precision mold manufacturing case study"
+src={`/images/home/case-0${i}-home.webp`}
 
-width={500}
+alt="JUMOIM manufacturing case"
 
-height={350}
+width={600}
 
-/>
+height={400}
 
-
-<Image
-
-src="/images/home/case-02-home.webp"
-
-alt="Manufacturing case"
-
-width={500}
-
-height={350}
+className="rounded-xl"
 
 />
 
 
-<Image
+))}
 
-src="/images/home/case-03-home.webp"
 
-alt="Precision manufacturing case"
 
-width={500}
-
-height={350}
-
-/>
+</div>
 
 
 </div>
@@ -355,41 +432,55 @@ height={350}
 
 
 
-{/* RFQ CTA */}
+
+{/* RFQ */}
 
 
-<section className="rfq-banner">
+<section className="section">
+
+
+<div className="container">
+
+
+<div className="rfq-box text-center">
 
 
 <h2>
 
-Ready for your next manufacturing project?
+Discuss Your Next Manufacturing Project
 
 </h2>
 
 
-<p>
+<p className="mt-5">
 
-Send your drawings and requirements. Our engineers will provide technical feedback.
+Send drawings and technical requirements
+to our engineering team.
 
 </p>
-
 
 
 <Link
 
 href="/rfq"
 
-className="primary-button"
+className="btn-primary mt-8"
 
 >
 
-Request Quote
+Contact Engineering Team
 
 </Link>
 
 
+</div>
+
+
+</div>
+
+
 </section>
+
 
 
 
@@ -397,5 +488,6 @@ Request Quote
 
 
 );
+
 
 }

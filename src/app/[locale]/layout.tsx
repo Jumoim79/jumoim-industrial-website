@@ -1,177 +1,148 @@
-import {NextIntlClientProvider} from "next-intl";
-import {notFound} from "next/navigation";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 
 
+
 const locales = [
   "en",
-  "zh"
+  "zh",
+  "de",
+  "fr",
+  "es",
+  "it",
+  "ja",
+  "ko"
 ];
 
 
 
-export async function generateStaticParams(){
+export const metadata: Metadata = {
 
-return locales.map((locale)=>({
-locale
-}));
 
-}
+  title: {
 
+    default:
+      "JUMOIM | Precision Mold & Advanced Manufacturing Solutions",
 
+    template:
+      "%s | JUMOIM"
 
-export async function generateMetadata({
-params
-}:{
-params:{
-locale:string
-}
-}){
+  },
 
 
-const isZh = params.locale === "zh";
+  description:
+    "JUMOIM provides precision injection molds, metal stamping molds, CNC machining and metal 3D printing solutions for global industrial customers.",
 
 
+  keywords:[
 
-return {
+    "precision mold manufacturer",
 
+    "plastic injection mold",
 
-title:
+    "metal stamping mold",
 
-isZh
+    "CNC machining",
 
-?
+    "metal 3D printing",
 
-"JUMOIM 精密模具与先进制造解决方案"
+    "conformal cooling mold",
 
-:
+    "precision manufacturing"
 
-"JUMOIM | Precision Mold & Advanced Manufacturing Solutions",
+  ],
 
 
 
-description:
+  authors:[
 
-isZh
+    {
+      name:"JUMOIM Technology"
+    }
 
-?
+  ],
 
-"JUMOIM 提供精密注塑模具、金属冲压模具、CNC精密加工及先进制造解决方案，服务全球工业客户。"
 
-:
 
-"JUMOIM provides precision injection molds, metal tooling, CNC machining and advanced manufacturing solutions for global industrial customers.",
+  creator:
+    "JUMOIM Technology",
 
 
 
-keywords:
+  openGraph:{
 
-isZh
 
-?
+    title:
+      "JUMOIM | Precision Mold Manufacturing Partner",
 
-[
-"精密模具",
-"注塑模具",
-"金属模具",
-"CNC加工",
-"先进制造"
-]
 
-:
+    description:
+      "Precision plastic molds, metal tooling, CNC machining and advanced manufacturing solutions.",
 
-[
-"precision mold",
-"injection mold",
-"metal tooling",
-"CNC machining",
-"advanced manufacturing"
-],
 
+    url:
+      "https://www.jumoim.com",
 
 
-openGraph:{
+    siteName:
+      "JUMOIM",
 
 
-title:
+    locale:
+      "en_US",
 
-isZh
 
-?
+    type:
+      "website"
 
-"JUMOIM 精密制造"
 
-:
+  },
 
-"JUMOIM Precision Manufacturing",
 
 
+  robots:{
 
-description:
 
-isZh
+    index:true,
 
-?
+    follow:true
 
-"Precision mold and advanced manufacturing solutions."
 
-:
-
-"Precision mold and advanced manufacturing solutions.",
-
-
-
-type:"website"
-
-
-
-},
-
-
-
-robots:{
-
-
-index:true,
-
-follow:true
-
-
-}
-
+  },
 
 
 };
 
 
-}
+
+export default function LocaleLayout({
+
+  children,
+
+  params,
+
+}: {
+
+  children: React.ReactNode;
+
+  params:{
+    locale:string;
+  };
+
+}) {
 
 
 
+const locale = params.locale;
 
 
-export default async function LocaleLayout({
 
-children,
+if(!locales.includes(locale)){
 
-params
-
-}:{
-
-children:React.ReactNode;
-
-params:{
-locale:string
-}
-
-}){
-
-
-if(!locales.includes(params.locale)){
-
-notFound();
+  notFound();
 
 }
 
@@ -179,25 +150,26 @@ notFound();
 
 return (
 
-<html lang={params.locale}>
+<html lang={locale}>
 
 
 <body>
 
 
-<NextIntlClientProvider>
+<Header locale={locale}/>
 
 
-<Header/>
 
+<main>
 
 {children}
 
+</main>
 
-<Footer/>
 
 
-</NextIntlClientProvider>
+<Footer locale={locale}/>
+
 
 
 </body>

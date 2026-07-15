@@ -1,66 +1,121 @@
 "use client";
 
+
 import Link from "next/link";
-import {useLocale} from "next-intl";
-import LanguageSwitcher from "./LanguageSwitcher";
+import Image from "next/image";
+import {useState} from "react";
 
 
-export default function Header(){
 
-const locale = useLocale();
-
-
-const navigation = [
+const languages=[
 
 {
-name:
-locale==="zh"
-?"首页"
-:"Home",
-href:`/${locale}`
+code:"en",
+name:"English"
 },
 
 {
-name:
-locale==="zh"
-?"制造能力"
-:"Capabilities",
-href:`/${locale}/capabilities`
+code:"zh",
+name:"中文"
 },
 
 {
-name:
-locale==="zh"
-?"案例"
-:"Case Studies",
-href:`/${locale}/case-studies`
+code:"de",
+name:"Deutsch"
 },
 
 {
-name:
-locale==="zh"
-?"质量控制"
-:"Quality",
-href:`/${locale}/quality-control`
+code:"fr",
+name:"Français"
 },
 
 {
-name:
-locale==="zh"
-?"博客"
-:"Blog",
-href:`/${locale}/blog`
+code:"ja",
+name:"日本語"
 },
+
+{
+code:"ko",
+name:"한국어"
+},
+
+{
+code:"es",
+name:"Español"
+},
+
+{
+code:"it",
+name:"Italiano"
+}
 
 ];
 
 
-return (
 
-<header className="site-header">
+export default function Header({
+
+locale
+
+}:{
+
+locale:string
+
+}){
+
+
+const [open,setOpen]=useState(false);
+
+
+const nav=[
+
+
+{
+name:locale==="zh"?"首页":"Home",
+url:`/${locale}`
+},
+
+
+{
+name:locale==="zh"?"能力":"Capabilities",
+url:`/${locale}/capabilities`
+},
+
+
+{
+name:locale==="zh"?"案例":"Case Studies",
+url:`/${locale}/case-studies`
+},
+
+
+{
+name:locale==="zh"?"质量":"Quality",
+url:`/${locale}/quality-control`
+},
+
+
+{
+name:locale==="zh"?"关于我们":"About",
+url:`/${locale}/about`
+},
+
+
+{
+name:locale==="zh"?"资讯":"Blog",
+url:`/${locale}/blog`
+}
+
+];
+
+
+
+return(
+
+<header className="header">
 
 
 <div className="header-container">
+
 
 
 <Link
@@ -68,23 +123,56 @@ href={`/${locale}`}
 className="logo"
 >
 
-JUMOIM
+
+<Image
+
+src="/logo.svg"
+
+width={180}
+
+height={50}
+
+alt="JUMOIM"
+
+priority
+
+/>
 
 </Link>
 
 
 
-<nav className="main-nav">
+
+<button
+
+className="mobile-menu"
+
+onClick={()=>setOpen(!open)}
+
+>
+
+☰
+
+</button>
+
+
+
+
+
+<nav className={open?"mobile-open":""}>
 
 
 {
-navigation.map((item)=>(
+
+nav.map(item=>(
 
 <Link
 
-key={item.href}
+key={item.url}
 
-href={item.href}
+href={item.url}
+
+onClick={()=>setOpen(false)}
 
 >
 
@@ -93,7 +181,62 @@ href={item.href}
 </Link>
 
 ))
+
 }
+
+
+</nav>
+
+
+
+
+
+<div className="header-right">
+
+
+
+<div className="language-dropdown">
+
+
+<select
+
+defaultValue={locale}
+
+onChange={(e)=>{
+
+window.location.href="/"+e.target.value
+
+}}
+
+>
+
+
+{
+
+languages.map(lang=>(
+
+<option
+
+key={lang.code}
+
+value={lang.code}
+
+>
+
+{lang.name}
+
+</option>
+
+))
+
+}
+
+
+</select>
+
+
+</div>
+
 
 
 
@@ -101,26 +244,17 @@ href={item.href}
 
 href={`/${locale}/rfq`}
 
-className="contact-btn"
+className="rfq-btn"
 
 >
 
-{
-locale==="zh"
-?
-"联系我们"
-:
-"Contact Us"
-}
+RFQ
 
 </Link>
 
 
 
-<LanguageSwitcher/>
-
-
-</nav>
+</div>
 
 
 
@@ -129,6 +263,7 @@ locale==="zh"
 
 </header>
 
-);
+
+)
 
 }

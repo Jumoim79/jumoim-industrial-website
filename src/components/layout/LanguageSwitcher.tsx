@@ -1,92 +1,35 @@
-"use client";
+import Link from "next/link";
 
 
-import {useLocale} from "next-intl";
-import {usePathname,useRouter} from "next/navigation";
+export default function LanguageSwitcher({
+locale
+}:{
+locale:string
+}){
 
 
-const languages=[
+return(
 
-{
-code:"en",
-name:"English"
-},
-
-{
-code:"zh",
-name:"中文"
-}
-
-];
+<div className="language">
 
 
-export default function LanguageSwitcher(){
+<Link href="/en">
+EN
+</Link>
 
 
-const locale=useLocale();
-
-const router=useRouter();
-
-const pathname=usePathname();
+<span>
+|
+</span>
 
 
-
-function changeLanguage(
-newLocale:string
-){
-
-const newPath =
-pathname.replace(
-`/${locale}`,
-`/${newLocale}`
-);
+<Link href="/zh">
+中文
+</Link>
 
 
-router.push(newPath);
+</div>
 
-
-}
-
-
-
-return (
-
-<select
-
-className="language-select"
-
-value={locale}
-
-onChange={(e)=>
-changeLanguage(e.target.value)
-}
-
->
-
-
-{
-languages.map(lang=>(
-
-<option
-
-key={lang.code}
-
-value={lang.code}
-
->
-
-{lang.name}
-
-</option>
-
-))
-
-}
-
-
-</select>
-
-);
-
+)
 
 }
