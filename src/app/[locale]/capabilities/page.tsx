@@ -1,25 +1,15 @@
-export default function Capabilities(){
+import type { Metadata } from "next";
+import { DetailPageView, detailMetadata } from "@/components/site/DetailPage";
+import { isLocale, type Locale } from "@/i18n/config";
 
-return (
+type Props = { params: { locale: string } };
 
-<main className="section">
+export function generateMetadata({ params }: Props): Metadata {
+  const locale: Locale = isLocale(params.locale) ? params.locale : "en";
+  return detailMetadata(locale, "capabilities");
+}
 
-<h1>
-Manufacturing Capabilities
-</h1>
-
-
-<p>
-
-Precision plastic injection molds,
-metal stamping molds,
-CNC machining and metal 3D printing solutions.
-
-</p>
-
-
-</main>
-
-);
-
+export default function Page({ params }: Props) {
+  const locale: Locale = isLocale(params.locale) ? params.locale : "en";
+  return <DetailPageView locale={locale} pageKey="capabilities" />;
 }

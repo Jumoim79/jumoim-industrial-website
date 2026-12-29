@@ -1,0 +1,95 @@
+import type { PageKey } from "@/lib/i18n";
+
+export type CaseDivision =
+  | "plasticMold"
+  | "conformalCooling"
+  | "metalMold"
+  | "cnc"
+  | "metal3d"
+  | "integrated";
+
+export type CaseRegistryItem = {
+  slug: string;
+  division: CaseDivision;
+  cover: string;
+  gallery: string[];
+  related: PageKey[];
+  featured: boolean;
+  order: number;
+};
+
+export const caseRegistry: CaseRegistryItem[] = [
+  {
+    slug: "conformal-cooling-insert",
+    division: "conformalCooling",
+    cover: "/images/cases/automotive_conformal_cooling_mold_case_study/hero.webp",
+    gallery: [
+      "/images/cases/automotive_conformal_cooling_mold_case_study/engineering.webp",
+      "/images/cases/automotive_conformal_cooling_mold_case_study/process.webp",
+      "/images/cases/automotive_conformal_cooling_mold_case_study/result.webp",
+      "/images/cases/automotive_conformal_cooling_mold_case_study/challenge.webp",
+    ],
+    related: ["conformalCooling", "plasticMold"],
+    featured: true,
+    order: 1,
+  },
+  {
+    slug: "multi-cavity-injection-mold",
+    division: "plasticMold",
+    cover: "/images/cases/case-01-cover.webp",
+    gallery: [],
+    related: ["plasticMold", "quality"],
+    featured: true,
+    order: 2,
+  },
+  {
+    slug: "progressive-stamping-die",
+    division: "metalMold",
+    cover: "/images/cases/case-02-cover.webp",
+    gallery: [],
+    related: ["metalMold", "cnc"],
+    featured: true,
+    order: 3,
+  },
+  {
+    slug: "five-axis-cnc-housing",
+    division: "cnc",
+    cover: "/images/cases/case-03-cover.webp",
+    gallery: [],
+    related: ["cnc", "quality"],
+    featured: false,
+    order: 4,
+  },
+  {
+    slug: "metal-printed-insert",
+    division: "metal3d",
+    cover: "/images/ai/case001_technical.webp",
+    gallery: ["/images/ai/case001_detail.webp", "/images/ai/case001_engineering.webp"],
+    related: ["metal3d", "conformalCooling"],
+    featured: false,
+    order: 5,
+  },
+  {
+    slug: "integrated-tooling-program",
+    division: "integrated",
+    cover: "/images/services/production-main.webp",
+    gallery: ["/images/factory/factory.webp"],
+    related: ["capabilities", "plasticMold", "metalMold"],
+    featured: false,
+    order: 6,
+  },
+];
+
+export const featuredCases = caseRegistry
+  .filter((item) => item.featured)
+  .sort((a, b) => a.order - b.order);
+
+export function getCase(slug: string): CaseRegistryItem | undefined {
+  return caseRegistry.find((item) => item.slug === slug);
+}
+
+export function casesForPage(key: PageKey) {
+  return caseRegistry
+    .filter((item) => item.related.includes(key))
+    .sort((a, b) => a.order - b.order);
+}

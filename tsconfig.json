@@ -37,6 +37,15 @@
     ".next/dev/types/**/*.ts"
   ],
   "exclude": [
-    "node_modules"
+       "node_modules",
+    "_quarantine",
+    "deploy",
+    "_archive",
+    "backup_files",
+    "backup_i18n_v2",
+    "backup_languages",
+    "backup_locale",
+    "backup_pages",
+    "backup_template_system"
   ]
 }

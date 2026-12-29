@@ -1,19 +1,15 @@
-export default function About(){
+import type { Metadata } from "next";
+import { DetailPageView, detailMetadata } from "@/components/site/DetailPage";
+import { isLocale, type Locale } from "@/i18n/config";
 
-return (
+type Props = { params: { locale: string } };
 
-<main>
+export function generateMetadata({ params }: Props): Metadata {
+  const locale: Locale = isLocale(params.locale) ? params.locale : "en";
+  return detailMetadata(locale, "about");
+}
 
-<h1>
-About JUMOIM
-</h1>
-
-<p>
-Precision mold manufacturing and advanced machining solutions.
-</p>
-
-</main>
-
-);
-
+export default function Page({ params }: Props) {
+  const locale: Locale = isLocale(params.locale) ? params.locale : "en";
+  return <DetailPageView locale={locale} pageKey="about" />;
 }

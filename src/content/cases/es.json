@@ -1,0 +1,94 @@
+{
+  "items": {
+    "conformal-cooling-insert": {
+      "title": "Inserto de refrigeración conforme para una carcasa de conector de automoción de pared gruesa",
+      "sector": "Automoción — carcasa de conector",
+      "summary": "Una carcasa de PA66-GF30 de pared gruesa refrigerada por dos circuitos rectos taladrados: ciclo de 38 s, rechupes visibles en la cara exterior y alabeo en la brida de 92 mm.",
+      "scope": "Sustituir el inserto de macho convencional por un inserto conforme impreso, manteniendo la base de molde existente y los componentes normalizados.",
+      "challenge": "El calor se concentraba en tres jefes y en la punta del macho. Los canales taladrados tenían que mantenerse lo bastante lejos de los jefes para conservar pared de acero suficiente, por lo que esas zonas se enfriaban las últimas. La pieza se expulsaba con el macho aún caliente y el alabeo se midió 24 h después del moldeo.",
+      "approach": "Un análisis térmico confirmó los tres jefes y la punta del macho como puntos calientes. El inserto de macho se rediseñó con un circuito conforme que sigue cada jefe a una distancia constante y rodea la punta del macho. El inserto se imprimió en acero para herramientas, se alivió de tensiones, se mecanizó de acabado y se ajustó en la base de molde sin cambios.",
+      "verification": "Prueba de caudal y presión del nuevo circuito, verificación del inserto por CMM, prueba con registro de temperatura de molde y de ciclo, y medición de la pieza 24 h después del moldeo.",
+      "outcome": "El tiempo de ciclo se redujo aproximadamente una quinta parte con la misma temperatura de pieza en la expulsión. Los rechupes de la cara exterior desaparecieron y el alabeo de la brida medido quedó dentro de la tolerancia del plano en las muestras inspeccionadas.",
+      "specs": [
+        "Base de molde y componentes normalizados: sin cambios",
+        "Inserto impreso en acero para herramientas, aliviado de tensiones y acabado de forma convencional",
+        "Clase de efecto: tiempo de ciclo −20 %, alabeo dentro de la tolerancia del plano"
+      ]
+    },
+    "multi-cavity-injection-mold": {
+      "title": "Molde de cámara caliente de ocho cavidades para una carcasa de diagnóstico",
+      "sector": "Médico y diagnóstico — carcasa de consumible",
+      "summary": "Un molde de ocho cavidades con cierre por válvula de aguja para una carcasa de diagnóstico con una cara de estanqueidad que debía permanecer plana y un plano de partición que debía permanecer sin rebaba.",
+      "scope": "Nuevo molde de cámara caliente de ocho cavidades, con válvula de aguja, con una ventana de proceso documentada y un informe dimensional por cada cavidad.",
+      "challenge": "La cara de estanqueidad tenía un requisito de planitud de 0.05 mm con condición de ausencia de rebaba en el plano de partición. La prensa disponible limitaba la huella del molde y las posiciones de las entradas debían mantener el vestigio de la entrada lejos de una superficie visible.",
+      "approach": "El DFM detectó tres puntos: falta de ángulo de desmoldeo en una pared interior, una línea de soldadura que cruzaba la zona de estanqueidad y una posición de entrada que dejaría vestigio en una cara estética. La pieza y la distribución de entradas se ajustaron con el cliente. El molde se construyó con insertos de cavidad en acero templado para trabajo en caliente, geometría de partición cortada por hilo, venteo fino y válvulas de aguja secuenciales.",
+      "verification": "Dos rondas de prueba con un estudio de la ventana de proceso sobre temperatura de masa fundida, temperatura de molde y presión de mantenimiento. Se midieron doce características críticas en cinco piezas por cavidad; la planitud y la rebaba se comprobaron en todas las cavidades.",
+      "outcome": "La ventana de proceso se documentó y la pieza se aprobó tras la segunda prueba. El molde se envía con una hoja de ajuste y un informe de inspección que hacen referencia a la misma numeración de cavidades que utiliza la prensa del cliente.",
+      "specs": [
+        "8 cavidades, cierre secuencial por válvula de aguja, cámara caliente",
+        "Insertos de cavidad en acero templado para trabajo en caliente, partición cortada por hilo",
+        "12 características críticas informadas para cada una de las 8 cavidades"
+      ]
+    },
+    "progressive-stamping-die": {
+      "title": "Troquel progresivo para un blindaje de conector de acero inoxidable de 0.4 mm",
+      "sector": "Electricidad — blindaje de conector",
+      "summary": "Un blindaje de acero inoxidable con cuatro pliegues sobre una tira de 8 mm: la altura de rebaba, el ángulo de plegado y una cara visible sin marcas debían mantenerse desde la primera carrera.",
+      "scope": "Nuevo troquel progresivo, desde el desarrollo de la tira hasta la aprobación de la primera pieza, con una lista de piezas de desgaste para el mantenimiento en la prensa del propio cliente.",
+      "challenge": "Tira de acero inoxidable de 0.4 mm con cuatro pliegues, dos de ellos con un radio ajustado, un límite de rebaba y una cara estética que no podía mostrar marcas de avance ni de la tirante. El recuperado elástico debía compensarse en las estaciones, no corregirse por ensayo y error.",
+      "approach": "La tira se desarrolló en ocho estaciones con un concepto de tirante que mantiene el avance en la cara no visible. El plegado se dividió en estaciones escalonadas con compensación del recuperado elástico; los punzones y los insertos se fabricaron en acero rápido de metalurgia de polvos, y el conjunto del troquel se construyó en torno a los datos de prensa del cliente.",
+      "verification": "Primera pieza medida frente al plano, altura de rebaba comprobada en diez piezas, ángulos de plegado medidos en los dos pliegues críticos y una prueba de 2.000 carreras con fotografías de la tira.",
+      "outcome": "Fue necesario un ajuste de estación tras las primeras carreras; después el troquel realizó las 2.000 carreras de prueba completas sin reafilado y se envió con las primeras piezas y una lista de piezas de desgaste.",
+      "specs": [
+        "Tira de acero inoxidable de 0.4 mm, 8 estaciones, tirante en la cara no visible",
+        "Altura de rebaba y ángulo de plegado informados en las primeras piezas",
+        "Punzones e insertos de acero rápido de metalurgia de polvos (PM)"
+      ]
+    },
+    "five-axis-cnc-housing": {
+      "title": "Carcasa de colector mecanizada en cinco ejes con catorce canales taladrados transversalmente",
+      "sector": "Equipos industriales — fluidos",
+      "summary": "Una carcasa de colector en 6061-T6 con canales internos que se cruzan, un requisito de posición verdadera en el patrón de puertos y una cara de estanqueidad que debía soportar presión.",
+      "scope": "Mecanizado de 1 a 25 piezas desde bloque, con informe CMM y prueba de estanqueidad en cada pieza.",
+      "challenge": "Cavidades profundas con una relación profundidad-anchura de 5:1, catorce canales que se cruzan y que requerían desbarbado, un requisito de posición verdadera en el patrón de puertos y una cara de estanqueidad con 0.02 mm de planitud. El tamaño del lote no justificaba utillajes de sujeción dedicados.",
+      "approach": "El plan de proceso utilizó dos amarres en una máquina de cinco ejes: un utillaje en cola de milano que da acceso a cinco caras y, después, una operación interior para las características de estanqueidad. Los canales que se cruzan se desbarbaron con herramientas de gran alcance y se comprobaron con boroscopio antes de la segunda operación.",
+      "verification": "Informe CMM del patrón de puertos, las profundidades de las cavidades y las caras de estanqueidad; rugosidad comprobada en la cara de estanqueidad; prueba de estanqueidad a 6 bar durante tres minutos en cada pieza.",
+      "outcome": "La primera pieza se aprobó tras una corrección de la rutina de desbarbado. El plan de dos amarres eliminó un tercer amarre y el lote se envió con un informe CMM por pieza y un certificado de material.",
+      "specs": [
+        "Bloque de 6061-T6, dos amarres en mecanizado de cinco ejes",
+        "Patrón de puertos y cara de estanqueidad informados por CMM",
+        "Prueba de estanqueidad 6 bar / 3 min en cada pieza"
+      ]
+    },
+    "metal-printed-insert": {
+      "title": "Inserto de macho impreso en metal para un macho estrecho entre nervios profundos",
+      "sector": "Electrónica de consumo — marco estructural",
+      "summary": "Un macho de 3.2 mm de ancho entre cuatro nervios profundos no podía refrigerarse mediante taladrado. Imprimir el inserto permitió que los canales discurrieran cerca de la superficie de la cavidad y siguieran los nervios.",
+      "scope": "Inserto de macho impreso en un molde híbrido: geometría de refrigeración impresa, base de molde convencional y componentes normalizados.",
+      "challenge": "El macho tenía 3.2 mm de ancho y 28 mm de altura, con nervios en ambos lados. Un deflector convencional dejaba las raíces de los nervios demasiado calientes, lo que provocaba adherencia en la expulsión, mientras que taladrar más cerca de la superficie habría dejado demasiado poco acero en el macho.",
+      "approach": "Se trazaron dos canales conformes paralelos a lo largo de la altura de los nervios, mantenidos a una distancia constante de la superficie de la cavidad y con una pared definida entre ellos. El inserto se imprimió en acero para herramientas 1.2709, se alivió de tensiones y se mecanizó de acabado para ajustarse a la base de molde existente.",
+      "verification": "Prueba de presión de ambos circuitos, comprobación por sección del primer inserto para documentar el espesor de pared, verificación de la geometría del inserto por CMM y comparación de la prueba frente al ciclo anterior.",
+      "outcome": "Se resolvió la adherencia en las raíces de los nervios y la clase de ciclo mejoró aproximadamente una cuarta parte. El informe de sección documentó el espesor de pared conseguido entre canal y cavidad, que el cliente archivó con la documentación del utillaje.",
+      "specs": [
+        "Machos de 3.2 mm de ancho, 28 mm de altura, nervios en ambos lados",
+        "Dos canales conformes paralelos que siguen la altura de los nervios",
+        "Acero para herramientas 1.2709, aliviado de tensiones y acabado de forma convencional"
+      ]
+    },
+    "integrated-tooling-program": {
+      "title": "Programa integrado de utillaje: molde, inserto impreso, insertos de repuesto y utillaje de prueba",
+      "sector": "Automoción e industria — programa de varias piezas",
+      "summary": "Un programa que combina un molde de cuatro cavidades, un inserto de refrigeración impreso, insertos de repuesto mecanizados y un utillaje de prueba, todo necesario la misma semana dentro de una ventana de prensa fija.",
+      "scope": "Producción coordinada de utillaje y componentes bajo un único número de trabajo y un único conjunto documental.",
+      "challenge": "La ventana de prensa del cliente estaba fijada y no podía moverse. El utillaje, el inserto impreso, los insertos de repuesto y el utillaje de prueba debían llegar juntos, y el equipo de validación del cliente exigía la documentación en su propio formato.",
+      "approach": "Una sola hoja de ruta para todo el programa. Los insertos impresos se planificaron antes de la base de molde para que no estuvieran en el camino crítico; los insertos de repuesto se mecanizaron con el mismo esquema de datums; el utillaje de prueba se modeló a partir de los mismos datos 3D. Informes de estado semanales con fotografías mantuvieron informados a los ingenieros del cliente.",
+      "verification": "Informes de inspección por pieza, una prueba para cada cavidad y puntos de aprobación acordados de antemano: DFM, diseño, primera pieza y fotografías del envío.",
+      "outcome": "Todos los elementos llegaron a prueba la misma semana y se cumplió la ventana de prensa. El cliente recibió un único paquete documental que hace referencia a un solo número de trabajo.",
+      "specs": [
+        "Molde de 4 cavidades, inserto de refrigeración impreso, 2 insertos de repuesto mecanizados, 1 utillaje de prueba",
+        "Esquema de datums común a todos los componentes",
+        "Un número de trabajo, un conjunto documental, informes de estado semanales"
+      ]
+    }
+  }
+}

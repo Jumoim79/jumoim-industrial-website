@@ -1,0 +1,924 @@
+{
+  "meta": {
+    "pages": {
+      "home": {
+        "title": "Precisiespuitgietmatrijzen, stansmatrijzen & precisieonderdelen | JUMOIM",
+        "description": "JUMOIM bouwt precisiespuitgietmatrijzen met conformale koeling, stansmatrijzen, CNC-bewerkte onderdelen en metaal 3D-geprinte componenten voor industriële OEM's in Europa en Noord-Amerika."
+      },
+      "plasticMold": {
+        "title": "Precisiespuitgietmatrijzen | JUMOIM",
+        "description": "Ontwerp en bouw van spuitgietmatrijzen: meervoudige matrijzen, hotrunner, 2K en strakke scheidingsvlakken met DFM-beoordeling, eigen inzetstukken met conformale koeling, gedocumenteerde beproeving en maatrapportage."
+      },
+      "conformalCooling": {
+        "title": "Matrijzen met conformale koeling | JUMOIM",
+        "description": "Inzetstukken en kernen met geprinte koelkanalen die de geometrie van het onderdeel volgen — kortere cycli, minder vervorming en minder inzakkingen. Ontworpen, geprint en afgewerkt in eigen huis."
+      },
+      "metalMold": {
+        "title": "Precisiestansmatrijzen | JUMOIM",
+        "description": "Volgmatrijzen, samengestelde matrijzen en transferstansen voor plaatwerk: knippen, omvormen, buigen en afsnijden, met strooklayout, matrijsontwerp, beproeving en onderdeelinspectie."
+      },
+      "cnc": {
+        "title": "CNC-bewerking van precisieonderdelen in metaal en kunststof | JUMOIM",
+        "description": "3-, 4- en 5-assig CNC-frezen en -draaien voor nauwkeurige behuizingen, inzetstukken, platen en prototypes in aluminium, roestvast staal, gereedschapsstaal, koperlegeringen en technische kunststoffen."
+      },
+      "metal3d": {
+        "title": "Metaal 3D-printen (LPBF) | JUMOIM",
+        "description": "Laser powder bed fusion voor inzetstukken met conformale koeling, lichtgewicht structuren en functionele metalen onderdelen, met spanningsarm gloeien, verspanen, polijsten en inspectie in eigen huis."
+      },
+      "capabilities": {
+        "title": "Productiemogelijkheden | JUMOIM",
+        "description": "Zo werkt JUMOIM: CNC-frezen, EDM, draadvonken, slijpen, metaal 3D-printen, polijsten, montage en meettechniek — plus de bestandsformaten, documentatie en projectaanpak die wij gebruiken."
+      },
+      "quality": {
+        "title": "Kwaliteitsborging & inspectie | JUMOIM",
+        "description": "Kwaliteit wordt in de DFM-fase gepland en vóór verzending aangetoond: inkomende controle, tussentijdse inspectie, CMM- en optische meting, beproevingsvalidatie en volledige documentatie per order."
+      },
+      "about": {
+        "title": "Over JUMOIM | Partner voor precisiegereedschap en productie",
+        "description": "JUMOIM is een in China gevestigde partner voor precisiegereedschap en productie voor industriële OEM's in Europa en Noord-Amerika, met Engelstalige technische communicatie van DFM tot levering."
+      },
+      "cases": {
+        "title": "Technische toepassingsvoorbeelden | JUMOIM",
+        "description": "Zes toepassingsvoorbeelden laten zien hoe JUMOIM spuitgietmatrijzen, conformale koeling, stansmatrijzen, CNC-bewerking en metaal 3D-printen aanpakt — methode, parameters en resultaat."
+      },
+      "contact": {
+        "title": "Technische offerte aanvragen | JUMOIM",
+        "description": "Stuur uw tekeningen, materiaal, aantallen en tolerantie-eisen. JUMOIM antwoordt met een maakbaarheidsbeoordeling en een offerte — per e-mail of WhatsApp, behandeld door een engineer."
+      }
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "capabilities": "Productiemogelijkheden",
+    "quality": "Kwaliteit",
+    "cases": "Toepassingsvoorbeelden",
+    "company": "Bedrijf",
+    "plasticMold": "Precisiespuitgietmatrijs",
+    "conformalCooling": "Matrijs met conformale koeling",
+    "metalMold": "Precisiestansmatrijs",
+    "cnc": "CNC-bewerking",
+    "metal3d": "Metaal 3D-printen",
+    "allCapabilities": "Productiemogelijkheden",
+    "about": "Over JUMOIM",
+    "contact": "Contact & aanvraag",
+    "quote": "Offerte aanvragen",
+    "menu": "Menu"
+  },
+  "common": {
+    "home": "Home",
+    "explore": "Verkennen",
+    "learnMore": "Meer informatie",
+    "requestQuote": "Technische offerte aanvragen",
+    "whatsapp": "WhatsApp met een engineer",
+    "emailUs": "E-mail naar engineering",
+    "viewAllCases": "Alle toepassingsvoorbeelden bekijken",
+    "readStudy": "Lees het voorbeeld",
+    "breadcrumb": "Kruimelpad",
+    "skip": "Naar de hoofdinhoud",
+    "responseNote": "Eerste technische reactie binnen één werkdag (ma–za, UTC+8).",
+    "relatedPages": "Bijbehorende mogelijkheden",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "close": "Sluiten",
+    "language": "Taal",
+    "switchLanguage": "Taal wijzigen",
+    "confidential": "Tekeningen blijven vertrouwelijk. NDA mogelijk voordat u bestanden deelt.",
+    "formatsLabel": "Bestanden waarmee wij werken"
+  },
+  "divisions": {
+    "plasticMold": {
+      "name": "Precisiespuitgietmatrijs",
+      "summary": "Spuitgietmatrijzen worden bij ons ontworpen, verspaand, ingepast en beproefd — van een enkelvoudige matrijs als overbruggingsgereedschap tot een meervoudige hotrunnermatrijs voor serieproductie.",
+      "points": ["Meervoudige matrijzen & familiematrijzen", "Hotrunner- & 2K-systemen", "Strakke scheidingsvlakken en braambeheersing"]
+    },
+    "conformalCooling": {
+      "name": "Matrijs met conformale koeling",
+      "summary": "Geprinte koelkanalen die de geometrie van het onderdeel volgen in plaats van rechte geboorde lijnen — de kern van onze matrijzentechnologie.",
+      "points": ["Geprinte inzetstukken en kernen", "Analyse van cyclustijd en vervorming", "Hybride gereedschap: conventioneel en geprint"]
+    },
+    "metalMold": {
+      "name": "Precisiestansmatrijs",
+      "summary": "Volgmatrijzen, samengestelde matrijzen en transferstansen voor plaatwerk, van strooklayout tot de vrijgave van het eerste onderdeel.",
+      "points": ["Volg- & samengestelde matrijzen", "Knippen, omvormen, buigen, afsnijden", "Matrijsonderhoud en reserveonderdelen"]
+    },
+    "parts": {
+      "name": "Productie van precisieonderdelen",
+      "summary": "Twee complementaire routes voor metalen onderdelen: verspanende CNC-bewerking en additief metaal 3D-printen — vaak gecombineerd in één component.",
+      "points": ["3- / 4- / 5-assig CNC", "Metaal 3D-printen (LPBF)", "Prototypes en kleine series"]
+    },
+    "cnc": {
+      "name": "CNC-bewerking",
+      "summary": "Gefreesde en gedraaide onderdelen in aluminium, roestvast staal, gereedschapsstaal, koperlegeringen en technische kunststoffen, nauwkeurig en gedocumenteerd.",
+      "points": ["5-assig simultaan frezen", "Precisiedraaien & draai-frezen", "Coördinatie van oppervlaktebehandeling"]
+    },
+    "metal3d": {
+      "name": "Metaal 3D-printen",
+      "summary": "Laser powder bed fusion voor inzetstukken met conformale koeling, complexe geometrieën en functionele metalen onderdelen, afgewerkt op onze eigen machines.",
+      "points": ["Inzetstukken met conformale koeling", "Topologie-geoptimaliseerde onderdelen", "Spanningsarm gloeien, verspanen & polijsten"]
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Precisiegereedschap & geavanceerde productie",
+      "title": "Matrijzen, stansmatrijzen en precisieonderdelen — gemaakt volgens uw tekeningen.",
+      "lead": "JUMOIM is een in China gevestigde productiepartner voor industriële OEM's in Europa en Noord-Amerika. Wij bouwen precisiespuitgietmatrijzen — met conformale koeling als kerntechnologie —, stansmatrijzen, CNC-bewerkte onderdelen en metaal 3D-geprinte componenten, met Engelstalige technische ondersteuning van DFM tot verzending.",
+      "bullets": [
+        "DFM-beoordeling van uw STEP- en 2D-tekeningen voordat wij offreren",
+        "Inzetstukken met conformale koeling, in eigen huis geprint en afgewerkt",
+        "Eén projectengineer die verantwoordelijk is van start tot levering"
+      ],
+      "imageAlt": "Inzetstuk van een precisiespuitgietmatrijs op een machinetafel"
+    },
+    "statLabels": [
+      "Precisietolerantie op kritische passingen, bevestigd op uw tekening",
+      "Doel voor de eerste technische reactie op uw aanvraag",
+      "Kernactiviteiten: kunststofmatrijzen, stansmatrijzen, precisieonderdelen",
+      "Aandeel kritische maten dat vóór verzending wordt gemeten en gerapporteerd"
+    ],
+    "capabilities": {
+      "eyebrow": "01 — Kerncapaciteiten",
+      "title": "Drie productieonderdelen, één engineeringteam",
+      "lead": "Elk project begint met een maakbaarheidsbeoordeling, niet met een prijslijst. Kies het onderdeel dat uw component nodig heeft — of stuur de tekening en wij zeggen u welke route het meest economisch is."
+    },
+    "process": {
+      "eyebrow": "02 — Zo werken wij",
+      "title": "Van tekening tot levering in zes beheerste stappen",
+      "lead": "U weet altijd in welke stap uw project zich bevindt, wie eraan werkt en welk document als volgende komt.",
+      "steps": [
+        { "title": "Beoordeling van tekening en eisen", "text": "Wij lezen uw 3D- en 2D-bestanden, aantallen, materiaal en normen en zetten elk open punt schriftelijk op een rij." },
+        { "title": "DFM & offerte", "text": "Een maakbaarheidsrapport met risico's en alternatieven, plus een gespecificeerde offerte — geen enkele totaalprijs." },
+        { "title": "Ontwerp van matrijs of proces", "text": "Matrijs- of stansontwerp, strooklayout, koelconcept en bewerkingsplan, ter goedkeuring aangeboden voordat er staal wordt gesneden." },
+        { "title": "Precisieproductie", "text": "CNC-frezen, EDM, draadvonken, slijpen en metaal 3D-printen in eigen huis, met tussentijdse controles bij elke bewerking." },
+        { "title": "Inspectie & beproeving", "text": "CMM- en optische meting, beproeving met parameterlog, correcties tot het onderdeel aan de tekening voldoet." },
+        { "title": "Levering & documentatie", "text": "Matrijstekeningen, materiaalcertificaten, inspectierapport, onderdelenlijst en paklijst — exportklaar." }
+      ]
+    },
+    "advantages": {
+      "eyebrow": "03 — Waarom JUMOIM",
+      "title": "Engineeringdiscipline die u kunt controleren",
+      "lead": "Wij concurreren niet met slogans. Dit zijn de werkwijzen die een Chinese matrijzenbouwer controleerbaar maken voor inkoop en engineering in Europa en Noord-Amerika.",
+      "items": [
+        { "title": "Eén engineer, één aanspreekpunt", "text": "Eén vaste projectengineer is van DFM tot verzending verantwoordelijk voor uw order en antwoordt in het Engels — zonder overdracht aan verkoop." },
+        { "title": "Conformale koeling in eigen huis", "text": "Wij ontwerpen, printen en bewerken geprinte inzetstukken zelf, zodat de techniek wordt ingezet waar die rendeert en niet standaard wordt verkocht." },
+        { "title": "Beslissingen gedocumenteerd", "text": "DFM-bevindingen, ontwerpwijzigingen, beproevingsparameters en inspectieresultaten worden vastgelegd en met u gedeeld." },
+        { "title": "Gebouwd voor export", "text": "Incoterms, verpakking, etikettering en documentatie worden voorbereid op de eisen van douane en vervoerders in de EU en Noord-Amerika." }
+      ]
+    },
+    "industries": {
+      "eyebrow": "04 — Sectoren",
+      "title": "Waar onze matrijzen en onderdelen draaien",
+      "items": [
+        { "title": "Automotive", "text": "Interieurafwerking, onderdelen onder de motorkap, elektronica-behuizingen, structurele beugels — inclusief ondersteuning van Tier-1-programma's." },
+        { "title": "Medisch & diagnostiek", "text": "Verbruiksartikelen, diagnostiekbehuizingen, fluidische onderdelen en precisiegereedschap met gedocumenteerde validatie." },
+        { "title": "Consumentenelektronica", "text": "Behuizingen, connectoren en houders voor precisieoptiek waarbij zichtbare fouten niet toelaatbaar zijn." },
+        { "title": "Industriële apparatuur", "text": "Behuizingen, tandwielen, afdichtingen, manifolds en automatiseringsonderdelen, gemaakt volgens tekening of hersteld uit versleten gereedschap." },
+        { "title": "Verpakking", "text": "Doppen, sluitingen, dunwandige containers en matrijzen met veel holtes, gebouwd op cyclusstabiliteit." },
+        { "title": "Energie & elektrotechniek", "text": "Isolatoren, busbar-onderdelen, connectoren en warmtemanagementcomponenten in technische kunststoffen en koperlegeringen." }
+      ]
+    },
+    "cases": {
+      "eyebrow": "05 — Geselecteerd werk",
+      "title": "Technische toepassingsvoorbeelden",
+      "lead": "Hoe wij echte technische vraagstukken per proces aanpakken: de beperking, de beslissing, de verificatie, het resultaat."
+    },
+    "quality": {
+      "eyebrow": "06 — Kwaliteit",
+      "title": "Gemeten, gedocumenteerd, traceerbaar",
+      "lead": "Kwaliteit wordt in de DFM-fase ontworpen en vóór verzending aangetoond. Elke order krijgt een documentatiepakket, ook als u daar niet om vraagt.",
+      "points": [
+        "Inkomende controle van staal, inzetstukken en standaardonderdelen tegen het certificaat",
+        "Tussentijdse inspectie na elke kritische bewerking, vastgelegd op de routekaart",
+        "CMM-, optische en oppervlaktemeting van elk kritisch kenmerk",
+        "Beproeving en validatie van het eerste onderdeel met parameterlog en monsterrapport"
+      ],
+      "cta": "Bekijk hoe wij inspecteren"
+    },
+    "cta": {
+      "eyebrow": "Start een project",
+      "title": "Heeft u een tekening? Vraag eerst een technische beoordeling.",
+      "lead": "Stuur uw bestanden, materiaal, aantal en tolerantie. U krijgt een maakbaarheidsoordeel en een gespecificeerde offerte — geen automatisch gegenereerde prijs."
+    }
+  },
+  "pages": {
+    "plasticMold": {
+      "hero": {
+        "eyebrow": "Precisiespuitgietmatrijs",
+        "title": "Spuitgietmatrijzen die betrouwbaar en maatvast produceren.",
+        "lead": "Van een enkelvoudige matrijs als overbruggingsgereedschap tot een meervoudige hotrunnermatrijs voor serieproductie: wij ontwerpen, verspanen, passen in, vonken, beproeven en documenteren het gereedschap voordat het ons huis verlaat."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Een matrijs is een productiemiddel, geen verspaningsorder",
+          "body": [
+            "Voordat er staal wordt gesneden beoordelen wij uw onderdeel op lossingshoek, wanddikte, krimp, aanspuitpositie, uitstoot en staalveilige toleranties — en leggen de bevindingen samen met de offerte schriftelijk vast.",
+            "Verspanen, EDM, draadvonken, slijpen, inpassen en beproeven gebeuren onder één dak, zodat verantwoordelijkheid niet tussen onderaannemers verdwijnt. Wanneer een inzetstuk baat heeft bij conformale koeling, printen wij het in eigen huis en werken het conventioneel af."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Matrijstypen die wij bouwen",
+          "items": [
+            { "title": "Meervoudige seriematrijzen", "text": "Uitgebalanceerde loperlayouts met geschikte staalsoorten voor lange series en stabiele onderdeelkwaliteit." },
+            { "title": "Hotrunner- & 2K-systemen", "text": "Hot-tip- en valve-gatesystemen, tweecomponenten- en overmouldingconfiguraties met een warmtehuishouding die al in de ontwerpfase wordt gepland." },
+            { "title": "Nauwkeurige precisieonderdelen", "text": "Matrijzen voor medische, elektronische en optische componenten waarbij vlakheid, maatnauwkeurigheid en braam op het scheidingsvlak bepalend zijn." },
+            { "title": "Prototype- & overbruggingsgereedschap", "text": "Snel en economisch gereedschap voor functionele validatie, voordat u in productiestaal investeert." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typische mogelijkheden",
+          "note": "De waarden worden in de offerte aan uw tekening getoetst — wij offreren nooit een tolerantie die wij niet kunnen meten.",
+          "rows": [
+            { "k": "Matrijsformaat", "v": "Gepland op perskracht en onderdeelformaat" },
+            { "k": "Aantal holtes", "v": "Van enkelvoudige matrijs tot meervoudige en familiematrijzen" },
+            { "k": "Tolerantie op kritische passingen", "v": "Klasse ±0.01 mm, per tekening bevestigd" },
+            { "k": "Oppervlaktekwaliteit", "v": "Gepolijst, gestructureerd (VDI / SPI) of volgens specificatie" },
+            { "k": "Lopersystemen", "v": "Koudkanaal, hotrunner, valve gate, 2K" },
+            { "k": "Staalsoorten", "v": "P20 · 718H · NAK80 · S136 · H13 en equivalenten" },
+            { "k": "Beproeving", "v": "T1-monster, maatrapport en parameterlog vóór verzending" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Zo verloopt het project",
+          "items": [
+            { "title": "Beoordeling van tekening en eisen", "text": "Uw 3D-/2D-bestanden, het kunststof, aantallen en normen worden gecontroleerd en open vragen worden schriftelijk gesteld." },
+            { "title": "DFM & offerte", "text": "Maakbaarheidsrapport met risicopunten, voorstel voor aanspuiting en koeling, en een gespecificeerde offerte." },
+            { "title": "Matrijsontwerp & goedkeuring", "text": "Volledig 3D-matrijsontwerp met scheiding, uitstoot, koeling, ontluchting en staalveilige toleranties, ter goedkeuring aangeboden." },
+            { "title": "Verspanen, EDM & montage", "text": "Kern en holte in eigen huis verspaand en afgewerkt; inzetstukken worden geprint waar conformale koeling rendeert." },
+            { "title": "Beproeving & afstelling", "text": "T1-proef, meting van monsters en afstelling van parameters tot het onderdeel aan de tekening voldoet." },
+            { "title": "Documentatie & verzending", "text": "Matrijstekeningen, beproevingsrapport, maatrapport, onderdelenlijst en paklijst." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Kunststoffen en materialen die wij verwerken",
+          "items": [
+            { "title": "Technische kunststoffen", "items": ["ABS / PC-ABS", "PA6 en PA66 (glasvezelversterkt)", "POM", "PBT / PET", "PP / PE"] },
+            { "title": "Hoogwaardige kunststoffen", "items": ["PEEK / PEI", "PPS", "LCP", "TPU / TPE", "PA met vlamvertragers"] },
+            { "title": "Meercomponentig", "items": ["Hard-zacht 2K-combinaties", "Inzetstukken omspuiten", "Metaal-om-kunststof overmoulding"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Controle vóór verzending",
+          "items": [
+            "Staal- en warmtebehandelingscertificaten van de staalfabrikant of de harterij",
+            "Volledig maatrapport uit CMM- en optische meting op kritische kenmerken",
+            "T1-monsterrun met parameterlog en monsterfoto's",
+            "Druk- en lektest van de koelcircuits",
+            "Functiecontrole van sluiten, uitstoten en vergrendeling"
+          ],
+          "note": "Kwaliteitsdocumentatie wordt per order uitgegeven. Als uw programma een specifieke certificering vereist, vermeld die dan in de aanvraag en wij bevestigen de scope in de offerte."
+        },
+        {
+          "type": "checklist",
+          "title": "Typische toepassingen",
+          "items": [
+            "Interieur- en motorruimteonderdelen in de automotive sector",
+            "Medische verbruiksartikelen en behuizingen voor diagnostiek",
+            "Behuizingen en connectoren voor consumentenelektronica",
+            "Dopjes, sluitingen en dunwandige containers voor verpakking",
+            "Industriële ventielen, afdichtingen en pomponderdelen"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Veelgestelde vragen",
+          "items": [
+            { "q": "Ontwerpen jullie de matrijs, of bouwen jullie volgens ons matrijsontwerp?", "a": "Beide. Wij kunnen uit uw vrijgegeven 3D-onderdeel de matrijs ontwerpen of volgens uw volledige matrijsontwerp produceren — in beide gevallen ontvangt u een maakbaarheidsbeoordeling terug." },
+            { "q": "Hoe worden onze tekeningen beschermd?", "a": "Projectbestanden staan in mappen met toegangsbeheer, worden uitsluitend voor uw project gebruikt en nooit aan derden verstrekt. Op verzoek ondertekenen wij een NDA voordat wij gegevens ontvangen." },
+            { "q": "Ondersteunen jullie de matrijs ook als die in Europa staat?", "a": "Ja. Het gereedschap wordt geleverd met een onderdelenlijst en onderhoudsrichtlijnen; bij storingen ondersteunen wij op afstand via video of e-mail. Ondersteuning ter plaatse wordt per project afgesproken." }
+          ]
+        }
+      ]
+    },
+    "conformalCooling": {
+      "hero": {
+        "eyebrow": "Kerntechnologie",
+        "title": "Conformale koeling: de kanalen volgen de warmte.",
+        "lead": "Geboorde koelkanalen lopen altijd recht. Geprinte kanalen liggen waar de warmte ontstaat — rond kernen, onder hotspots en in diepe ribben — zodat het onderdeel gelijkmatig afkoelt en de cyclus korter wordt."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Waarom dit de economie van een matrijs verandert",
+          "body": [
+            "Conventionele koeling wordt beperkt door recht boren: elk kanaal houdt afstand tot het holte-oppervlak, hotspots koelen het laatst af en het onderdeel wordt uitgestoten terwijl het nog krimpt. Het gevolg zijn langere cycli, vervorming, inzakkingen en restspanning.",
+            "Een conformaal kanaal houdt vrijwel constante afstand tot de holtewand. De matrijs koelt gelijkmatig, de cyclus is vaak duidelijk korter en de maatstabiliteit van het onderdeel verbetert. In veel projecten verdienen de meerkosten van het geprinte inzetstuk zich via de cyclustijd al in de eerste serie terug."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Drie manieren waarop wij het inzetten",
+          "items": [
+            { "title": "Geprinte conformale inzetstukken", "text": "Het kern- of holteinzetstuk wordt opgebouwd met laser powder bed fusion met geïntegreerd koelcircuit — de sterkste optie voor hete kernen en diepe geometrieën." },
+            { "title": "Hybride gereedschap", "text": "Geprinte inzetstukken gecombineerd met een conventioneel verspaand matrijsframe en standaardonderdelen: conformale koeling waar het rendeert, bewezen standaarddelen overal elders." },
+            { "title": "Herontworpen conventionele koeling", "text": "Als printen niet gerechtvaardigd is, optimaliseren wij schotten, bubblers, conformale hulzen en warmtebuizen en tonen wij u de thermische vergelijking voordat u beslist." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Zo verloopt een project voor conformale koeling",
+          "items": [
+            { "title": "Thermische beoordeling", "text": "Wij bekijken wanddiktes, hotspots en de door u gemelde koelingsgerelateerde fouten en schatten de winst in cyclustijd in." },
+            { "title": "Koelontwerp", "text": "De kanaalligging volgt het holte-oppervlak met een gedefinieerde afstand en een minimale wanddikte tussen circuits, gecontroleerd op printbaarheid." },
+            { "title": "Printen", "text": "Het inzetstuk wordt in het passende gereedschapsstaal geprint, spanningsarm gegloeid en gecontroleerd op dichtheid en doorstroming van de interne kanalen." },
+            { "title": "Afwerken", "text": "Het geprinte inzetstuk wordt verspaand, geslepen, ingepast en gepolijst volgens dezelfde norm als een conventioneel inzetstuk." },
+            { "title": "Beproeving & validatie", "text": "Doorstroming en druk worden getest, daarna worden T1-monsters en cyclusgegevens samen met u met de doelwaarden vergeleken." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Ontwerpregels waarmee wij werken",
+          "note": "De definitieve waarden worden per project vastgelegd in de ontwerpbeoordeling van de koeling.",
+          "rows": [
+            { "k": "Kanaalpositie", "v": "Volgt het holte-oppervlak op gelijkmatige afstand waar de geometrie dit toestaat" },
+            { "k": "Minimale wand tussen kanalen", "v": "Per materiaal en druk vastgelegd, vóór het printen gecontroleerd" },
+            { "k": "Kanaaldoorsnede", "v": "Ronde of vrije doorsnede, gekozen op doorstroming en printbaarheid" },
+            { "k": "Circuitopbouw", "v": "Serie-, parallel- of conformaal schottenconcept, uitgebalanceerd op gelijkmatige stroming" },
+            { "k": "Materialen", "v": "Voor powder bed fusion geschikte gereedschapsstalen, afgestemd op kunststof, druk en volume" },
+            { "k": "Verificatie", "v": "Doorstromings- en druktest, meting van het onderdeel, cyclusvergelijking met conventionele koeling" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Wat u ontvangt",
+          "items": [
+            "Vergelijking van koelconcepten: conventioneel versus conformaal, met het verwachte effect",
+            "Tekening van de kanaalligging en controle op printbaarheid",
+            "Print- en nabehandelingsrapportage van het inzetstuk",
+            "Rapport van de doorstromings- en druktest",
+            "Beproevingsrapport met cyclustijd en resultaten van de onderdeelmeting"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Waar conformale koeling het meest rendeert",
+          "items": [
+            "Dikwandige onderdelen met inzakkingen en interne holtes",
+            "Diepe kernen, hoge ribben en smalle kernen die moeilijk te koelen zijn",
+            "Onderdelen met strenge eisen aan vlakheid en vervorming",
+            "Grote series waarbij enkele seconden cyclustijd tellen",
+            "Technische kunststoffen die voor constante eigenschappen een gelijkmatige matrijstemperatuur nodig hebben"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Veelgestelde vragen",
+          "items": [
+            { "q": "Wanneer is conformale koeling niet de moeite waard?", "a": "Bij dunwandige, eenvoudige onderdelen, bij gereedschap zonder hotspots of bij zeer kleine aantallen. Wij zeggen het u en stellen in plaats daarvan de goedkopere conventionele oplossing voor." },
+            { "q": "Zijn geprinte inzetstukken minder duurzaam dan gefreesde?", "a": "Een geprint inzetstuk wordt spanningsarm gegloeid, verspaand en gepolijst zoals elk ander inzetstuk. In veeleisende toepassingen kan de levensduur korter zijn dan die van gesmeed staal; wij adviseren het daarom waar de koelingswinst zwaarder weegt en kiezen het materiaal daarbij passend." },
+            { "q": "Kunnen jullie conformale koeling in een bestaande matrijs inbouwen?", "a": "Vaak wel. Als de matrijsconstructie een geprint inzetstuk in plaats van de conventionele kern toelaat, beoordelen wij eerst het bestaande gereedschap en offreren wij de ombouw." }
+          ]
+        }
+      ]
+    },
+    "metalMold": {
+      "hero": {
+        "eyebrow": "Precisiestansmatrijs",
+        "title": "Stansmatrijzen die gedurende de hele serie maatvast blijven.",
+        "lead": "Volgmatrijzen, samengestelde matrijzen en transferstansen voor plaatwerk: wij beginnen bij de strooklayout en eindigen met een eerste onderdeel dat uw maatrapport doorstaat."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Werktuigkunde vóór matrijzenbouw",
+          "body": [
+            "Een stansvraagstuk wordt meestal in de strooklayout beslist: materiaalbenutting, volgorde, stationindeling en de krachten die de pers bereiken. Wij ontwikkelen eerst de layout en controleren de omvormbaarheid, en bouwen daaromheen de matrijs.",
+            "Inzetstukken, stempels, matrijsplaten en componenten worden in eigen huis verspaand, gehard, draadvonkend bewerkt en gemonteerd — de matrijs die wij leveren, is de matrijs die wij hebben beproefd."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Matrijstypen die wij bouwen",
+          "items": [
+            { "title": "Volgmatrijzen", "text": "Meerstationsmatrijzen voor knippen, ponsen, omvormen, buigen en afsnijden, met een gedefinieerde volgorde en een uitgelegde dragerstrook." },
+            { "title": "Samengestelde matrijzen", "text": "Knippen en omvormen in één slag — wanneer vlakheid, rondloop en braamhoogte bij ronde of symmetrische onderdelen bepalend zijn." },
+            { "title": "Omvorm- & buigmatrijzen", "text": "Sequentieel buigen, dieptrekken en nastanpen met compensatie van terugvering die al in de eerste layout wordt gepland." },
+            { "title": "Matrijsonderhoud & reservedelen", "text": "Vervangingsstempels, inzetstukken, veren en slijtdelen voor bestaande matrijzen — gemaakt op basis van uw versleten monster of tekening." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typische mogelijkheden",
+          "note": "De definitieve waarden worden per project vastgelegd na beoordeling van uw tekening en persgegevens.",
+          "rows": [
+            { "k": "Materiaal", "v": "Koudgewalst, verzinkt en roestvast plaatstaal, koper- en aluminiumlegeringen" },
+            { "k": "Plaatdikte", "v": "Van dun plaatwerk tot omvormen van zwaardere diktes, per onderdeel bevestigd" },
+            { "k": "Matrijsformaat", "v": "Gepland op perskracht en tafelformaat" },
+            { "k": "Stations", "v": "Van één station tot meerstations volgopstellingen" },
+            { "k": "Matrijsstaal", "v": "D2, SKD11, Cr12MoV, DC53 en poedermetallurgische soorten waar slijtage dat vraagt" },
+            { "k": "Beproeving", "v": "Eerste onderdeel met maatrapport en strookfoto's vóór verzending" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Zo verloopt het project",
+          "items": [
+            { "title": "Beoordeling van onderdeel & proces", "text": "Wij lezen de onderdeeltekening en persgegevens, controleren de maakbaarheid en stellen een procesplan voor." },
+            { "title": "Strooklayout & DFM", "text": "Materiaalbenutting, volgorde, stationindeling en krachtenbalans, met opgesomde risicopunten." },
+            { "title": "Matrijsontwerp & goedkeuring", "text": "Volledig 3D-matrijsontwerp: stempels, strippers, inzetstukken, geleiding, uitstoot en sensoren, ter goedkeuring aangeboden." },
+            { "title": "Verspanen & montage", "text": "CNC, EDM, draadvonken, slijpen en warmtebehandeling met tussentijdse controles op kritische passingen." },
+            { "title": "Beproeving & vrijgave eerste onderdeel", "text": "Proef in de pers, meting van het eerste onderdeel, bijstelling en vrijgave vóór verzending." },
+            { "title": "Documentatie & levering", "text": "Matrijstekeningen, onderdelenlijst, beproevingsrapport, slijtdelenlijst en paklijst." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Controle vóór verzending",
+          "items": [
+            "Maatrapport van het eerste onderdeel tegen de tekening",
+            "Braamhoogte, vlakheid en buighoek op kritische kenmerken gecontroleerd",
+            "Certificaten van matrijsstaal en warmtebehandeling",
+            "Functiecontrole van stripper, uitstoter, sensoren en veiligheidscomponenten",
+            "Slijtdelenlijst met aanbevolen reservedelen"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Typische toepassingen",
+          "items": [
+            "Beugels, klemmen en structurele plaatwerkonderdelen in de automotive sector",
+            "Elektrische contacten, busbars en afschermplaten voor connectoren",
+            "Behuizingen, deksels en chassisdelen",
+            "Plaatwerkcomponenten voor medische apparatuur",
+            "Onderdelen voor huishoudelijke apparatuur en klimaattechniek"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Veelgestelde vragen",
+          "items": [
+            { "q": "Hebben jullie onze persgegevens nodig?", "a": "Ja, bij voorkeur: perskracht, tafelformaat, slag, inbouwhoogte en aanvoerrichting. Daarmee ontwerpen wij de matrijs voor uw pers, in plaats van uw pers aan onze matrijs aan te passen." },
+            { "q": "Kunnen jullie een bestaande matrijs namaken?", "a": "Ja — op basis van tekeningen, foto's en opmetingen van de matrijs, of van versleten monsters. Slijtdelen en reserveonderdelen zijn voor ons routinewerk." },
+            { "q": "Hoe verloopt de beproeving als jullie in het buitenland zitten?", "a": "Wij beproeven in eigen huis, sturen u het eerste onderdeel, meetwaarden, strookfoto's en een video van de run, en u geeft vrij vóór verzending." }
+          ]
+        }
+      ]
+    },
+    "cnc": {
+      "hero": {
+        "eyebrow": "Productie van precisieonderdelen",
+        "title": "CNC-bewerking voor onderdelen die de eerste keer moeten passen.",
+        "lead": "3-, 4- en 5-assig frezen en precisiedraaien voor behuizingen, inzetstukken, platen, manifolds en prototypes — in metaal en technische kunststoffen, met een meetrapport in plaats van een belofte."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Verspanen dat wordt gepland, niet geïmproviseerd",
+          "body": [
+            "Elke order begint met een procesplan: hoe het onderdeel wordt opgespannen, welke kenmerken in welke bewerking worden verspaand, waar het nulpunt ligt en welke tolerantie de inspanning werkelijk rechtvaardigt. Die planning houdt de kosten laag zonder de functie in gevaar te brengen.",
+            "Wij verspanen matrijsinzetstukken en stansmatrijzen in hetzelfde bedrijf, waardoor voor onderdelen van klanten dezelfde spanmiddelen, gereedschappen en inspectiegewoonten gelden als voor ons eigen gereedschap."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Processen",
+          "items": [
+            { "title": "3- / 4- / 5-assig frezen", "text": "Prismatische onderdelen, pockets, vrije vlakken en kenmerken over meerdere zijden, met simultaan 5-assige mogelijkheden voor complexe geometrieën." },
+            { "title": "Precisiedraaien & draai-frezen", "text": "Assen, bussen, fittingen en schroefdraadonderdelen, met frezen en boren in dezelfde opspanning waar dat de nauwkeurigheid ten goede komt." },
+            { "title": "EDM & draadvonken", "text": "Diepe ribben, scherpe binnenhoeken en geharde inzetstukken — bewerkingen die frezen niet bereikt." },
+            { "title": "Oppervlaktebehandeling", "text": "Slijpen, leppen, polijsten, anodiseren, bekleden en passiveren, gecoördineerd met gekwalificeerde toeleveranciers." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typische mogelijkheden",
+          "note": "De waarden worden per tekening en materiaal in de offerte bevestigd.",
+          "rows": [
+            { "k": "Tolerantie", "v": "Klasse ±0.01 mm op kritische kenmerken, per tekening bevestigd" },
+            { "k": "Oppervlakteruwheid", "v": "Desgewenst tot spiegelgepolijste oppervlakken" },
+            { "k": "Minimale seriegrootte", "v": "Eén onderdeel — prototypes zijn bij ons routinewerk" },
+            { "k": "Maximaal onderdeelformaat", "v": "Gepland op machinebereik en onderdeelgeometrie" },
+            { "k": "Materialen", "v": "Aluminium, roestvast staal, gereedschaps- en gelegeerd staal, koper en messing, titanium, POM, PEEK, PTFE, PPS" },
+            { "k": "Inspectie", "v": "CMM-, optische en oppervlaktemeting met maatrapport" }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Materialen die wij verspanen",
+          "items": [
+            { "title": "Aluminium", "items": ["6061-T6", "7075-T6", "5083", "2024"] },
+            { "title": "Staal", "items": ["1045 / C45", "4140", "P20", "718H", "S136", "H13", "17-4PH", "316L roestvast staal"] },
+            { "title": "Koperlegeringen", "items": ["Koper C11000", "Messing C36000", "Berylliumkoper op aanvraag"] },
+            { "title": "Technische kunststoffen", "items": ["POM", "PA6 / PA66", "PEEK", "PTFE", "PPS", "PEI (Ultem)"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Documentatie bij elke partij",
+          "items": [
+            "Maatrapport voor de kritische kenmerken die op uw tekening staan",
+            "Materiaalcertificaat van de staalfabrikant of voorraadleverancier",
+            "Registratie van oppervlaktebehandeling en hardheid waar van toepassing",
+            "Foto's van de afgewerkte onderdelen en de verpakking",
+            "Partijtracering op ordernummer"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Typische toepassingen",
+          "items": [
+            "Verspaande behuizingen, deksels en beugels",
+            "Matrijsinzetstukken, kernen en matrijscomponenten",
+            "Manifolds, blokken en fluidische onderdelen",
+            "Assen, bussen en precisiefittingen",
+            "Functionele prototypes vóór de matrijzenbouw"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Veelgestelde vragen",
+          "items": [
+            { "q": "Kunnen jullie uitsluitend op basis van een 3D-model verspanen?", "a": "Ja. Stuur STEP of IGES met een notitie over welke kenmerken kritisch zijn; als een tolerantie niet is gespecificeerd, passen wij algemene tolerantienormen toe en laten wij u weten welke wij aanhouden." },
+            { "q": "Behandelen jullie ook kleine series en prototypes?", "a": "Ja, losse onderdelen en kleine series zijn routine. Bij grotere aantallen adviseren wij of verspanen, printen of een matrijs de betere route is." },
+            { "q": "Kunnen jullie een versleten of gebroken onderdeel namaken?", "a": "Ja. Stuur het onderdeel of een puntenwolk/scan en wij bouwen het model opnieuw op, stemmen de tekening met u af en verspanen het vervangende onderdeel." }
+          ]
+        }
+      ]
+    },
+    "metal3d": {
+      "hero": {
+        "eyebrow": "Productie van precisieonderdelen",
+        "title": "Metaal 3D-printen voor geometrieën die verspanen niet bereikt.",
+        "lead": "Laser powder bed fusion van gereedschapsstaal, roestvast staal en speciale legeringen — vooral voor inzetstukken met conformale koeling, maar ook voor lichtgewicht structuren en moeilijk te maken functionele onderdelen."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Printen is een proces, geen knop",
+          "body": [
+            "Een geprint onderdeel is zo goed als de buildvoorbereiding en de nabehandeling. Oriëntatie, ondersteuningsstrategie, krimpencompensatie en spanningsarm gloeien worden vóór de build vastgelegd; verspanen, slijpen en polijsten worden samen met de print gepland.",
+            "Wij printen in eigen huis — daardoor worden het koelontwerp van uw matrijsinzetstuk en de wijze van produceren door hetzelfde engineeringteam beslist."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Wat wij printen",
+          "items": [
+            { "title": "Inzetstukken & kernen met conformale koeling", "text": "De toepassing die het snelst rendeert: in het inzetstuk geïntegreerde koelcircuits, geprint in gereedschapsstaal en conventioneel afgewerkt." },
+            { "title": "Lichtgewicht & topologie-geoptimaliseerde onderdelen", "text": "Raster- en holle structuren die massa en traagheid verminderen en de stijfheid behouden waar het krachtpad die nodig heeft." },
+            { "title": "Geconsolideerde samenstellingen", "text": "Meerdere verspaande onderdelen samengevoegd tot één geprint onderdeel — minder verbindingen, minder bevestigingsmiddelen, minder faalpunten." },
+            { "title": "Niet meer leverbare & moeilijk te verkrijgen onderdelen", "text": "Vervangingsonderdelen waarvoor tekeningen en gereedschap niet meer bestaan, opnieuw opgebouwd uit het versleten monster." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typische mogelijkheden",
+          "note": "Legering, buildvolume en haalbare tolerantie worden per project bevestigd.",
+          "rows": [
+            { "k": "Proces", "v": "Laser powder bed fusion (LPBF / DMLS)" },
+            { "k": "Materialen", "v": "Gereedschapsstaal 1.2709 / MS1, roestvast staal 316L en 17-4PH, AlSi10Mg, Ti6Al4V, CoCr en meer op aanvraag" },
+            { "k": "Typische nauwkeurigheid", "v": "Printnauwkeurige kenmerken worden waar nodig op tekeningtolerantie verspaand" },
+            { "k": "Nabehandeling", "v": "Spanningsarm gloeien, zagen, CNC-bewerking, slijpen, polijsten, oppervlaktebehandeling" },
+            { "k": "Kwaliteitscontrole", "v": "Maatcontrole, dichtheids- en hardheidscontrole, doorstromings- en druktest voor koelinzetstukken" },
+            { "k": "Seriegrootte", "v": "Van losse inzetstukken tot kleine productieseries" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Van model tot afgewerkt onderdeel",
+          "items": [
+            { "title": "Ontwerp & buildvoorbereiding", "text": "Beoordeling van de geometrie op printbaarheid, oriëntatie, ondersteuningen, krimpencompensatie en indeling van de buildplaat." },
+            { "title": "Printen", "text": "Productie op LPBF-machines met bewaakte parameters en tracering van het poeder." },
+            { "title": "Spanningsarm gloeien & scheiden", "text": "Warmtebehandeling om restspanning te verwijderen, daarna scheiden van de buildplaat en verwijderen van ondersteuningen." },
+            { "title": "Afwerken", "text": "Kritische vlakken worden op tekeningtolerantie verspaand, geslepen of draadvonkend bewerkt; functionele oppervlakken gepolijst." },
+            { "title": "Inspectie & documentatie", "text": "Maatcontrole, dichtheid en hardheid waar vereist, doorstromingstest van de kanalen bij koelinzetstukken." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Goed om te weten voordat u specificeert",
+          "items": [
+            "Oppervlakken in de buildtoestand zijn ruw; elk afdichtvlak en elke passing wordt daarna verspaand",
+            "Dunne wanden, grote overhang en ingesloten poeder vragen aandacht in het ontwerp — wij signaleren dit in de DFM",
+            "Geprint gereedschapsstaal kan worden warmtebehandeld tot de hardheid die uw toepassing vereist",
+            "Bij koelinzetstukken testen wij doorstroming en druk van de kanalen voordat het inzetstuk in de matrijs gaat"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Typische toepassingen",
+          "items": [
+            "Inzetstukken en kernen met conformale koeling",
+            "Complexe manifolds en fluidische kanalen",
+            "Lichte beugels en componenten voor robotarmen",
+            "Reparaties van matrijzen met geprinte vervangingsinzetstukken",
+            "Functionele metalen onderdelen in kleine aantallen"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Veelgestelde vragen",
+          "items": [
+            { "q": "Is een geprint onderdeel even sterk als een verspaand onderdeel?", "a": "Voor gereedschap en functionele onderdelen in de juiste legering en warmtebehandeling in de praktijk wel. De laagoriëntatie is bepalend, daarom bepalen wij de buildoriëntatie op basis van de belastingsrichting." },
+            { "q": "Wat kost een geprint koelinzetstuk vergeleken met een verspaand inzetstuk?", "a": "Het inzetstuk kost meer dan een conventioneel inzetstuk, maar meestal veel minder dan de besparing door een kortere cyclus. Wij offreren beide varianten met het verwachte effect op de cyclus, zodat u kunt beslissen." },
+            { "q": "Kunnen jullie geprinte onderdelen tot spiegelglans afwerken?", "a": "Ja. Geprinte inzetstukken worden na het spanningsarm gloeien conventioneel verspaand en gepolijst; de interne kanalen worden vóór montage op doorstroming getest." }
+          ]
+        }
+      ]
+    },
+    "capabilities": {
+      "hero": {
+        "eyebrow": "Productiemogelijkheden",
+        "title": "Eén werkplaats, één routekaart, één verantwoordelijk team.",
+        "lead": "Processen, bestandsformaten en documentatie die u kunt verwachten wanneer JUMOIM een matrijs, een stansmatrijs of een partij onderdelen voor u produceert."
+      },
+      "blocks": [
+        {
+          "type": "groups",
+          "title": "Processen in eigen huis",
+          "items": [
+            { "title": "Verspanen", "items": ["3-assig CNC-frezen", "4- / 5-assig CNC-frezen", "Precisie CNC-draaien", "Vlakslijpen"] },
+            { "title": "Vonkerosie", "items": ["Zinkvonken", "Draadvonken", "Microgaten boren"] },
+            { "title": "Additief", "items": ["Metaal 3D-printen (LPBF)", "Spanningsarm gloeien", "Verwijderen van ondersteuningen en afwerken"] },
+            { "title": "Montage & afwerking", "items": ["Montage en inpassen van matrijzen", "Polijsten en structureren", "Montage en uitvullen van stansmatrijzen", "Coördinatie van oppervlaktebehandeling"] },
+            { "title": "Meettechniek", "items": ["CMM-meting", "Optische meting", "Controle van oppervlakteruwheid", "Hardheidscontrole"] }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Bestandsformaten en projectgegevens",
+          "rows": [
+            { "k": "3D-modellen", "v": "STEP, IGES, X_T, SolidWorks, STL" },
+            { "k": "2D-tekeningen", "v": "DWG, DXF, PDF" },
+            { "k": "Voorkeur", "v": "STEP of X_T met een PDF-tekening met kritische maten en toleranties" },
+            { "k": "Wat wij retourneren", "v": "DFM-rapport, tekening ter goedkeuring, inspectierapport, beproevingsrapport, leveringsdocumenten" },
+            { "k": "Taal", "v": "Technische communicatie in het Engels; de aanvraag kan in elk van onze 11 websitetalen worden ingediend" }
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Samenwerken met een leverancier op 8.000 km afstand",
+          "items": [
+            { "title": "Vast communicatieritme", "text": "Wekelijkse status met foto's, lijst van open punten en volgende mijlpalen — geen stilte tussen start en verzending." },
+            { "title": "Goedkeuringsmomenten", "text": "DFM, ontwerp, eerste onderdeel en verzendfoto's moeten door u worden bevestigd voordat de volgende stap begint." },
+            { "title": "Een tijdzone die werkt", "text": "Wij plannen gesprekken in de overlap met de Europese en Noord-Amerikaanse ochtend en antwoorden per e-mail binnen één werkdag." },
+            { "title": "Exportlogistiek", "text": "Verpakking, markering, Incoterms en documentatie voorbereid op de invoereisen van de EU en Noord-Amerika." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Documentatiepakket per order",
+          "items": [
+            "DFM- en ontwerpdocumenten in de vrijgegeven versie",
+            "Materiaal- en warmtebehandelingscertificaten",
+            "Inspectierapport voor kritische kenmerken",
+            "Beproevingsrapport of rapport van het eerste onderdeel met foto's",
+            "Paklijst en verzenddocumenten"
+          ],
+          "note": "Heeft u een specifiek certificaat, een norm of een rapportformaat nodig voor uw kwaliteitssysteem? Vermeld het in de aanvraag en wij bevestigen of wij het kunnen leveren."
+        },
+        {
+          "type": "faq",
+          "title": "Veelgestelde vragen",
+          "items": [
+            { "q": "Wat gebeurt er nadat ik een aanvraag heb verstuurd?", "a": "Een engineer beoordeelt uw bestanden, komt terug met open vragen of een maakbaarheidsnotitie, en daarna ontvangt u een gespecificeerde offerte. De beoordeling wordt gedaan door de persoon die het project ook leidt." },
+            { "q": "Wat zijn uw handelsvoorwaarden?", "a": "Offertes worden uitgebracht met duidelijk vermelde Incoterms, levertijd, betalingsvoorwaarden en geldigheid. Gebruikelijke voorwaarden en betalingsschema worden per project in de offertefase afgesproken." },
+            { "q": "Leveren jullie aan Europa en Noord-Amerika?", "a": "Ja — het merendeel van ons werk wordt geëxporteerd. Wij verzenden per lucht- of zeevracht met de documentatie die uw expediteur of douaneagent nodig heeft." }
+          ]
+        }
+      ]
+    },
+    "quality": {
+      "hero": {
+        "eyebrow": "Kwaliteitsborging & inspectie",
+        "title": "Kwaliteit wordt in de DFM gepland en vóór verzending aangetoond.",
+        "lead": "Geen matrijs, geen stansmatrijs en geen partij verlaat ons bedrijf zonder meetgegevens. Deze pagina laat zien wat wij controleren, hoe wij controleren en welke documenten u bij elke order ontvangt."
+      },
+      "blocks": [
+        {
+          "type": "cards",
+          "title": "Onze kwaliteitsprincipes",
+          "items": [
+            { "title": "Voorkomen in plaats van sorteren", "text": "De meeste fouten ontstaan in ontwerp en instelling. DFM-bevindingen, staalveilige toleranties en tussentijdse controles voorkomen uitval in plaats van die te sorteren." },
+            { "title": "Kritische kenmerken vroeg benoemd", "text": "Wij bepalen samen met u welke maten en oppervlakken kritisch zijn; die worden volledig gemeten en gerapporteerd." },
+            { "title": "Data, geen bijvoeglijke naamwoorden", "text": "Rapporten bevatten meetwaarden tegen nominale maat en tolerantie van de tekening — geen uitspraken als \"binnen tolerantie\"." },
+            { "title": "Uitspraken die wij kunnen onderbouwen", "text": "Wij noemen alleen mogelijkheden en certificeringen die wij met documenten kunnen onderbouwen. De scope van een certificering wordt in elke offerte bevestigd." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Workflow van de inspectie",
+          "items": [
+            { "title": "Controle van inkomend materiaal", "text": "Staal, inzetstukken, standaardonderdelen en kunststoffen worden vóór gebruik gecontroleerd tegen de order en het staalcertificaat." },
+            { "title": "Tussentijdse inspectie", "text": "Kritische bewerkingen worden op de routekaart gemeten — na het voorbewerken, de warmtebehandeling, het afwerken en het draadvonken." },
+            { "title": "Definitieve maatcontrole", "text": "CMM-, optische en oppervlaktemeting van alle kritische kenmerken tegen de vrijgegeven tekening." },
+            { "title": "Beproeving en validatie van het eerste onderdeel", "text": "T1-monsters of eerste stansdelen worden gemeten, met de tekening vergeleken en met parameterlogs gedocumenteerd." },
+            { "title": "Beoordeling vóór verzending", "text": "Documentatiepakket, reservedelen, markering en verpakking worden tegen de checklist gecontroleerd voordat de kist dichtgaat." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Inspectiemethoden",
+          "rows": [
+            { "k": "Coördinatenmeting", "v": "CMM voor prismatische en vrije geometrie, gatposities en profiel" },
+            { "k": "Optische meting", "v": "Optische meting en profielprojectie voor kleine kenmerken en 2D-contouren" },
+            { "k": "Oppervlak", "v": "Ruwheidsmeting op functionele en zichtbare oppervlakken" },
+            { "k": "Hardheid", "v": "Hardheidscontrole op warmtebehandelde inzetstukken en stempels" },
+            { "k": "Functietests", "v": "Druk- en lektest van koelkanalen, doorstromingstest van conformale circuits, controle van uitstoot en vergrendeling" },
+            { "k": "Documentatie", "v": "Maatrapport met nominale, gemeten en afwijkingswaarden; certificaten bijgevoegd" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Documenten die u ontvangt",
+          "items": [
+            "Maatcontrolerapport voor de kritische kenmerken",
+            "Materiaal- en warmtebehandelingscertificaten",
+            "Beproevingsrapport of rapport van het eerste onderdeel met parameterlog en foto's",
+            "Matrijstekeningen en onderdelenlijst",
+            "Paklijst en verzenddocumenten"
+          ],
+          "note": "Als uw kwaliteitssysteem een specifiek certificaat, inspectieformaat of first-article-rapport vereist, laat het ons weten in de aanvraag. Wij bevestigen vóór het offreren wat wij kunnen leveren."
+        },
+        {
+          "type": "faq",
+          "title": "Veelgestelde vragen",
+          "items": [
+            { "q": "Zijn jullie ISO 9001 gecertificeerd?", "a": "Ons kwaliteitssysteem volgt gedocumenteerde procedures voor inkomende controle, tussentijdse beheersing en eindinspectie. De certificeringsstatus wordt in elke offerte vermeld; documentatie voor uw leverancierskwalificatie leveren wij op aanvraag." },
+            { "q": "Kunnen jullie inspecteren volgens onze tekeningsnormen?", "a": "Ja — stuur uw tekening met GD&T en de inspectie-eis, en wij rapporteren meetwaarden tegen uw nulpunten en toleranties." },
+            { "q": "Wat als het eerste onderdeel niet voldoet?", "a": "Wij corrigeren het gereedschap en beproeven vóór verzending opnieuw op onze kosten. U keurt het monster goed voordat gereedschap of onderdelen worden vrijgegeven." }
+          ]
+        }
+      ]
+    },
+    "about": {
+      "hero": {
+        "eyebrow": "Over JUMOIM",
+        "title": "Een Chinese matrijzenbouwer die werkt zoals Europese inkopers verwachten.",
+        "lead": "JUMOIM is partner voor precisiegereedschap en productie voor industriële OEM's. Wij combineren eigen matrijzenbouw, CNC-bewerking en metaal 3D-printen met heldere, gedocumenteerde projectcommunicatie in het Engels."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Wie wij zijn",
+          "body": [
+            "JUMOIM produceert precisiespuitgietmatrijzen — inclusief inzetstukken met conformale koeling —, precisiestansmatrijzen, CNC-bewerkte componenten en metaal 3D-geprinte onderdelen. Onze klanten zijn industriële OEM's en Tier-1-leveranciers in Europa, Noord-Amerika en andere exportmarkten die gereedschap en onderdelen volgens hun tekeningen nodig hebben, op tijd en met documentatie die zij kunnen archiveren.",
+            "Wij zijn gevestigd in China en communiceren in het Engels. Elk project heeft één verantwoordelijke engineer, schriftelijke goedkeuringsmomenten en een documentatiepakket bij levering — want dat maakt een leverancier aan de andere kant van de wereld bruikbaar in plaats van riskant."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Zo werken wij",
+          "items": [
+            { "title": "Maakbaarheid voorop", "text": "Wij zeggen u liever dat een ontwerp kostbaar te maken is, dan dat wij het tijdens de beproeving ontdekken. DFM-bevindingen worden schriftelijk vastgelegd en vóór de offerte verstuurd." },
+            { "title": "Goedkeuringsmomenten", "text": "DFM, ontwerp, eerste onderdeel en verzendfoto's worden door u goedgekeurd voordat het project verdergaat." },
+            { "title": "Gedocumenteerde beslissingen", "text": "Wijzigingen, parameters en inspectieresultaten worden vastgelegd en gedeeld, zodat uw kwaliteitsteam de order kan controleren." },
+            { "title": "Eerlijke scope", "text": "Als een proces elders beter wordt uitgevoerd of een tolerantie buiten onze mogelijkheden ligt, zeggen wij dat in de offerte." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Wie wat doet in uw project",
+          "items": [
+            { "title": "Projectengineer", "text": "Uw enige aanspreekpunt: DFM, offerte, ontwerpgoedkeuring, planning en statusrapportage." },
+            { "title": "Matrijsontwerpers & CAM-programmeurs", "text": "Matrijs- en stansontwerp, koelconcept, bewerkingsstrategie, spanmiddelen en snijgegevens." },
+            { "title": "Matrijzenmakers & verspaners", "text": "CNC, EDM, draadvonken, slijpen, inpassen, montage en printen — de mensen die het gereedschap maken." },
+            { "title": "Kwaliteitsengineer", "text": "Inspectieplanning, meting, beproevingsdocumentatie en de definitieve vrijgavebeoordeling." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Onze toezeggingen aan exportklanten",
+          "items": [
+            "Eerste technische reactie op een aanvraag binnen één werkdag (doel)",
+            "Schriftelijke DFM-bevindingen vóór de offerte",
+            "Engelstalige communicatie met een vaste projectengineer",
+            "Exportdocumentatie, verpakking en Incoterms per order voorbereid",
+            "Vertrouwelijkheid: NDA wordt op verzoek vóór gegevensuitwisseling ondertekend"
+          ]
+        }
+      ]
+    }
+  },
+  "cases": {
+    "hero": {
+      "eyebrow": "Toepassingsvoorbeelden",
+      "title": "Technische toepassingsvoorbeelden",
+      "lead": "Elk voorbeeld toont de beperking, de technische beslissing, hoe wij die hebben geverifieerd en wat er veranderde. Zij beschrijven onze methode voor typische vraagstukken per proces."
+    },
+    "note": {
+      "title": "Over deze voorbeelden",
+      "text": "Deze voorbeelden illustreren onze mogelijkheden en zijn geen klantdossiers. Klantnamen, tekeningen en projectgegevens blijven vertrouwelijk. Projectspecifieke gegevens en referenties delen wij onder NDA met gekwalificeerde inkopers."
+    },
+    "filters": {
+      "all": "Alle",
+      "plasticMold": "Kunststofmatrijs",
+      "conformalCooling": "Conformale koeling",
+      "metalMold": "Stansmatrijs",
+      "cnc": "CNC-bewerking",
+      "metal3d": "Metaal 3D-printen",
+      "integrated": "Geïntegreerd programma"
+    },
+    "labels": {
+      "scope": "Scope",
+      "challenge": "Technische uitdaging",
+      "approach": "Productieaanpak",
+      "verification": "Verificatie",
+      "outcome": "Resultaat",
+      "specs": "Kernparameters",
+      "related": "Bijbehorende mogelijkheden",
+      "similar": "Vergelijkbaar project aanvragen",
+      "division": "Afdeling"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contact & aanvraag",
+      "title": "Technische offerte aanvragen",
+      "lead": "Vertel ons wat er gemaakt moet worden en stuur uw tekeningen. Een engineer beoordeelt de bestanden en antwoordt met een maakbaarheidsoordeel en een gespecificeerde offerte."
+    },
+    "channels": {
+      "title": "Liever direct schrijven?",
+      "emailLabel": "E-mail",
+      "emailNote": "Voeg STEP-, DWG- of PDF-tekeningen direct aan de e-mail toe.",
+      "whatsappLabel": "WhatsApp",
+      "whatsappNote": "Stuur een foto van het onderdeel of een screenshot van de tekening.",
+      "responseLabel": "Reactietijd",
+      "responseValue": "Eerste technische reactie binnen één werkdag (ma–za, UTC+8).",
+      "languageLabel": "Communicatie",
+      "languageValue": "Engels met een vaste projectengineer."
+    },
+    "checklist": {
+      "title": "Wat u het beste kunt sturen voor een snelle, accurate offerte",
+      "items": [
+        "3D-model (STEP / IGES / X_T) en, indien beschikbaar, een 2D-tekening met toleranties",
+        "Materiaal- of kunststofvoorkeur — of beschrijf de functie van het onderdeel, dan stellen wij een materiaal voor",
+        "Geschatte jaar- of partijhoeveelheid en gewenste leverdatum",
+        "Kritische maten, oppervlaktekwaliteit en normen waaraan het onderdeel moet voldoen",
+        "Bestaand gereedschap of monsters, als wij dat moeten namaken of repareren"
+      ]
+    },
+    "nda": {
+      "title": "Vertrouwelijkheid",
+      "text": "Uw bestanden worden uitsluitend gebruikt om uw project te beoordelen en te produceren en nooit aan derden verstrekt. Op verzoek ondertekenen wij uw NDA vóór elke gegevensuitwisseling — of leveren wij onze eigen NDA."
+    },
+    "form": {
+      "title": "Technische offerte aanvragen",
+      "lead": "Velden met * zijn verplicht. Er wordt niets automatisch verstuurd — na het invullen kiest u zelf of u de aanvraag per e-mail of WhatsApp verstuurt.",
+      "name": "Uw naam",
+      "namePh": "Voor- en achternaam",
+      "company": "Bedrijf",
+      "companyPh": "Bedrijf of organisatie",
+      "country": "Land / regio",
+      "countryPh": "bijv. Nederland",
+      "email": "Zakelijk e-mailadres",
+      "emailPh": "you@company.com",
+      "projectType": "Projecttype",
+      "projectTypes": [
+        "Precisiespuitgietmatrijs",
+        "Matrijs met conformale koeling",
+        "Stansmatrijs",
+        "CNC-bewerking",
+        "Metaal 3D-printen",
+        "Nog niet zeker — graag advies"
+      ],
+      "material": "Materiaal of kunststof",
+      "materialPh": "bijv. P20 / S136 / PA66-GF30 / 6061-T6",
+      "quantity": "Geschatte hoeveelheid",
+      "quantityPh": "bijv. 1 matrijs / 5.000 stuks per jaar",
+      "tolerance": "Tolerantie-eis",
+      "tolerancePh": "bijv. ±0.02 mm op kritische maten",
+      "surfaceFinish": "Oppervlaktekwaliteit",
+      "surfaceFinishPh": "bijv. SPI B1, Ra 0.4, geanodiseerd",
+      "targetDate": "Gewenste levering",
+      "targetDatePh": "bijv. binnen 10 weken",
+      "description": "Technische omschrijving",
+      "descriptionPh": "Functie van het onderdeel, kritische kenmerken, jaarvolume, bestaand gereedschap, te behalen normen…",
+      "filesTitle": "Tekeningbestanden",
+      "filesNote": "Bestanden worden niet naar deze website geüpload. Voeg STEP-, IGES-, STL-, DWG-, DXF- of PDF-bestanden toe aan de e-mail die wij voor u voorbereiden.",
+      "submit": "Mijn aanvraag voorbereiden",
+      "required": "Verplicht",
+      "errorRequired": "Dit veld is verplicht.",
+      "errorEmail": "Vul een geldig zakelijk e-mailadres in.",
+      "handoffTitle": "Uw aanvraag is klaar — kies hoe u deze verstuurt",
+      "handoffLead": "Er is nog niets verstuurd. Verstuur de aanvraag per e-mail of WhatsApp; het referentienummer houdt uw project traceerbaar.",
+      "referenceLabel": "Referentie",
+      "sendEmail": "Per e-mail versturen",
+      "sendWhatsapp": "Per WhatsApp versturen",
+      "attachNote": "Voeg uw 3D- en 2D-bestanden toe aan de e-mail voordat u verstuurt.",
+      "composedNote": "De aanvraagtekst wordt in het Engels opgesteld zodat onze engineers deze zonder vertraging kunnen verwerken.",
+      "edit": "Gegevens wijzigen",
+      "copy": "Aanvraagtekst kopiëren",
+      "copied": "Gekopieerd"
+    }
+  },
+  "footer": {
+    "blurb": "Precisiespuitgietmatrijzen, conformale koeling, stansmatrijzen, CNC-bewerking en metaal 3D-printen voor industriële OEM's in Europa, Noord-Amerika en wereldwijd.",
+    "divisionsTitle": "Productiemogelijkheden",
+    "companyTitle": "Bedrijf",
+    "contactTitle": "Contact",
+    "languagesTitle": "Talen",
+    "rights": "Alle rechten voorbehouden.",
+    "note": "Offertes worden per project uitgebracht. Technische gegevens op deze website worden in de offerte per order bevestigd."
+  },
+  "notFound": {
+    "eyebrow": "Fout 404",
+    "title": "Deze pagina bestaat niet.",
+    "lead": "De pagina is mogelijk verplaatst of de link is onvolledig. Gebruik de navigatie of vraag het ons direct — een engineer antwoordt.",
+    "cta": "Naar de homepagina"
+  }
+}

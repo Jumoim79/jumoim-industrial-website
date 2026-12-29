@@ -1,0 +1,924 @@
+{
+  "meta": {
+    "pages": {
+      "home": {
+        "title": "Moules d'injection, outils d'emboutissage et pièces usinées de précision | JUMOIM",
+        "description": "JUMOIM fabrique des moules d'injection plastique de précision à refroidissement conforme, des outils d'emboutissage métal, des pièces usinées CNC et des composants imprimés en 3D métal pour les OEM industriels en Europe et en Amérique du Nord."
+      },
+      "plasticMold": {
+        "title": "Moules d'injection plastique de précision | JUMOIM",
+        "description": "Conception et fabrication de moules d'injection : multi-empreintes, à canaux chauffants, 2K et à plan de joint serré, avec revue DFM, inserts à refroidissement conforme fabriqués en interne, essais documentés et rapport dimensionnel."
+      },
+      "conformalCooling": {
+        "title": "Moules à refroidissement conforme | JUMOIM",
+        "description": "Inserts et noyaux à refroidissement conforme dont les canaux imprimés suivent la géométrie de la pièce — cycles plus courts, moins de gauchissement et moins de retassures. Conçus, imprimés et finis en interne."
+      },
+      "metalMold": {
+        "title": "Outils d'emboutissage métal de précision | JUMOIM",
+        "description": "Outils d'emboutissage progressifs, composés et de transfert pour tôle : découpe, formage, pliage et parage, avec plan de bande, conception d'outil, essais et contrôle des pièces."
+      },
+      "cnc": {
+        "title": "Usinage CNC de pièces métalliques et plastiques de précision | JUMOIM",
+        "description": "Fraisage et tournage CNC 3, 4 et 5 axes pour boîtiers, inserts, plaques et prototypes à tolérances serrées, en aluminium, inox, acier à outils, alliages de cuivre et plastiques techniques."
+      },
+      "metal3d": {
+        "title": "Impression 3D métal (LPBF) | JUMOIM",
+        "description": "Fusion laser sur lit de poudre pour inserts de moule à refroidissement conforme, structures allégées et pièces métalliques fonctionnelles, avec détensionnement, usinage, polissage et contrôle en interne."
+      },
+      "capabilities": {
+        "title": "Capacités de fabrication | JUMOIM",
+        "description": "Le fonctionnement de JUMOIM : fraisage CNC, EDM, électro-érosion à fil, rectification, impression 3D métal, polissage, assemblage et métrologie — ainsi que les formats de fichiers, la documentation et le flux de projet que nous utilisons."
+      },
+      "quality": {
+        "title": "Contrôle qualité et inspection | JUMOIM",
+        "description": "La qualité est planifiée dès l'étape DFM et vérifiée avant expédition : contrôle des matières à réception, inspection en cours de fabrication, mesure CMM et vision, validation des essais et documentation complète par commande."
+      },
+      "about": {
+        "title": "Partenaire d'outillage et de fabrication de précision | JUMOIM",
+        "description": "JUMOIM est un partenaire d'outillage et de fabrication de précision basé en Chine, au service des OEM industriels en Europe et en Amérique du Nord, avec une communication technique en anglais du DFM à la livraison."
+      },
+      "cases": {
+        "title": "Études d'application d'ingénierie | JUMOIM",
+        "description": "Six études d'application montrant comment JUMOIM aborde les problèmes de moules d'injection, de refroidissement conforme, d'outils d'emboutissage, d'usinage CNC et d'impression 3D métal — méthode, paramètres et résultat."
+      },
+      "contact": {
+        "title": "Demander un devis technique | JUMOIM",
+        "description": "Envoyez vos plans, la matière, la quantité et les exigences de tolérance. JUMOIM répond par une analyse de fabricabilité et un devis — par e-mail ou WhatsApp, traité par un ingénieur."
+      }
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "capabilities": "Capacités",
+    "quality": "Qualité",
+    "cases": "Études de cas",
+    "company": "Entreprise",
+    "plasticMold": "Moule d'injection de précision",
+    "conformalCooling": "Moule à refroidissement conforme",
+    "metalMold": "Outil d'emboutissage de précision",
+    "cnc": "Usinage CNC",
+    "metal3d": "Impression 3D métal",
+    "allCapabilities": "Capacités de fabrication",
+    "about": "À propos de JUMOIM",
+    "contact": "Contact et demande de devis",
+    "quote": "Demander un devis",
+    "menu": "Menu"
+  },
+  "common": {
+    "home": "Accueil",
+    "explore": "Explorer",
+    "learnMore": "En savoir plus",
+    "requestQuote": "Demander un devis technique",
+    "whatsapp": "Contacter un ingénieur sur WhatsApp",
+    "emailUs": "Écrire au service technique",
+    "viewAllCases": "Voir toutes les études d'application",
+    "readStudy": "Lire l'étude",
+    "breadcrumb": "Fil d'Ariane",
+    "skip": "Aller au contenu principal",
+    "responseNote": "Première réponse technique sous un jour ouvré (lun–sam, UTC+8).",
+    "relatedPages": "Capacités associées",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "close": "Fermer",
+    "language": "Langue",
+    "switchLanguage": "Changer de langue",
+    "confidential": "Vos plans restent confidentiels. NDA disponible avant tout échange de fichiers.",
+    "formatsLabel": "Formats que nous utilisons"
+  },
+  "divisions": {
+    "plasticMold": {
+      "name": "Moule d'injection de précision",
+      "summary": "Moules d'injection conçus, usinés, ajustés et essayés sous un même toit — du moule pilote mono-empreinte au moule de production multi-empreintes à canaux chauffants.",
+      "points": ["Moules multi-empreintes et moules famille", "Systèmes à canaux chauffants et 2K", "Maîtrise fine du plan de joint et des bavures"]
+    },
+    "conformalCooling": {
+      "name": "Moule à refroidissement conforme",
+      "summary": "Canaux de refroidissement imprimés qui suivent la géométrie de la pièce au lieu de perçages droits — le cœur de notre technologie d'outillage.",
+      "points": ["Inserts et noyaux imprimés", "Analyse du temps de cycle et du gauchissement", "Outillage hybride conventionnel / imprimé"]
+    },
+    "metalMold": {
+      "name": "Outil d'emboutissage de précision",
+      "summary": "Outils d'emboutissage progressifs, composés et de transfert pour tôle, du plan de bande à l'approbation de la première pièce.",
+      "points": ["Outils progressifs et composés", "Découpe, formage, pliage, parage", "Maintenance d'outils et poinçons de rechange"]
+    },
+    "parts": {
+      "name": "Fabrication de pièces de précision",
+      "summary": "Deux voies complémentaires pour les pièces métalliques : usinage CNC par enlèvement de matière et impression 3D métal additive — souvent combinées dans un même composant.",
+      "points": ["CNC 3 / 4 / 5 axes", "Impression 3D métal LPBF", "Prototypes et production en petite série"]
+    },
+    "cnc": {
+      "name": "Usinage CNC",
+      "summary": "Pièces fraisées et tournées en aluminium, inox, acier à outils, alliages de cuivre et plastiques techniques, tenues à des tolérances serrées et documentées.",
+      "points": ["Fraisage 5 axes simultanés", "Tournage de précision et tournage-fraisage", "Coordination des traitements de surface"]
+    },
+    "metal3d": {
+      "name": "Impression 3D métal",
+      "summary": "Fusion laser sur lit de poudre pour inserts à refroidissement conforme, géométries complexes et pièces métalliques fonctionnelles, finies sur nos propres machines.",
+      "points": ["Inserts à refroidissement conforme", "Pièces optimisées par topologie", "Détensionnement, usinage et polissage"]
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Outillage de précision et fabrication avancée",
+      "title": "Moules, outils d'emboutissage et pièces de précision, conçus selon vos plans.",
+      "lead": "JUMOIM est un partenaire de fabrication basé en Chine pour les OEM industriels en Europe et en Amérique du Nord. Nous réalisons des moules d'injection de précision — le refroidissement conforme étant notre technologie de base —, des outils d'emboutissage, des pièces usinées CNC et des composants imprimés en 3D métal, avec un support technique en anglais du DFM à l'expédition.",
+      "bullets": [
+        "Revue DFM de vos fichiers STEP et de vos plans 2D avant tout devis",
+        "Inserts à refroidissement conforme imprimés et finis en interne",
+        "Un ingénieur projet responsable du lancement à la livraison"
+      ],
+      "imageAlt": "Insert de moule d'injection de précision sur une table d'usinage"
+    },
+    "statLabels": [
+      "Tolérance de précision sur les ajustements critiques, confirmée sur votre plan",
+      "Objectif de première réponse technique à votre demande de devis",
+      "Divisions principales : moules plastique, outils d'emboutissage, pièces de précision",
+      "Des dimensions critiques mesurées et reportées avant expédition"
+    ],
+    "capabilities": {
+      "eyebrow": "01 — Capacités principales",
+      "title": "Trois divisions de fabrication, une seule équipe d'ingénieurs",
+      "lead": "Chaque projet commence par une revue de fabricabilité, pas par une liste de prix. Choisissez la division dont votre pièce a besoin — ou envoyez le plan et nous vous indiquerons la voie la plus économique."
+    },
+    "process": {
+      "eyebrow": "02 — Notre façon de travailler",
+      "title": "Du plan à la livraison, en six étapes maîtrisées",
+      "lead": "Vous savez toujours où en est votre projet, qui y travaille et quel document suit.",
+      "steps": [
+        { "title": "Analyse du plan et des exigences", "text": "Nous lisons vos fichiers 3D et 2D, le volume, la matière et les normes, puis listons par écrit chaque point ouvert." },
+        { "title": "DFM et devis", "text": "Un rapport de fabricabilité avec les risques et les alternatives, plus un devis détaillé ligne par ligne — et non un prix forfaitaire." },
+        { "title": "Conception de l'outillage ou du process", "text": "Conception du moule ou de l'outil, plan de bande, concept de refroidissement et plan d'usinage, soumis à votre approbation avant toute coupe d'acier." },
+        { "title": "Fabrication de précision", "text": "Fraisage CNC, EDM, électro-érosion à fil, rectification et impression 3D métal en interne, avec contrôles en cours à chaque opération." },
+        { "title": "Contrôle et essais", "text": "Mesure CMM et vision, essai avec relevé de paramètres, corrections jusqu'à conformité de la pièce au plan." },
+        { "title": "Livraison et documentation", "text": "Plans de l'outil, certificats matière, rapport de contrôle, liste de pièces de rechange et liste de colisage — prêts pour l'export." }
+      ]
+    },
+    "advantages": {
+      "eyebrow": "03 — Pourquoi JUMOIM",
+      "title": "Une discipline d'ingénierie que vous pouvez auditer",
+      "lead": "Nous ne faisons pas de concurrence sur les slogans. Voici les pratiques de travail qui rendent un outilleur chinois fiable pour l'Europe et l'Amérique du Nord.",
+      "items": [
+        { "title": "Un ingénieur, un interlocuteur unique", "text": "Un seul ingénieur projet pilote votre dossier du DFM à l'expédition et répond en anglais — sans relais commercial." },
+        { "title": "Refroidissement conforme intégré en interne", "text": "Nous concevons, imprimons et finissons nous-mêmes les inserts imprimés, afin que la technologie soit appliquée là où elle est rentable — et non vendue par défaut." },
+        { "title": "Décisions documentées", "text": "Constats DFM, modifications de conception, paramètres d'essai et résultats de contrôle sont consignés par écrit et partagés avec vous." },
+        { "title": "Conçu pour l'export", "text": "Incoterms, emballage, marquage et documentation sont préparés selon les exigences douanières et des transporteurs de l'UE et d'Amérique du Nord." }
+      ]
+    },
+    "industries": {
+      "eyebrow": "04 — Secteurs",
+      "title": "Là où nos moules et nos pièces fonctionnent",
+      "items": [
+        { "title": "Automobile", "text": "Habillages intérieurs, composants sous capot, boîtiers électroniques, supports structurels — y compris l'accompagnement de programmes Tier-1." },
+        { "title": "Médical et diagnostics", "text": "Consommables, boîtiers de diagnostic, pièces fluidiques et outillage de précision à validation documentée." },
+        { "title": "Électronique grand public", "text": "Boîtiers, connecteurs et porte-optiques de précision, là où les défauts esthétiques ne sont pas acceptables." },
+        { "title": "Équipement industriel", "text": "Boîtiers, engrenages, joints, collecteurs et pièces d'automatisation fabriqués selon le plan ou refabriqués à partir d'outillages usés." },
+        { "title": "Emballage", "text": "Bouchons, fermetures, conteneurs à paroi mince et moules à forte empreinte conçus pour la stabilité du cycle." },
+        { "title": "Énergie et électricité", "text": "Isolants, pièces de barres omnibus, connecteurs et composants de gestion thermique en plastiques techniques et alliages de cuivre." }
+      ]
+    },
+    "cases": {
+      "eyebrow": "05 — Réalisations sélectionnées",
+      "title": "Études d'application d'ingénierie",
+      "lead": "Comment nous abordons de vrais problèmes d'ingénierie pour chaque process : la contrainte, la décision, la vérification, le résultat."
+    },
+    "quality": {
+      "eyebrow": "06 — Qualité",
+      "title": "Mesuré, documenté, traçable",
+      "lead": "La qualité est intégrée dès l'étape DFM et prouvée avant le départ de l'expédition. Chaque commande fait l'objet d'un dossier documentaire, que vous le demandiez ou non.",
+      "points": [
+        "Contrôle à réception de l'acier, des inserts et des composants standard par rapport au certificat",
+        "Contrôle en cours de fabrication après chaque opération critique, enregistré sur la fiche de gamme",
+        "Mesure CMM, vision et état de surface de chaque caractéristique critique",
+        "Validation par essai / première pièce avec relevé de paramètres et rapport d'échantillons"
+      ],
+      "cta": "Voir comment nous contrôlons"
+    },
+    "cta": {
+      "eyebrow": "Lancer un projet",
+      "title": "Vous avez un plan ? Obtenez d'abord une revue technique.",
+      "lead": "Envoyez vos fichiers, la matière, la quantité et les tolérances. Vous recevez un avis de fabricabilité et un devis détaillé — pas un prix automatique."
+    }
+  },
+  "pages": {
+    "plasticMold": {
+      "hero": {
+        "eyebrow": "Moule d'injection de précision",
+        "title": "Des moules d'injection conçus pour produire — de manière fiable et conformément au plan.",
+        "lead": "Du moule pilote mono-empreinte au moule de production multi-empreintes à canaux chauffants : nous concevons, usinons, ajustons, câblons, essayons et documentons l'outil avant son expédition."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Un moule est un actif de production, pas une commande d'usinage",
+          "body": [
+            "Avant toute coupe d'acier, nous analysons votre pièce sous l'angle de la dépouille, de l'épaisseur de paroi, du retrait, de la position d'injection, de l'éjection et des tolérances compatibles avec la sécurité acier — et consignons nos conclusions par écrit avec le devis.",
+            "L'usinage, l'EDM, l'électro-érosion à fil, la rectification, l'ajustage et les essais sont réalisés sous un même toit : la responsabilité ne se dilue pas entre sous-traitants. Lorsqu'un insert bénéficie du refroidissement conforme, nous l'imprimons en interne puis le finissons de manière conventionnelle."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Types de moules que nous réalisons",
+          "items": [
+            { "title": "Moules de production multi-empreintes", "text": "Répartitions d'empreintes équilibrées avec des aciers adaptés, pour les longues séries et une qualité de pièce stable." },
+            { "title": "Systèmes à canaux chauffants et 2K", "text": "Systèmes à seuil chaud et à obturateur, configurations bi-composant et surmoulage, avec gestion thermique prévue dès la conception." },
+            { "title": "Pièces de précision à tolérances serrées", "text": "Moules pour composants médicaux, électroniques et optiques, où la planéité, la précision des empreintes et les bavures au plan de joint sont critiques." },
+            { "title": "Outillage prototype et pilote", "text": "Outil rapide et économique pour la validation fonctionnelle avant l'engagement sur un acier de production." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Enveloppe de capacité typique",
+          "note": "Les valeurs sont confirmées sur votre plan dans le devis — nous ne proposons jamais une tolérance que nous ne pouvons pas mesurer.",
+          "rows": [
+            { "k": "Dimensions du moule", "v": "Définies selon la tonnage de la presse et la taille de la pièce" },
+            { "k": "Nombre d'empreintes", "v": "De la mono-empreinte aux moules multi-empreintes et moules famille" },
+            { "k": "Tolérance sur les ajustements critiques", "v": "Classe ±0.01 mm, confirmée par plan" },
+            { "k": "Finition de surface", "v": "Poli, texturé (VDI / SPI) ou selon spécification" },
+            { "k": "Systèmes d'alimentation", "v": "Canal froid, canal chauffant, obturateur, 2K" },
+            { "k": "Nuances d'acier", "v": "P20 · 718H · NAK80 · S136 · H13 et équivalents" },
+            { "k": "Essais", "v": "Échantillon T1, rapport dimensionnel et relevé de paramètres avant expédition" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Déroulement du projet",
+          "items": [
+            { "title": "Analyse du plan et des exigences", "text": "Vos fichiers 3D/2D, la résine, les volumes et les normes sont vérifiés et les questions ouvertes formulées par écrit." },
+            { "title": "DFM et devis", "text": "Rapport de fabricabilité avec les points de risque, une proposition d'injection et de refroidissement, et un devis détaillé ligne par ligne." },
+            { "title": "Conception du moule et approbation", "text": "Conception 3D complète du moule couvrant plan de joint, éjection, refroidissement, éventage et tolérances compatibles avec la sécurité acier, soumise à votre approbation." },
+            { "title": "Usinage, EDM et ajustage", "text": "Empreinte et noyau usinés et finis en interne ; inserts imprimés là où le refroidissement conforme est rentable." },
+            { "title": "Essais et réglages", "text": "Essai T1, mesure des échantillons et réglage des paramètres jusqu'à conformité de la pièce au plan." },
+            { "title": "Documentation et expédition", "text": "Plans de l'outil, rapport d'essai, rapport dimensionnel, liste de pièces de rechange et liste de colisage." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Résines et matières que nous mettons en œuvre",
+          "items": [
+            { "title": "Résines techniques", "items": ["ABS / PC-ABS", "PA6 et PA66 (chargées GF)", "POM", "PBT / PET", "PP / PE"] },
+            { "title": "Résines hautes performances", "items": ["PEEK / PEI", "PPS", "LCP", "TPU / TPE", "PA avec ignifugeants"] },
+            { "title": "Multi-matériaux", "items": ["Combinaisons 2K dur-souple", "Surmoulage d'inserts", "Surmoulage métal-plastique"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Vérification avant expédition",
+          "items": [
+            "Certificats acier et traitement thermique de l'aciérie ou du sous-traitant",
+            "Rapport dimensionnel complet par mesure CMM et vision sur les caractéristiques critiques",
+            "Essai T1 avec relevé de paramètres et photographies des échantillons",
+            "Épreuve de pression et d'étanchéité des circuits d'eau",
+            "Contrôle du fonctionnement en fermeture, éjection et verrouillage"
+          ],
+          "note": "La documentation de management de la qualité est émise par commande. Si votre programme exige une certification spécifique, nommez-la dans la demande de devis et nous confirmerons le périmètre dans le devis."
+        },
+        {
+          "type": "checklist",
+          "title": "Applications typiques",
+          "items": [
+            "Composants automobiles intérieurs et sous capot",
+            "Consommables médicaux et boîtiers de diagnostic",
+            "Boîtiers et connecteurs électroniques grand public",
+            "Bouchons, fermetures et conteneurs à paroi mince pour l'emballage",
+            "Vannes, joints et composants de pompes industrielles"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Questions fréquentes",
+          "items": [
+            { "q": "Concevez-vous le moule, ou le fabriquez-vous à partir de notre conception ?", "a": "Les deux. Nous pouvons partir de votre pièce 3D validée et concevoir le moule autour, ou fabriquer selon votre conception complète de moule — et dans les deux cas, nous vous retournons une revue de fabricabilité." },
+            { "q": "Comment nos plans sont-ils protégés ?", "a": "Les fichiers projet sont conservés dans des dossiers à accès contrôlé, utilisés uniquement pour votre projet et jamais partagés avec des tiers. Nous signons un NDA sur demande avant de recevoir des données." },
+            { "q": "Pouvez-vous assurer le support du moule une fois celui-ci en Europe ?", "a": "Oui. L'outil est livré avec une liste de pièces de rechange et un guide de maintenance ; nous assurons le dépannage à distance par vidéo ou par e-mail, et le support sur site est convenu projet par projet." }
+          ]
+        }
+      ]
+    },
+    "conformalCooling": {
+      "hero": {
+        "eyebrow": "Technologie de base",
+        "title": "Refroidissement conforme : laisser le canal suivre la chaleur.",
+        "lead": "Les canaux percés ne vont qu'en ligne droite. Les canaux imprimés vont là où se trouve la chaleur — autour des noyaux, sous les points chauds et dans les nervures profondes — pour que la pièce refroidisse uniformément et que le cycle se raccourcisse."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Pourquoi cela change l'économie d'un moule",
+          "body": [
+            "Le refroidissement conventionnel est limité par le perçage droit : chaque canal garde sa distance à la surface de l'empreinte, les points chauds refroidissent en dernier et la pièce est éjectée alors qu'elle se rétracte encore. Résultat : cycles plus longs, gauchissement, retassures et contraintes résiduelles.",
+            "Un canal conforme maintient une distance quasi constante à la paroi de l'empreinte. Le moule refroidit uniformément, le cycle est souvent nettement plus court et la stabilité dimensionnelle de la pièce s'améliore. Dans de nombreux programmes, le surcoût de l'insert imprimé est amorti par le temps de cycle dès la première série de production."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Trois façons de l'appliquer",
+          "items": [
+            { "title": "Inserts conformes imprimés", "text": "Le noyau ou l'insert d'empreinte est réalisé en métal par fusion laser sur lit de poudre, avec le circuit de refroidissement intégré — l'option la plus performante pour les noyaux chauds et les formes profondes." },
+            { "title": "Outillage hybride", "text": "Inserts imprimés associés à une plaque de base usinée conventionnelle et à des composants standard : refroidissement conforme là où il est rentable, composants standard éprouvés partout ailleurs." },
+            { "title": "Refroidissement conventionnel repensé", "text": "Lorsque l'impression n'est pas justifiée, nous optimisons chicanes, diffuseurs, manchons conformes et caloducs, et vous présentons la comparaison thermique avant votre décision." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Déroulement d'un projet de refroidissement conforme",
+          "items": [
+            { "title": "Analyse thermique", "text": "Nous examinons les épaisseurs de paroi, les points chauds et les défauts liés au refroidissement que vous signalez, et estimons le gain de temps de cycle." },
+            { "title": "Conception du refroidissement", "text": "Le tracé des canaux suit la surface de l'empreinte avec une distance définie et une épaisseur de paroi minimale entre circuits, vérifiée pour l'imprimabilité." },
+            { "title": "Impression", "text": "L'insert est imprimé dans l'acier à outils adapté, détensionné, puis contrôlé pour l'intégrité et le débit des canaux internes." },
+            { "title": "Usinage de finition", "text": "L'insert imprimé est usiné, rectifié, ajusté et poli au même standard qu'un insert conventionnel." },
+            { "title": "Essais et validation", "text": "Le débit et la pression de refroidissement sont testés, puis les échantillons T1 et les données de cycle sont comparés à l'objectif défini avec vous." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Règles de conception que nous appliquons",
+          "note": "Les valeurs finales sont fixées lors de la revue de conception du refroidissement, projet par projet.",
+          "rows": [
+            { "k": "Position des canaux", "v": "Suit la surface de l'empreinte à distance constante chaque fois que la géométrie le permet" },
+            { "k": "Paroi minimale entre canaux", "v": "Définie selon la matière et la pression, vérifiée avant impression" },
+            { "k": "Section des canaux", "v": "Section ronde ou de forme libre, choisie pour le débit et l'imprimabilité" },
+            { "k": "Architecture du circuit", "v": "Concept série, parallèle ou à chicanes conformes, équilibré pour un débit uniforme" },
+            { "k": "Matériaux", "v": "Aciers à outils adaptés à la fusion sur lit de poudre, choisis selon la résine, la pression et le volume" },
+            { "k": "Vérification", "v": "Essai de débit et de pression, mesure de la pièce, comparaison du cycle avec le refroidissement conventionnel" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Ce que vous recevez",
+          "items": [
+            "Comparaison des concepts de refroidissement : conventionnel et conforme, avec l'effet attendu",
+            "Plan de tracé des canaux et contrôle d'imprimabilité",
+            "Enregistrements d'impression et de post-traitement de l'insert",
+            "Procès-verbal d'essai de débit et de pression",
+            "Rapport d'essai avec temps de cycle et résultats de mesure de la pièce"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Là où le refroidissement conforme est le plus rentable",
+          "items": [
+            "Pièces à parois épaisses avec retassures et vides internes",
+            "Noyaux profonds, nervures hautes et noyaux étroits difficiles à refroidir",
+            "Pièces aux exigences serrées de planéité et de gauchissement",
+            "Programmes à fort volume où quelques secondes de cycle comptent",
+            "Résines techniques nécessitant une température de moule uniforme pour des propriétés constantes"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Questions fréquentes",
+          "items": [
+            { "q": "Quand le refroidissement conforme n'est-il pas rentable ?", "a": "Lorsque la pièce est simple et à paroi mince, lorsque l'outil n'a pas de point chaud ou lorsque le volume est très faible. Nous vous le dirons et proposerons la solution conventionnelle, moins coûteuse." },
+            { "q": "Les inserts imprimés sont-ils moins durables que les inserts usinés ?", "a": "Un insert imprimé est détensionné, usiné et poli comme tout autre insert. Pour les applications exigeantes, sa durée de vie peut être inférieure à celle d'un acier forgé ; nous le recommandons donc lorsque le bénéfice de refroidissement compense ce point, et spécifions la matière en conséquence." },
+            { "q": "Peut-on intégrer un refroidissement conforme sur un moule existant ?", "a": "Souvent oui. Si la construction du moule permet de remplacer le noyau conventionnel par un insert imprimé, nous évaluons d'abord l'outil existant et chiffrons une adaptation." }
+          ]
+        }
+      ]
+    },
+    "metalMold": {
+      "hero": {
+        "eyebrow": "Outil d'emboutissage de précision",
+        "title": "Des outils d'emboutissage qui tiennent la tolérance sur toute la campagne.",
+        "lead": "Outils progressifs, composés et de transfert pour tôle : nous partons du plan de bande et terminons par une première pièce conforme à votre rapport dimensionnel."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Concevoir l'outil avant de le fabriquer",
+          "body": [
+            "Un problème d'emboutissage se décide généralement dans le plan de bande : utilisation de la matière, progression, séquence des postes et efforts transmis à la presse. Nous développons d'abord le plan de bande et vérifions la faisabilité du formage, puis construisons l'outil autour de celui-ci.",
+            "Inserts, poinçons, plaques et composants sont usinés, traités, découpés au fil et ajustés en interne : l'outil que nous livrons est donc bien celui que nous avons essayé."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Types d'outils que nous réalisons",
+          "items": [
+            { "title": "Outils progressifs", "text": "Outils multi-postes pour découpe, poinçonnage, formage, pliage et parage, avec une progression définie et une conception de bande porteuse." },
+            { "title": "Outils composés", "text": "Découpe et formage en une seule course — lorsque la planéité, la concentricité et la hauteur de bavure comptent sur des pièces rondes ou symétriques." },
+            { "title": "Outils de formage et de pliage", "text": "Pliage séquentiel, emboutissage profond et refrappe, avec compensation du retour élastique prévue dès le premier plan de bande." },
+            { "title": "Maintenance d'outils et pièces de rechange", "text": "Poinçons, inserts, ressorts et pièces d'usure de remplacement pour outils existants — fabriqués à partir de votre pièce usée ou de votre plan." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Enveloppe de capacité typique",
+          "note": "Les valeurs finales sont fixées projet par projet, après analyse de votre plan et des données de presse.",
+          "rows": [
+            { "k": "Matière", "v": "Tôle laminée à froid, galvanisée et inoxydable, alliages de cuivre et d'aluminium" },
+            { "k": "Épaisseur de tôle", "v": "De la tôle fine au formage de forte épaisseur, confirmé par pièce" },
+            { "k": "Dimensions de l'outil", "v": "Définies selon la tonnage et la table de la presse" },
+            { "k": "Postes", "v": "Du poste unique aux implantations progressives multi-postes" },
+            { "k": "Aciers d'outillage", "v": "D2, SKD11, Cr12MoV, DC53 et nuances de métallurgie des poudres lorsque l'usure l'exige" },
+            { "k": "Essais", "v": "Première pièce avec rapport dimensionnel et photographies de bande avant expédition" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Déroulement du projet",
+          "items": [
+            { "title": "Analyse de la pièce et du process", "text": "Nous analysons le plan de la pièce et les données de presse, vérifions la faisabilité et proposons un plan de process." },
+            { "title": "Plan de bande et DFM", "text": "Utilisation de la matière, progression, séquence des postes et équilibre des efforts, avec la liste des points de risque." },
+            { "title": "Conception de l'outil et approbation", "text": "Conception 3D complète : poinçons, dévêtisseurs, inserts, guidage, éjection et détection, soumise à votre approbation." },
+            { "title": "Usinage et assemblage", "text": "CNC, EDM, électro-érosion à fil, rectification et traitement thermique, avec contrôles en cours sur les ajustements critiques." },
+            { "title": "Essais et approbation de la première pièce", "text": "Essai sur presse, mesure de la première pièce, ajustements et validation avant expédition." },
+            { "title": "Documentation et livraison", "text": "Plans de l'outil, nomenclature, rapport d'essai, liste des pièces d'usure et liste de colisage." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Vérification avant expédition",
+          "items": [
+            "Rapport dimensionnel de la première pièce par rapport au plan",
+            "Hauteur de bavure, planéité et angle de pliage contrôlés sur les caractéristiques critiques",
+            "Certificats des aciers d'outillage et des traitements thermiques",
+            "Contrôle du fonctionnement du dévêtisseur, de l'éjecteur, des capteurs et des organes de sécurité",
+            "Liste des pièces d'usure avec rechanges recommandés"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Applications typiques",
+          "items": [
+            "Supports, colliers et pièces de structure en tôle pour l'automobile",
+            "Contacts électriques, barres omnibus et blindages de connecteurs",
+            "Boîtiers, capots et pièces de châssis",
+            "Composants en tôle pour dispositifs médicaux",
+            "Pièces pour appareils ménagers et installations CVC"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Questions fréquentes",
+          "items": [
+            { "q": "Avez-vous besoin des données de notre presse ?", "a": "Oui, idéalement : tonnage, dimensions de la table, course, hauteur fermée et sens d'avance. Avec ces informations, nous concevons l'outil pour votre presse au lieu de demander à votre presse de s'adapter à notre outil." },
+            { "q": "Pouvez-vous reproduire un outil existant ?", "a": "Oui — à partir de plans, de photographies et de relevés de l'outil, ou de pièces usées. Les pièces d'usure et les poinçons de rechange font partie de nos commandes courantes." },
+            { "q": "Comment se déroulent les essais lorsque nous sommes à l'étranger ?", "a": "Nous essayons en interne, vous envoyons les premières pièces, les mesures, les photographies de bande et une vidéo de l'essai, et vous validez avant l'expédition." }
+          ]
+        }
+      ]
+    },
+    "cnc": {
+      "hero": {
+        "eyebrow": "Fabrication de pièces de précision",
+        "title": "Usinage CNC pour des pièces qui doivent s'ajuster du premier coup.",
+        "lead": "Fraisage 3, 4 et 5 axes et tournage de précision pour boîtiers, inserts, plaques, collecteurs et prototypes — en métal et en plastiques techniques, avec un rapport de mesure et non une promesse."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Un usinage planifié, non improvisé",
+          "body": [
+            "Chaque affaire commence par un plan de process : comment la pièce est tenue, quelles caractéristiques sont usinées à quelle opération, où se situe la référence, et quelle tolérance exige réellement l'effort. C'est cette planification qui contient le coût sans compromettre la fonction.",
+            "Nous usinons les inserts de moules et les outils d'emboutissage dans le même atelier : les mêmes montages, outillages et réflexes de contrôle s'appliquent donc aux pièces client comme à nos propres outillages."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Processus",
+          "items": [
+            { "title": "Fraisage 3 / 4 / 5 axes", "text": "Pièces prismatiques, poches, surfaces gauches et caractéristiques multi-faces, avec capacité 5 axes simultanés pour les géométries complexes." },
+            { "title": "Tournage de précision et tournage-fraisage", "text": "Arbres, bagues, raccords et composants filetés, avec fraisage et perçage sur le même montage lorsque cela sert la précision." },
+            { "title": "EDM et électro-érosion à fil", "text": "Nervures profondes, angles intérieurs vifs et inserts trempés — les opérations que le fraisage ne peut pas atteindre." },
+            { "title": "Traitements de surface", "text": "Rectification, rodage, polissage, anodisation, revêtement et passivation, coordonnés avec des partenaires de finition qualifiés." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Enveloppe de capacité typique",
+          "note": "Les valeurs sont confirmées par plan et par matière dans le devis.",
+          "rows": [
+            { "k": "Tolérance", "v": "Classe ±0.01 mm sur les caractéristiques critiques, confirmée par plan" },
+            { "k": "Rugosité de surface", "v": "Jusqu'aux surfaces polies miroir sur demande" },
+            { "k": "Lot minimum", "v": "Une pièce — les prototypes font partie de notre quotidien" },
+            { "k": "Dimensions maximales de pièce", "v": "Définies selon l'enveloppe machine et la géométrie de la pièce" },
+            { "k": "Matériaux", "v": "Aluminium, inox, aciers à outils et alliés, cuivre et laiton, titane, POM, PEEK, PTFE, PPS" },
+            { "k": "Contrôle", "v": "Mesure CMM, vision et état de surface avec rapport dimensionnel" }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Matériaux que nous usinons",
+          "items": [
+            { "title": "Aluminium", "items": ["6061-T6", "7075-T6", "5083", "2024"] },
+            { "title": "Acier", "items": ["1045 / C45", "4140", "P20", "718H", "S136", "H13", "17-4PH", "inox 316L"] },
+            { "title": "Alliages de cuivre", "items": ["Cuivre C11000", "Laiton C36000", "Cuivre-béryllium sur demande"] },
+            { "title": "Plastiques techniques", "items": ["POM", "PA6 / PA66", "PEEK", "PTFE", "PPS", "PEI (Ultem)"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Documentation jointe à chaque lot",
+          "items": [
+            "Rapport dimensionnel des caractéristiques critiques listées sur votre plan",
+            "Certificat matière de l'aciérie ou du fournisseur de stock",
+            "Enregistrements de traitement de surface et de dureté le cas échéant",
+            "Photographies des pièces finies et de l'emballage",
+            "Traçabilité des lots par numéro d'affaire"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Applications typiques",
+          "items": [
+            "Boîtiers, capots et supports usinés",
+            "Inserts de moules, noyaux et composants d'outils d'emboutissage",
+            "Collecteurs, blocs et pièces fluidiques",
+            "Arbres, bagues et raccords de précision",
+            "Prototypes fonctionnels en amont de l'outillage"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Questions fréquentes",
+          "items": [
+            { "q": "Peut-on usiner à partir d'un modèle 3D uniquement ?", "a": "Oui. Envoyez un fichier STEP ou IGES avec une note indiquant les caractéristiques critiques ; si une tolérance n'est pas spécifiée, nous appliquons les normes de tolérance générale et vous précisons lesquelles." },
+            { "q": "Traitez-vous les petites séries et les prototypes ?", "a": "Oui, les pièces unitaires et les petits lots sont courants chez nous. Pour des volumes plus importants, nous vous indiquerons si l'usinage, l'impression ou un moule constitue la meilleure voie." },
+            { "q": "Pouvez-vous reproduire une pièce usée ou cassée ?", "a": "Oui. Envoyez la pièce ou un nuage de points / un scan et nous reconstruirons le modèle, conviendrons du plan avec vous et usinerons la pièce de remplacement." }
+          ]
+        }
+      ]
+    },
+    "metal3d": {
+      "hero": {
+        "eyebrow": "Fabrication de pièces de précision",
+        "title": "Impression 3D métal pour les géométries hors de portée de l'usinage.",
+        "lead": "Fusion laser sur lit de poudre d'aciers à outils, d'inox et d'alliages spéciaux — principalement pour les inserts à refroidissement conforme, mais aussi pour des structures allégées et des pièces fonctionnelles difficiles à fabriquer."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Imprimer est un process, pas un bouton",
+          "body": [
+            "Une pièce imprimée ne vaut que par sa préparation et son post-traitement. Orientation, stratégie de supports, compensation du retrait et détensionnement se décident avant la fabrication ; l'usinage, la rectification et le polissage sont planifiés en même temps que l'impression.",
+            "Nous imprimons en interne : la conception du refroidissement de votre insert de moule et sa fabrication sont donc décidées par la même équipe d'ingénieurs."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Ce que nous imprimons",
+          "items": [
+            { "title": "Inserts et noyaux à refroidissement conforme", "text": "L'application la plus rapidement rentable : circuits de refroidissement intégrés à l'insert, imprimés en acier à outils et finis de manière conventionnelle." },
+            { "title": "Pièces allégées et optimisées par topologie", "text": "Structures en treillis et creuses qui réduisent la masse et l'inertie tout en conservant la rigidité là où le trajet d'effort l'exige." },
+            { "title": "Sous-ensembles consolidés", "text": "Plusieurs pièces usinées réunies en une seule pièce imprimée — moins d'assemblages, moins de fixations, moins de points de défaillance." },
+            { "title": "Pièces obsolètes et difficiles à approvisionner", "text": "Pièces de remplacement dont les plans et l'outillage n'existent plus, reconstruites à partir de l'échantillon usé." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Enveloppe de capacité typique",
+          "note": "Le choix de l'alliage, l'enveloppe de fabrication et la tolérance atteignable sont confirmés projet par projet.",
+          "rows": [
+            { "k": "Procédé", "v": "Fusion laser sur lit de poudre (LPBF / DMLS)" },
+            { "k": "Matériaux", "v": "Acier à outils 1.2709 / MS1, inox 316L et 17-4PH, AlSi10Mg, Ti6Al4V, CoCr et autres sur demande" },
+            { "k": "Précision typique", "v": "Caractéristiques à la précision d'impression, usinées à la tolérance du plan lorsque nécessaire" },
+            { "k": "Post-traitement", "v": "Détensionnement, débitage, usinage CNC, rectification, polissage, traitement de surface" },
+            { "k": "Contrôle qualité", "v": "Contrôle dimensionnel, contrôles de densité et de dureté, essai de débit et de pression pour les inserts de refroidissement" },
+            { "k": "Taille de lot", "v": "De l'insert unitaire aux petites séries de production" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Du modèle à la pièce finie",
+          "items": [
+            { "title": "Conception et préparation de la fabrication", "text": "Analyse de la géométrie pour l'imprimabilité, orientation, supports, compensation du retrait et implantation sur le plateau." },
+            { "title": "Impression", "text": "Production sur machines LPBF avec paramètres surveillés et traçabilité de la poudre." },
+            { "title": "Détensionnement et séparation", "text": "Traitement thermique pour éliminer les contraintes résiduelles, puis séparation du plateau et retrait des supports." },
+            { "title": "Usinage de finition", "text": "Faces critiques usinées, rectifiées ou découpées au fil à la tolérance du plan ; surfaces fonctionnelles polies." },
+            { "title": "Contrôle et documentation", "text": "Contrôle dimensionnel, densité et dureté lorsque requis, essai de débit des canaux pour les inserts de refroidissement." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Bon à savoir avant de spécifier",
+          "items": [
+            "Les surfaces brutes d'impression sont rugueuses ; toute face d'étanchéité ou d'ajustement sera usinée ensuite",
+            "Les parois minces, les porte-à-faux importants et la poudre piégée demandent une attention de conception — nous le signalons dans le DFM",
+            "L'acier à outils imprimé peut être traité thermiquement pour atteindre la dureté requise par votre application",
+            "Pour les inserts de refroidissement, nous testons le débit et la pression des canaux avant la mise en place de l'insert dans le moule"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Applications typiques",
+          "items": [
+            "Inserts et noyaux à refroidissement conforme",
+            "Collecteurs complexes et canaux fluidiques",
+            "Supports allégés et composants de bras robotisés",
+            "Réparations de moules et d'outils avec inserts de remplacement imprimés",
+            "Pièces métalliques fonctionnelles en petite série"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Questions fréquentes",
+          "items": [
+            { "q": "Une pièce imprimée est-elle aussi résistante qu'une pièce usinée ?", "a": "Pour des outillages et des pièces fonctionnelles dans le bon alliage et avec le bon traitement thermique, oui en pratique ; l'orientation des couches compte, c'est pourquoi nous définissons l'orientation de fabrication en fonction du sens des efforts." },
+            { "q": "Combien coûte un insert de refroidissement imprimé par rapport à un insert usiné ?", "a": "L'insert coûte plus cher qu'un insert conventionnel, mais bien moins que les économies générées par un cycle plus court. Nous chiffrons les deux options avec l'effet attendu sur le cycle, afin que vous puissiez décider." },
+            { "q": "Pouvez-vous finir les pièces imprimées en poli miroir ?", "a": "Oui. Les inserts imprimés sont usinés et polis de manière conventionnelle après traitement thermique, et les canaux internes sont soumis à un essai de débit avant assemblage." }
+          ]
+        }
+      ]
+    },
+    "capabilities": {
+      "hero": {
+        "eyebrow": "Capacités de fabrication",
+        "title": "Un atelier, une fiche de gamme, une équipe responsable.",
+        "lead": "Les process, les formats de fichiers et la documentation que vous pouvez attendre lorsque JUMOIM réalise pour vous un moule, un outil d'emboutissage ou un lot de pièces."
+      },
+      "blocks": [
+        {
+          "type": "groups",
+          "title": "Processus internes",
+          "items": [
+            { "title": "Usinage", "items": ["Fraisage CNC 3 axes", "Fraisage CNC 4 / 5 axes", "Tournage CNC de précision", "Rectification plane"] },
+            { "title": "Électro-érosion", "items": ["EDM par enfonçage", "Électro-érosion à fil", "Perçage de micro-trous"] },
+            { "title": "Additif", "items": ["Impression métal LPBF", "Traitement thermique de détensionnement", "Retrait des supports et finition"] },
+            { "title": "Assemblage et finition", "items": ["Assemblage et ajustage de moules", "Polissage et texturation", "Assemblage et calage d'outils d'emboutissage", "Coordination des traitements de surface"] },
+            { "title": "Métrologie", "items": ["Mesure CMM", "Mesure par vision", "Contrôle de rugosité", "Contrôle de dureté"] }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Formats de fichiers et données projet",
+          "rows": [
+            { "k": "Modèles 3D", "v": "STEP, IGES, X_T, SolidWorks, STL" },
+            { "k": "Plans 2D", "v": "DWG, DXF, PDF" },
+            { "k": "Préférence", "v": "STEP ou X_T avec un plan PDF indiquant les dimensions et tolérances critiques" },
+            { "k": "Ce que nous renvoyons", "v": "Rapport DFM, conception pour approbation, rapport de contrôle, rapport d'essai, documents de livraison" },
+            { "k": "Langue", "v": "Communication technique en anglais ; la demande de devis peut être soumise dans l'une de nos 11 langues de site" }
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Travailler avec un fournisseur à 8 000 km",
+          "items": [
+            { "title": "Rythme de communication fixe", "text": "Point hebdomadaire avec photographies, liste des points ouverts et prochaines étapes — sans silence entre le lancement et l'expédition." },
+            { "title": "Points de validation", "text": "DFM, conception, première pièce et photographies d'expédition nécessitent chacun votre confirmation avant l'étape suivante." },
+            { "title": "Un fuseau horaire compatible", "text": "Nous programmons les appels sur les plages communes avec les matinées européennes et nord-américaines et répondons par e-mail sous un jour ouvré." },
+            { "title": "Logistique export", "text": "Emballage, marquage, Incoterms et documentation préparés selon les exigences d'importation de l'UE et d'Amérique du Nord." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Dossier documentaire par commande",
+          "items": [
+            "Documents DFM et de conception tels que diffusés",
+            "Certificats matière et de traitement thermique",
+            "Rapport de contrôle des caractéristiques critiques",
+            "Rapport d'essai ou de première pièce avec photographies",
+            "Liste de colisage et documents d'expédition"
+          ],
+          "note": "Besoin d'un certificat, d'une norme ou d'un format de rapport spécifique pour votre système qualité ? Indiquez-le dans la demande de devis et nous confirmerons ce que nous pouvons fournir."
+        },
+        {
+          "type": "faq",
+          "title": "Questions fréquentes",
+          "items": [
+            { "q": "Que se passe-t-il après l'envoi d'une demande de devis ?", "a": "Un ingénieur analyse vos fichiers, revient avec des questions ouvertes ou une note de fabricabilité, puis vous recevez un devis détaillé ligne par ligne. L'analyse est réalisée par la personne qui pilotera le projet." },
+            { "q": "Quelles sont vos conditions commerciales ?", "a": "Les devis mentionnent clairement les Incoterms, le délai, les conditions de paiement et la durée de validité. Les conditions et l'échéancier de paiement habituels sont convenus projet par projet au stade du devis." },
+            { "q": "Livrez-vous en Europe et en Amérique du Nord ?", "a": "Oui — la majorité de notre activité est exportée. Nous expédions par voie aérienne ou maritime avec la documentation exigée par votre transitaire ou votre commissionnaire en douane." }
+          ]
+        }
+      ]
+    },
+    "quality": {
+      "hero": {
+        "eyebrow": "Contrôle qualité et inspection",
+        "title": "La qualité se planifie dans le DFM, puis se prouve avant l'expédition.",
+        "lead": "Aucun moule, outil ou lot ne quitte notre atelier sans données de mesure. Cette page indique ce que nous contrôlons, comment, et quels documents vous recevez avec chaque commande."
+      },
+      "blocks": [
+        {
+          "type": "cards",
+          "title": "Nos principes qualité",
+          "items": [
+            { "title": "Prévenir avant d'inspecter", "text": "La plupart des défauts se décident en conception et au réglage. Les constats DFM, les tolérances compatibles avec la sécurité acier et les contrôles en cours empêchent le rebut au lieu de le trier." },
+            { "title": "Caractéristiques critiques nommées tôt", "text": "Nous convenons avec vous des dimensions et surfaces critiques, et ce sont celles qui sont mesurées et reportées intégralement." },
+            { "title": "Des données, pas des adjectifs", "text": "Les rapports contiennent les valeurs mesurées par rapport au nominal et à la tolérance du plan — et non des formules comme \"dans la tolérance\"." },
+            { "title": "Des engagements que nous pouvons documenter", "text": "Nous n'annonçons que les capacités et certifications que nous pouvons justifier par des documents. Le périmètre de certification est confirmé dans chaque devis." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Flux d'inspection",
+          "items": [
+            { "title": "Contrôle des matières à réception", "text": "Aciers, inserts, composants standard et résines sont contrôlés par rapport à la commande et au certificat de l'aciérie avant utilisation." },
+            { "title": "Contrôle en cours de fabrication", "text": "Les opérations critiques sont mesurées sur la fiche de gamme — après ébauche, traitement thermique, finition et électro-érosion à fil." },
+            { "title": "Contrôle dimensionnel final", "text": "Mesure CMM, vision et état de surface de toutes les caractéristiques critiques par rapport au plan validé." },
+            { "title": "Validation par essai / première pièce", "text": "Les échantillons T1 ou les premières pièces embouties sont mesurés, comparés au plan et documentés avec les relevés de paramètres." },
+            { "title": "Revue avant expédition", "text": "Dossier documentaire, pièces de rechange, marquage et emballage sont contrôlés par rapport à la liste avant la fermeture de la caisse." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Méthodes d'inspection",
+          "rows": [
+            { "k": "Mesure tridimensionnelle", "v": "CMM pour les géométries prismatiques et gauches, les positions de perçages et les profils" },
+            { "k": "Mesure optique", "v": "Mesure par vision et projection de profil pour les petites caractéristiques et les contours 2D" },
+            { "k": "Surfaces", "v": "Mesure de rugosité sur les surfaces fonctionnelles et esthétiques" },
+            { "k": "Dureté", "v": "Contrôles de dureté sur les inserts et poinçons traités" },
+            { "k": "Essais fonctionnels", "v": "Épreuve de pression et d'étanchéité des circuits d'eau, essai de débit des circuits conformes, contrôles d'éjection et de verrouillage" },
+            { "k": "Documentation", "v": "Rapport dimensionnel avec valeurs nominales, mesurées et écarts ; certificats joints" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Documents que vous recevez",
+          "items": [
+            "Rapport de contrôle dimensionnel des caractéristiques critiques",
+            "Certificats matière et de traitement thermique",
+            "Rapport d'essai / de première pièce avec relevé de paramètres et photographies",
+            "Plans du moule ou de l'outil et liste de pièces de rechange",
+            "Liste de colisage et documents d'expédition"
+          ],
+          "note": "Si votre système qualité exige un certificat, un format d'inspection ou un rapport de première article spécifique, indiquez-le dans la demande de devis. Nous confirmons ce que nous pouvons fournir avant de chiffrer."
+        },
+        {
+          "type": "faq",
+          "title": "Questions fréquentes",
+          "items": [
+            { "q": "Êtes-vous certifiés ISO 9001 ?", "a": "Notre système qualité suit des procédures documentées pour le contrôle à réception, le contrôle en cours de fabrication et le contrôle final. Le statut de certification est indiqué dans chaque devis, et la documentation nécessaire à votre qualification fournisseur est fournie sur demande." },
+            { "q": "Pouvez-vous contrôler selon nos standards de plan ?", "a": "Oui — envoyez votre plan avec les GD&T et l'exigence d'inspection, et nous reportons les valeurs mesurées par rapport à vos références et à vos tolérances." },
+            { "q": "Que se passe-t-il si la première pièce n'est pas conforme ?", "a": "Nous corrigeons l'outil et relançons les essais à nos frais avant expédition. Vous validez l'échantillon avant la libération de l'outil ou des pièces." }
+          ]
+        }
+      ]
+    },
+    "about": {
+      "hero": {
+        "eyebrow": "À propos de JUMOIM",
+        "title": "Un atelier d'outillage chinois qui travaille comme les acheteurs européens l'attendent.",
+        "lead": "JUMOIM est un partenaire d'outillage et de fabrication de précision pour les OEM industriels. Nous combinons conception et fabrication de moules et d'outils en interne, usinage CNC et impression 3D métal avec une communication projet claire, documentée et en anglais."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Qui nous sommes",
+          "body": [
+            "JUMOIM réalise des moules d'injection plastique de précision — y compris des inserts à refroidissement conforme —, des outils d'emboutissage métal de précision, des composants usinés CNC et des pièces imprimées en 3D métal. Nos clients sont des OEM industriels et des fournisseurs Tier-1 en Europe, en Amérique du Nord et sur d'autres marchés d'export, qui attendent des outillages et des pièces conformes à leurs plans, livrés à l'heure, avec une documentation exploitable.",
+            "Nous sommes basés en Chine et communiquons en anglais. Chaque projet dispose d'un ingénieur responsable, de points de validation écrits et d'un dossier documentaire à la livraison — car c'est ce qui rend un fournisseur à l'autre bout du monde utilisable plutôt que risqué."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Notre façon de travailler",
+          "items": [
+            { "title": "La fabricabilité d'abord", "text": "Nous préférons vous dire qu'une conception est coûteuse à réaliser plutôt que de le découvrir en essai. Les constats DFM sont rédigés et envoyés avant le devis." },
+            { "title": "Points de validation", "text": "DFM, conception, première pièce et photographies d'expédition sont validés par vous avant que le projet n'avance." },
+            { "title": "Décisions documentées", "text": "Modifications, paramètres et résultats de contrôle sont enregistrés et partagés, afin que votre service qualité puisse auditer l'affaire." },
+            { "title": "Périmètre honnête", "text": "Si un process est mieux réalisé ailleurs, ou si une tolérance dépasse notre capacité, nous le disons dans le devis." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Qui fait quoi sur votre projet",
+          "items": [
+            { "title": "Ingénieur projet", "text": "Votre interlocuteur unique : DFM, devis, approbation de conception, planification et rapports d'avancement." },
+            { "title": "Concepteurs d'outils et programmeurs FAO", "text": "Conception de moules et d'outils, concept de refroidissement, stratégie d'usinage, montages et données de coupe." },
+            { "title": "Outilleurs et opérateurs machine", "text": "CNC, EDM, électro-érosion à fil, rectification, ajustage, assemblage et impression — celles et ceux qui réalisent l'outil." },
+            { "title": "Ingénieur qualité", "text": "Planification de l'inspection, mesure, documentation des essais et revue finale de libération." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Nos engagements envers les clients export",
+          "items": [
+            "Première réponse technique à une demande de devis sous un jour ouvré (objectif)",
+            "Constats DFM écrits avant le devis",
+            "Communication en anglais avec un ingénieur projet nommé",
+            "Documentation export, emballage et Incoterms préparés par commande",
+            "Confidentialité : signature d'un NDA avant tout échange de données, sur demande"
+          ]
+        }
+      ]
+    }
+  },
+  "cases": {
+    "hero": {
+      "eyebrow": "Études de cas",
+      "title": "Études d'application d'ingénierie",
+      "lead": "Chaque étude présente la contrainte, la décision d'ingénierie, la façon dont nous l'avons vérifiée et ce qui a changé. Elles décrivent notre méthode pour les problèmes typiques de chaque process."
+    },
+    "note": {
+      "title": "À propos de ces études",
+      "text": "Ce sont des illustrations de capacité, et non des dossiers clients. Les noms de clients, les plans et les données de projet restent confidentiels. Les enregistrements et références spécifiques à un projet sont partagés avec les acheteurs qualifiés sous NDA."
+    },
+    "filters": {
+      "all": "Tous",
+      "plasticMold": "Moule plastique",
+      "conformalCooling": "Refroidissement conforme",
+      "metalMold": "Outil d'emboutissage",
+      "cnc": "Usinage CNC",
+      "metal3d": "Impression 3D métal",
+      "integrated": "Programme intégré"
+    },
+    "labels": {
+      "scope": "Périmètre",
+      "challenge": "Défi technique",
+      "approach": "Démarche de fabrication",
+      "verification": "Vérification",
+      "outcome": "Résultat",
+      "specs": "Paramètres clés",
+      "related": "Capacités associées",
+      "similar": "Demander un projet similaire",
+      "division": "Division"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contact et demande de devis",
+      "title": "Demander un devis technique",
+      "lead": "Dites-nous ce que vous devez faire fabriquer et envoyez vos plans. Un ingénieur analyse les fichiers et répond par un avis de fabricabilité et un devis détaillé."
+    },
+    "channels": {
+      "title": "Vous préférez écrire directement ?",
+      "emailLabel": "E-mail",
+      "emailNote": "Joignez directement les plans STEP, DWG ou PDF à l'e-mail.",
+      "whatsappLabel": "WhatsApp",
+      "whatsappNote": "Envoyez une photo de la pièce ou une capture d'écran du plan.",
+      "responseLabel": "Délai de réponse",
+      "responseValue": "Première réponse technique sous un jour ouvré (lun–sam, UTC+8).",
+      "languageLabel": "Communication",
+      "languageValue": "En anglais, avec un ingénieur projet nommé."
+    },
+    "checklist": {
+      "title": "Ce qu'il faut envoyer pour un devis rapide et précis",
+      "items": [
+        "Modèle 3D (STEP / IGES / X_T) et, si disponible, un plan 2D avec tolérances",
+        "Préférence de matière ou de résine — ou indiquez la fonction de la pièce et nous en proposerons une",
+        "Quantité annuelle ou par lot estimée et date de livraison souhaitée",
+        "Dimensions critiques, finition de surface et toute norme que la pièce doit respecter",
+        "Outillage ou échantillons existants, si vous souhaitez une reproduction ou une réparation"
+      ]
+    },
+    "nda": {
+      "title": "Confidentialité",
+      "text": "Vos fichiers servent uniquement à évaluer et réaliser votre projet et ne sont jamais partagés avec des tiers. Nous signons votre NDA sur demande avant tout échange de données — ou fournissons le nôtre."
+    },
+    "form": {
+      "title": "Demander un devis technique",
+      "lead": "Les champs marqués * sont obligatoires. Rien n'est envoyé automatiquement — après avoir rempli ce formulaire, vous choisissez de l'envoyer par e-mail ou WhatsApp.",
+      "name": "Votre nom",
+      "namePh": "Prénom et nom",
+      "company": "Société",
+      "companyPh": "Société ou organisation",
+      "country": "Pays / région",
+      "countryPh": "p. ex. France",
+      "email": "E-mail professionnel",
+      "emailPh": "vous@entreprise.com",
+      "projectType": "Type de projet",
+      "projectTypes": [
+        "Moule d'injection de précision",
+        "Moule à refroidissement conforme",
+        "Outil d'emboutissage métal",
+        "Usinage CNC",
+        "Impression 3D métal",
+        "Je ne sais pas encore — merci de me conseiller"
+      ],
+      "material": "Matière ou résine",
+      "materialPh": "p. ex. P20 / S136 / PA66-GF30 / 6061-T6",
+      "quantity": "Quantité estimée",
+      "quantityPh": "p. ex. 1 moule / 5 000 pièces par an",
+      "tolerance": "Exigence de tolérance",
+      "tolerancePh": "p. ex. ±0.02 mm sur les dimensions critiques",
+      "surfaceFinish": "Finition de surface",
+      "surfaceFinishPh": "p. ex. SPI B1, Ra 0.4, anodisé",
+      "targetDate": "Livraison cible",
+      "targetDatePh": "p. ex. sous 10 semaines",
+      "description": "Description technique",
+      "descriptionPh": "Fonction de la pièce, caractéristiques critiques, volume annuel, outillage existant, normes à respecter…",
+      "filesTitle": "Fichiers de plans",
+      "filesNote": "Les fichiers ne sont pas téléversés sur ce site. Joignez les fichiers STEP, IGES, STL, DWG, DXF ou PDF à l'e-mail que nous préparons pour vous.",
+      "submit": "Préparer ma demande",
+      "required": "Obligatoire",
+      "errorRequired": "Ce champ est obligatoire.",
+      "errorEmail": "Saisissez une adresse e-mail professionnelle valide.",
+      "handoffTitle": "Votre demande est prête — choisissez le mode d'envoi",
+      "handoffLead": "Rien n'a encore été envoyé. Envoyez-la par e-mail ou WhatsApp ; le numéro de référence permet de tracer votre projet.",
+      "referenceLabel": "Référence",
+      "sendEmail": "Envoyer par e-mail",
+      "sendWhatsapp": "Envoyer par WhatsApp",
+      "attachNote": "Joignez vos fichiers 3D et 2D à l'e-mail avant l'envoi.",
+      "composedNote": "Le texte de la demande est rédigé en anglais afin que nos ingénieurs puissent le traiter sans délai.",
+      "edit": "Modifier les informations",
+      "copy": "Copier le texte de la demande",
+      "copied": "Copié"
+    }
+  },
+  "footer": {
+    "blurb": "Moules d'injection de précision, refroidissement conforme, outils d'emboutissage, usinage CNC et impression 3D métal pour les OEM industriels en Europe, en Amérique du Nord et dans le monde entier.",
+    "divisionsTitle": "Capacités",
+    "companyTitle": "Entreprise",
+    "contactTitle": "Contact",
+    "languagesTitle": "Langues",
+    "rights": "Tous droits réservés.",
+    "note": "Les devis sont établis projet par projet. Les données techniques de ce site sont confirmées dans le devis de chaque commande."
+  },
+  "notFound": {
+    "eyebrow": "Erreur 404",
+    "title": "Cette page n'existe pas.",
+    "lead": "La page a peut-être été déplacée ou le lien est incomplet. Utilisez la navigation ou contactez-nous directement — un ingénieur vous répondra.",
+    "cta": "Aller à la page d'accueil"
+  }
+}

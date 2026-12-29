@@ -39,3 +39,28 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel
+# --- JUMOIM release hygiene (GitHub / Vercel publishing) ---
+# Environment and secrets (existing ".env*" rule above is kept; example files may be committed)
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output (node_modules / .next / out covered above as well)
+/out/
+
+# Vercel local link configuration
+/.vercel/
+
+# Deployment archives and generated packages (deploy/*.md, deploy/nginx and scripts stay tracked)
+/deploy/dist/
+
+# Archived legacy website and quarantined accidental files
+/_archive/
+/_quarantine/
+
+# Logs and temporary files
+*.log
+*.tmp
+Thumbs.db

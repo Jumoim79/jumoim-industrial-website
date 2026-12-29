@@ -1,0 +1,924 @@
+{
+  "meta": {
+    "pages": {
+      "home": {
+        "title": "Moldes de injeção de precisão, estampos de estampagem e peças maquinadas | JUMOIM",
+        "description": "A JUMOIM fabrica moldes de injeção de precisão para plástico com arrefecimento conforme, estampos de estampagem metálica, peças maquinadas por CNC e componentes metálicos impressos em 3D para fabricantes OEM industriais da Europa e da América do Norte."
+      },
+      "plasticMold": {
+        "title": "Moldes de injeção de plástico de precisão | JUMOIM",
+        "description": "Conceção e fabrico de moldes de injeção: multicavidade, câmara quente, 2K e de plano de separação apertado, com revisão DFM, insertos de arrefecimento conforme fabricados internamente, ensaios documentados e relatório dimensional."
+      },
+      "conformalCooling": {
+        "title": "Moldes com arrefecimento conforme | JUMOIM",
+        "description": "Insertos e machos de arrefecimento conforme com canais impressos que acompanham a geometria da peça: ciclos mais curtos, menos empenamento e menos afundamentos. Concebidos, impressos e acabados internamente."
+      },
+      "metalMold": {
+        "title": "Estampos de estampagem metálica de precisão | JUMOIM",
+        "description": "Estampos progressivos, compostos e de transferência para chapa metálica: corte, conformação, dobragem e aparo, com desenvolvimento da tira, projeto do estampo, ensaios e inspeção de peças."
+      },
+      "cnc": {
+        "title": "Maquinação CNC de peças metálicas e plásticas de precisão | JUMOIM",
+        "description": "Fresagem e torneamento CNC de 3, 4 e 5 eixos para carcaças, insertos, placas e protótipos de tolerância apertada em alumínio, inox, aço para ferramentas, ligas de cobre e plásticos técnicos."
+      },
+      "metal3d": {
+        "title": "Impressão 3D em metal (LPBF) | JUMOIM",
+        "description": "Fusão laser em leito de pó para insertos de molde com arrefecimento conforme, estruturas leves e peças metálicas funcionais, com alívio de tensões, maquinação, polimento e inspeção internos."
+      },
+      "capabilities": {
+        "title": "Capacidades de fabrico | JUMOIM",
+        "description": "Como trabalha a JUMOIM: fresagem CNC, EDM, EDM por fio, retificação, impressão 3D em metal, polimento, montagem e metrologia, além dos formatos de ficheiro, da documentação e do fluxo de projeto que utilizamos."
+      },
+      "quality": {
+        "title": "Controlo de qualidade e inspeção | JUMOIM",
+        "description": "A qualidade é planeada na fase de DFM e verificada antes do envio: controlos de material à receção, inspeção em processo, medição por CMM e visão, validação de ensaios e documentação completa por encomenda."
+      },
+      "about": {
+        "title": "Parceiro de ferramentas de precisão e fabrico | JUMOIM",
+        "description": "A JUMOIM é um parceiro chinês de ferramentas de precisão e fabrico para fabricantes OEM industriais da Europa e da América do Norte, com comunicação técnica em inglês desde o DFM até à entrega."
+      },
+      "cases": {
+        "title": "Estudos de aplicação de engenharia | JUMOIM",
+        "description": "Seis estudos de aplicação que mostram como a JUMOIM aborda problemas de moldes de injeção, arrefecimento conforme, estampos de estampagem, maquinação CNC e impressão 3D em metal: método, parâmetros e resultado."
+      },
+      "contact": {
+        "title": "Pedir um orçamento técnico | JUMOIM",
+        "description": "Envie os seus desenhos, material, quantidade e requisitos de tolerância. A JUMOIM responde com uma revisão de fabricabilidade e um orçamento, por e-mail ou WhatsApp, tratado por um engenheiro."
+      }
+    }
+  },
+  "nav": {
+    "home": "Início",
+    "capabilities": "Capacidades",
+    "quality": "Qualidade",
+    "cases": "Casos práticos",
+    "company": "Empresa",
+    "plasticMold": "Molde de plástico de precisão",
+    "conformalCooling": "Molde com arrefecimento conforme",
+    "metalMold": "Estampo de estampagem de precisão",
+    "cnc": "Maquinação CNC",
+    "metal3d": "Impressão 3D em metal",
+    "allCapabilities": "Capacidades de fabrico",
+    "about": "Sobre a JUMOIM",
+    "contact": "Contacto e RFQ",
+    "quote": "Pedir orçamento",
+    "menu": "Menu"
+  },
+  "common": {
+    "home": "Início",
+    "explore": "Explorar",
+    "learnMore": "Saber mais",
+    "requestQuote": "Pedir um orçamento técnico",
+    "whatsapp": "Falar com um engenheiro por WhatsApp",
+    "emailUs": "Escrever à equipa técnica",
+    "viewAllCases": "Ver todos os estudos de aplicação",
+    "readStudy": "Ler o estudo",
+    "breadcrumb": "Caminho de navegação",
+    "skip": "Avançar para o conteúdo principal",
+    "responseNote": "Primeira resposta técnica num dia útil (seg–sáb, UTC+8).",
+    "relatedPages": "Capacidades relacionadas",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "close": "Fechar",
+    "language": "Idioma",
+    "switchLanguage": "Mudar de idioma",
+    "confidential": "Os desenhos são confidenciais. É possível assinar um NDA antes de partilhar ficheiros.",
+    "formatsLabel": "Formatos com que trabalhamos"
+  },
+  "divisions": {
+    "plasticMold": {
+      "name": "Molde de plástico de precisão",
+      "summary": "Moldes de injeção concebidos, maquinados, ajustados e ensaiados sob o mesmo teto: de um molde ponte de uma cavidade a um molde de produção multicavidade com câmara quente.",
+      "points": ["Moldes multicavidade e de família", "Sistemas de câmara quente e 2K", "Controlo rigoroso do plano de separação e das rebarbas"]
+    },
+    "conformalCooling": {
+      "name": "Molde com arrefecimento conforme",
+      "summary": "Canais de arrefecimento impressos que acompanham a geometria da peça em vez de linhas retas furadas: o núcleo da nossa tecnologia de ferramentas.",
+      "points": ["Insertos e machos impressos", "Análise de tempo de ciclo e empenamento", "Ferramentas híbridas: convencionais e impressas"]
+    },
+    "metalMold": {
+      "name": "Estampo de estampagem de precisão",
+      "summary": "Estampos progressivos, compostos e de transferência para chapa metálica, desde o desenvolvimento da tira até à aprovação da primeira peça.",
+      "points": ["Estampos progressivos e compostos", "Corte, conformação, dobragem e aparo", "Manutenção de estampos e punções sobressalentes"]
+    },
+    "parts": {
+      "name": "Fabrico de peças de precisão",
+      "summary": "Duas vias complementares para peças metálicas: maquinação CNC subtrativa e impressão 3D em metal aditiva, frequentemente combinadas num único componente.",
+      "points": ["CNC de 3 / 4 / 5 eixos", "Impressão 3D em metal LPBF", "Protótipos e produção de baixo volume"]
+    },
+    "cnc": {
+      "name": "Maquinação CNC",
+      "summary": "Peças fresadas e torneadas em alumínio, inox, aço para ferramentas, ligas de cobre e plásticos técnicos, com tolerâncias apertadas e documentadas.",
+      "points": ["Fresagem simultânea de 5 eixos", "Torneamento de precisão e torneamento-fresagem", "Coordenação de acabamentos superficiais"]
+    },
+    "metal3d": {
+      "name": "Impressão 3D em metal",
+      "summary": "Fusão laser em leito de pó para insertos de arrefecimento conforme, geometrias complexas e peças metálicas funcionais, acabadas nas nossas próprias máquinas.",
+      "points": ["Insertos de arrefecimento conforme", "Peças otimizadas topologicamente", "Alívio de tensões, maquinação e polimento"]
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Ferramentas de precisão e fabrico avançado",
+      "title": "Moldes, estampos e peças de precisão, concebidos segundo os seus desenhos.",
+      "lead": "A JUMOIM é um parceiro de fabrico com base na China para fabricantes OEM industriais da Europa e da América do Norte. Construímos moldes de injeção de precisão — com o arrefecimento conforme como tecnologia central —, estampos de estampagem, peças maquinadas por CNC e componentes metálicos impressos em 3D, com apoio técnico em inglês desde o DFM até ao envio.",
+      "bullets": [
+        "Revisão DFM dos seus ficheiros STEP e desenhos 2D antes de orçamentar",
+        "Insertos de arrefecimento conforme impressos e acabados internamente",
+        "Um engenheiro de projeto responsável desde o arranque até à entrega"
+      ],
+      "imageAlt": "Inserto de molde de injeção de precisão sobre uma mesa de maquinação"
+    },
+    "statLabels": [
+      "Tolerância de precisão em ajustes críticos, confirmada no seu desenho",
+      "Objetivo de primeira resposta técnica à sua RFQ",
+      "Divisões principais: moldes de plástico, estampos metálicos, peças de precisão",
+      "Das cotas críticas medidas e comunicadas antes do envio"
+    ],
+    "capabilities": {
+      "eyebrow": "01 — Capacidades principais",
+      "title": "Três divisões de fabrico, uma só equipa de engenharia",
+      "lead": "Cada projeto começa com uma revisão de fabricabilidade, não com uma lista de preços. Escolha a divisão de que a sua peça precisa ou envie o desenho e indicaremos qual é a via mais económica."
+    },
+    "process": {
+      "eyebrow": "02 — Como trabalhamos",
+      "title": "Do desenho à entrega, em seis passos controlados",
+      "lead": "Sabe sempre em que passo está o seu projeto, quem nele trabalha e que documento vem a seguir.",
+      "steps": [
+        { "title": "Revisão do desenho e dos requisitos", "text": "Lemos os seus ficheiros 3D e 2D, o volume, o material e as normas e enumeramos por escrito todos os pontos em aberto." },
+        { "title": "DFM e orçamento", "text": "Um relatório de fabricabilidade com riscos e alternativas, mais um orçamento discriminado por rubricas, não um preço global único." },
+        { "title": "Conceção da ferramenta ou do processo", "text": "Projeto do molde ou do estampo, desenvolvimento da tira, conceito de arrefecimento e plano de maquinação, emitidos para a sua aprovação antes de cortar aço." },
+        { "title": "Fabrico de precisão", "text": "Fresagem CNC, EDM, EDM por fio, retificação e impressão 3D em metal internamente, com controlos em processo em cada operação." },
+        { "title": "Inspeção e ensaios", "text": "Medição por CMM e visão, ensaios com registo de parâmetros e correções até a peça cumprir o desenho." },
+        { "title": "Entrega e documentação", "text": "Desenhos da ferramenta, certificados de material, relatório de inspeção, lista de peças sobressalentes e lista de embalagem, prontos para exportação." }
+      ]
+    },
+    "advantages": {
+      "eyebrow": "03 — Porquê a JUMOIM",
+      "title": "Disciplina de engenharia que pode auditar",
+      "lead": "Não competimos com slogans. Estas são as práticas de trabalho que tornam seguro comprar a um fabricante de ferramentas chinês a partir da Europa e da América do Norte.",
+      "items": [
+        { "title": "Um engenheiro, um único interlocutor", "text": "Um único engenheiro de projeto é responsável pelo seu trabalho desde o DFM até ao envio e responde em inglês, sem transferências comerciais." },
+        { "title": "Arrefecimento conforme interno", "text": "Concebemos, imprimimos e acabamos os insertos impressos nós próprios, pelo que a tecnologia é aplicada onde traz valor e não é vendida por defeito." },
+        { "title": "Decisões documentadas", "text": "As conclusões do DFM, as alterações de projeto, os parâmetros de ensaio e os resultados de inspeção são registados e partilhados consigo." },
+        { "title": "Preparados para exportar", "text": "Incoterms, embalagem, marcação e documentação são preparados segundo os requisitos aduaneiros e dos transportadores da UE e da América do Norte." }
+      ]
+    },
+    "industries": {
+      "eyebrow": "04 — Setores",
+      "title": "Onde os nossos moldes e peças trabalham",
+      "items": [
+        { "title": "Automóvel", "text": "Interiores, componentes sob o capô, carcaças eletrónicas e suportes estruturais, incluindo apoio a programas de fornecedores Tier-1." },
+        { "title": "Médico e diagnóstico", "text": "Descartáveis, carcaças de diagnóstico, peças para fluidos e ferramentas de precisão com validação documentada." },
+        { "title": "Eletrónica de consumo", "text": "Invólucros, conectores e suportes de ótica de precisão onde os defeitos estéticos não são admissíveis." },
+        { "title": "Equipamento industrial", "text": "Carcaças, engrenagens, vedantes, coletores e peças de automação fabricados segundo desenho ou reparados a partir de ferramentas gastas." },
+        { "title": "Embalagem", "text": "Tampas, fechos, recipientes de parede fina e moldes de alta cavitação construídos para estabilidade de ciclo." },
+        { "title": "Energia e eletricidade", "text": "Isoladores, peças de barramento, conectores e componentes de gestão térmica em plásticos técnicos e ligas de cobre." }
+      ]
+    },
+    "cases": {
+      "eyebrow": "05 — Trabalhos selecionados",
+      "title": "Estudos de aplicação de engenharia",
+      "lead": "Como abordamos problemas reais de engenharia em cada processo: a restrição, a decisão, a verificação e o resultado."
+    },
+    "quality": {
+      "eyebrow": "06 — Qualidade",
+      "title": "Medido, documentado, rastreável",
+      "lead": "A qualidade é integrada na fase de DFM e comprovada antes de o envio sair. Todas as encomendas recebem um conjunto documental, o peça-o ou não.",
+      "points": [
+        "Controlo à receção do aço, dos insertos e dos componentes normalizados face ao certificado",
+        "Inspeção em processo após cada operação crítica, registada na folha de percurso",
+        "Medição por CMM, visão e rugosidade de cada característica crítica",
+        "Validação de ensaio / primeira peça com registo de parâmetros e relatório de amostras"
+      ],
+      "cta": "Ver como inspecionamos"
+    },
+    "cta": {
+      "eyebrow": "Iniciar um projeto",
+      "title": "Tem um desenho? Comece por uma revisão técnica.",
+      "lead": "Envie os seus ficheiros, material, quantidade e tolerância. Recebe uma opinião de fabricabilidade e um orçamento discriminado, não um preço automático."
+    }
+  },
+  "pages": {
+    "plasticMold": {
+      "hero": {
+        "eyebrow": "Molde de plástico de precisão",
+        "title": "Moldes de injeção construídos para produzir, com fiabilidade e segundo o desenho.",
+        "lead": "De um molde ponte de uma cavidade a um molde de produção multicavidade com câmara quente: concebemos, maquinamos, ajustamos, furamos, ensaiamos e documentamos a ferramenta antes do envio."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Um molde é um ativo de produção, não uma encomenda de maquinação",
+          "body": [
+            "Antes de cortar o aço revemos a sua peça quanto a ângulo de saída, espessura de parede, contração, posição do ponto de injeção, extração e tolerâncias com margem de segurança no aço, e entregamos as conclusões por escrito juntamente com o orçamento.",
+            "A maquinação, o EDM, o EDM por fio, a retificação, o ajuste e os ensaios decorrem sob o mesmo teto, pelo que a responsabilidade não se dilui entre subcontratados. Quando um inserto beneficia de arrefecimento conforme, imprimimo-lo internamente e acabamo-lo de forma convencional."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Tipos de molde que construímos",
+          "items": [
+            { "title": "Moldes de produção multicavidade", "text": "Distribuição de canais equilibrada e aços técnicos para séries longas e uma qualidade de peça estável." },
+            { "title": "Sistemas de câmara quente e 2K", "text": "Sistemas de ponta quente e válvula de agulha, configurações bicomponente e de sobremoldação com gestão térmica planeada na fase de projeto." },
+            { "title": "Peças de precisão com tolerâncias apertadas", "text": "Moldes para componentes médicos, eletrónicos e óticos onde a planura, a precisão da cavidade e a rebarba no plano de separação são críticas." },
+            { "title": "Ferramentas de protótipo e ponte", "text": "Molde rápido e económico para validar a funcionalidade antes de assumir o aço de produção." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Envelope de capacidade típico",
+          "note": "Os valores são confirmados face ao seu desenho no orçamento: nunca orçamentamos uma tolerância que não conseguimos medir.",
+          "rows": [
+            { "k": "Tamanho do molde", "v": "Planeado segundo a tonelagem da prensa e o tamanho da peça" },
+            { "k": "Cavitação", "v": "De uma cavidade a moldes multicavidade e de família" },
+            { "k": "Tolerância em ajustes críticos", "v": "Classe ±0.01 mm, confirmada segundo desenho" },
+            { "k": "Acabamento superficial", "v": "Polido, texturado (VDI / SPI) ou segundo especificação" },
+            { "k": "Sistemas de alimentação", "v": "Canal frio, câmara quente, válvula de agulha, 2K" },
+            { "k": "Aços", "v": "P20 · 718H · NAK80 · S136 · H13 e equivalentes" },
+            { "k": "Ensaios", "v": "Amostra T1, relatório dimensional e registo de parâmetros antes do envio" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Como decorre o projeto",
+          "items": [
+            { "title": "Revisão do desenho e dos requisitos", "text": "São verificados os seus ficheiros 3D/2D, a resina, os volumes e as normas, e são colocadas por escrito as questões em aberto." },
+            { "title": "DFM e orçamento", "text": "Relatório de fabricabilidade com pontos de risco, proposta de ponto de injeção e de arrefecimento e orçamento discriminado." },
+            { "title": "Projeto do molde e aprovação", "text": "Projeto 3D completo do molde: plano de separação, extração, arrefecimento, respiros e tolerâncias com margem no aço, emitido para a sua aprovação." },
+            { "title": "Maquinação, EDM e ajuste", "text": "Macho e cavidade maquinados e acabados internamente; insertos impressos onde o arrefecimento conforme traz valor." },
+            { "title": "Ensaios e afinação de parâmetros", "text": "Ensaio T1, medição de amostras e afinação de parâmetros até a peça cumprir o desenho." },
+            { "title": "Documentação e envio", "text": "Desenhos da ferramenta, relatório de ensaios, relatório dimensional, lista de peças sobressalentes e lista de embalagem." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Resinas e materiais que moldamos",
+          "items": [
+            { "title": "Plásticos técnicos", "items": ["ABS / PC-ABS", "PA6 e PA66 (com fibra de vidro)", "POM", "PBT / PET", "PP / PE"] },
+            { "title": "Plásticos de elevado desempenho", "items": ["PEEK / PEI", "PPS", "LCP", "TPU / TPE", "PA com retardantes de chama"] },
+            { "title": "Multimaterial", "items": ["Combinações 2K rígido-macio", "Sobremoldação sobre inserto", "Sobremoldação de metal sobre plástico"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Verificação antes do envio",
+          "items": [
+            "Certificados de aço e de tratamento térmico da siderurgia ou do fornecedor do tratamento",
+            "Relatório dimensional completo por CMM e visão das características críticas",
+            "Ensaio de amostras T1 com registo de parâmetros e fotografias das amostras",
+            "Teste de pressão e de estanquidade dos circuitos de água",
+            "Verificação funcional de fecho, extração e bloqueios"
+          ],
+          "note": "A documentação do sistema de qualidade é emitida por encomenda. Se o seu programa exigir uma certificação específica, indique-a na RFQ e confirmaremos o âmbito no orçamento."
+        },
+        {
+          "type": "checklist",
+          "title": "Aplicações típicas",
+          "items": [
+            "Componentes de interior e sob o capô para o setor automóvel",
+            "Descartáveis médicos e carcaças de diagnóstico",
+            "Invólucros e conectores de eletrónica de consumo",
+            "Tampas, fechos e recipientes de parede fina para embalagem",
+            "Válvulas, vedantes e componentes de bomba industriais"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Perguntas frequentes",
+          "items": [
+            { "q": "Concebem o molde ou fabricam a partir do nosso projeto de molde?", "a": "Ambas as coisas. Podemos partir da sua peça 3D aprovada e conceber o molde em torno dela, ou fabricar segundo o seu projeto completo de molde; em ambos os casos devolvemos uma revisão de fabricabilidade." },
+            { "q": "Como são protegidos os nossos desenhos?", "a": "Os ficheiros do projeto são guardados em pastas com controlo de acesso, utilizados apenas no seu projeto e nunca partilhados com terceiros. Assinamos um NDA a pedido antes de receber dados." },
+            { "q": "Podem dar apoio ao molde depois de estar na Europa?", "a": "Sim. A ferramenta é enviada com uma lista de peças sobressalentes e orientações de manutenção, e apoiamos a resolução de problemas por vídeo ou e-mail; o apoio presencial é acordado por projeto." }
+          ]
+        }
+      ]
+    },
+    "conformalCooling": {
+      "hero": {
+        "eyebrow": "Tecnologia central",
+        "title": "Arrefecimento conforme: deixar que o canal siga o calor.",
+        "lead": "Os circuitos furados só vão em linha reta. Os canais impressos vão onde está o calor — em torno de machos, sob pontos quentes e dentro de nervos profundos —, para que a peça arrefeça de forma uniforme e o ciclo fique mais curto."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Porque muda a economia de um molde",
+          "body": [
+            "O arrefecimento convencional está limitado pela furação reta: cada canal mantém a sua distância à superfície da cavidade, os pontos quentes arrefecem por último e a peça é extraída enquanto ainda está a contrair. O resultado são ciclos mais longos, empenamento, afundamentos e tensões residuais.",
+            "Um canal conforme mantém uma distância quase constante à parede da cavidade. O molde arrefece de forma uniforme, o ciclo é frequentemente bastante mais curto e a estabilidade dimensional da peça melhora. Em muitos programas, o custo adicional do inserto impresso é compensado pelo tempo de ciclo logo na primeira série de produção."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Três formas de o aplicar",
+          "items": [
+            { "title": "Insertos conformes impressos", "text": "O macho ou o inserto de cavidade é construído em metal por fusão laser em leito de pó com o circuito de arrefecimento integrado: a opção mais robusta para machos quentes e geometrias profundas." },
+            { "title": "Ferramentas híbridas", "text": "Insertos impressos combinados com uma base de molde maquinada convencional e componentes normalizados: arrefecimento conforme onde traz valor e peças padrão comprovadas em todo o resto." },
+            { "title": "Arrefecimento convencional redesenhado", "text": "Quando a impressão não se justifica, otimizamos defletores, borbulhadores, camisas conformes e tubos de calor, e mostramos-lhe a comparação térmica antes de decidir." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Como decorre um projeto de arrefecimento conforme",
+          "items": [
+            { "title": "Análise térmica", "text": "Analisamos a espessura de parede, os pontos quentes e os defeitos ligados ao arrefecimento que nos indicar, e estimamos o ganho em tempo de ciclo." },
+            { "title": "Conceção do arrefecimento", "text": "O traçado dos canais acompanha a superfície da cavidade com uma distância definida e uma espessura mínima entre circuitos, verificado quanto à imprimibilidade." },
+            { "title": "Impressão", "text": "O inserto é impresso no aço para ferramentas adequado, aliviado de tensões e verificado quanto à integridade e ao caudal dos canais internos." },
+            { "title": "Maquinação de acabamento", "text": "O inserto impresso é maquinado, retificado, ajustado e polido com o mesmo padrão de um inserto convencional." },
+            { "title": "Ensaios e validação", "text": "São testados o caudal e a pressão de arrefecimento e, em seguida, as amostras T1 e os dados de ciclo são comparados com o objetivo acordado consigo." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Regras de projeto com que trabalhamos",
+          "note": "Os valores finais são fixados na revisão de conceção do arrefecimento de cada projeto.",
+          "rows": [
+            { "k": "Posição do canal", "v": "Acompanha a superfície da cavidade a uma distância uniforme sempre que a geometria o permite" },
+            { "k": "Espessura mínima entre canais", "v": "Definida segundo material e pressão, verificada antes da impressão" },
+            { "k": "Secção do canal", "v": "Secção circular ou de forma livre escolhida em função do caudal e da imprimibilidade" },
+            { "k": "Configuração do circuito", "v": "Conceito em série, em paralelo ou de defletor conforme, equilibrado para um caudal uniforme" },
+            { "k": "Materiais", "v": "Aços para ferramentas adequados a fusão em leito de pó, ajustados à resina, à pressão e ao volume" },
+            { "k": "Verificação", "v": "Teste de caudal e pressão, medição da peça e comparação de ciclo face ao arrefecimento convencional" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "O que recebe",
+          "items": [
+            "Comparação do conceito de arrefecimento: convencional versus conforme, com o efeito esperado",
+            "Desenho do traçado dos canais e verificação de imprimibilidade",
+            "Registos de impressão e pós-processamento do inserto",
+            "Registo do teste de caudal e pressão",
+            "Relatório de ensaios com tempo de ciclo e resultados de medição da peça"
+          ]
+        },
+        {
+          "type": "list" ,
+          "title": "Onde o arrefecimento conforme traz mais valor",
+          "items": [
+            "Peças de parede espessa com afundamentos e vazios internos",
+            "Machos profundos, nervos altos e machos estreitos difíceis de arrefecer",
+            "Peças com requisitos exigentes de planura e empenamento",
+            "Programas de grande volume em que alguns segundos de ciclo são relevantes",
+            "Plásticos técnicos que necessitam de temperatura de molde uniforme para propriedades constantes"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Perguntas frequentes",
+          "items": [
+            { "q": "Quando não vale a pena o arrefecimento conforme?", "a": "Quando a peça é de parede fina e simples, quando a ferramenta não tem pontos quentes ou quando o volume é muito baixo. Dizemos-lho e propomos a solução convencional mais económica." },
+            { "q": "Os insertos impressos são menos duradouros do que os maquinados?", "a": "Um inserto impresso é aliviado de tensões, maquinado e polido como qualquer outro. Em aplicações exigentes pode ter uma vida inferior ao aço forjado, pelo que o recomendamos quando o benefício no arrefecimento supera esse aspeto e especificamos o material em conformidade." },
+            { "q": "É possível adaptar o arrefecimento conforme a um molde existente?", "a": "Muitas vezes sim. Se a construção do molde permitir substituir o macho convencional por um inserto impresso, avaliamos primeiro a ferramenta existente e orçamentamos a adaptação." }
+          ]
+        }
+      ]
+    },
+    "metalMold": {
+      "hero": {
+        "eyebrow": "Estampo de estampagem de precisão",
+        "title": "Estampos que mantêm a tolerância durante toda a campanha.",
+        "lead": "Estampos progressivos, compostos e de transferência para chapa metálica: partimos do desenvolvimento da tira e terminamos com uma primeira peça que cumpre o seu relatório dimensional."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Engenharia do estampo antes de o fabricar",
+          "body": [
+            "Um problema de estampagem decide-se normalmente no desenvolvimento da tira: aproveitamento do material, progressão, sequência de estações e os esforços que chegam à prensa. Desenvolvemos primeiro o traçado e verificamos a viabilidade da conformação, e depois construímos o estampo em torno dele.",
+            "Os insertos, punções, placas e componentes são maquinados, temperados, cortados por fio e ajustados internamente, pelo que o estampo que enviamos é aquele que ensaiámos."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Tipos de estampo que construímos",
+          "items": [
+            { "title": "Estampos progressivos", "text": "Estampos multiestação para corte, puncionamento, conformação, dobragem e aparo, com uma progressão definida e um projeto de portador de tira." },
+            { "title": "Estampos compostos", "text": "Corte e conformação num único curso, quando a planura, a concentricidade e a altura de rebarba são críticas em peças redondas ou simétricas." },
+            { "title": "Estampos de conformação e dobragem", "text": "Operações sequenciais de dobragem, embutidura profunda e recalque, com compensação do retorno elástico planeada desde o primeiro traçado." },
+            { "title": "Manutenção de estampos e sobressalentes", "text": "Punções, insertos, molas e peças de desgaste sobressalentes para estampos existentes, fabricados a partir da sua amostra gasta ou do seu desenho." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Envelope de capacidade típico",
+          "note": "Os valores finais são fixados por projeto após análise do seu desenho e dos dados da prensa.",
+          "rows": [
+            { "k": "Material", "v": "Chapa laminada a frio, galvanizada e inox, ligas de cobre e de alumínio" },
+            { "k": "Espessura de chapa", "v": "De chapa fina a conformação de grande espessura, confirmado por peça" },
+            { "k": "Tamanho do estampo", "v": "Planeado segundo a tonelagem e a mesa da prensa" },
+            { "k": "Estações", "v": "De uma estação a traçados progressivos multiestação" },
+            { "k": "Aços de estampo", "v": "D2, SKD11, Cr12MoV, DC53 e graus de metalurgia dos pós quando o desgaste o exige" },
+            { "k": "Ensaios", "v": "Primeira peça com relatório dimensional e fotografias da tira antes do envio" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Como decorre o projeto",
+          "items": [
+            { "title": "Revisão da peça e do processo", "text": "Lemos o desenho da peça e os dados da prensa, verificamos a viabilidade e propomos um plano de processo." },
+            { "title": "Desenvolvimento da tira e DFM", "text": "Aproveitamento do material, progressão, sequência de estações e equilíbrio de forças, com a lista de pontos de risco." },
+            { "title": "Projeto do estampo e aprovação", "text": "Projeto 3D completo do estampo: punções, sujeitadores, insertos, guiamento, extração e deteção, emitido para a sua aprovação." },
+            { "title": "Maquinação e montagem", "text": "CNC, EDM, EDM por fio, retificação e tratamento térmico com controlos em processo nos ajustes críticos." },
+            { "title": "Ensaios e aprovação da primeira peça", "text": "Ensaio em prensa, medição da primeira peça, afinações e aprovação final antes do envio." },
+            { "title": "Documentação e entrega", "text": "Desenhos do estampo, lista de componentes, relatório de ensaios, lista de peças de desgaste e lista de embalagem." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Verificação antes do envio",
+          "items": [
+            "Relatório dimensional da primeira peça face ao desenho",
+            "Altura de rebarba, planura e ângulo de dobragem verificados nas características críticas",
+            "Certificados do aço de estampo e do tratamento térmico",
+            "Verificação funcional de sujeitador, extrator, sensores e componentes de segurança",
+            "Lista de peças de desgaste com sobressalentes recomendados"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Aplicações típicas",
+          "items": [
+            "Suportes, abraçadeiras e peças estruturais de chapa para o setor automóvel",
+            "Contactos elétricos, barramentos e blindagens de conectores",
+            "Invólucros, tampas e peças de chassis",
+            "Componentes de chapa para dispositivos médicos",
+            "Peças para eletrodomésticos e climatização"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Perguntas frequentes",
+          "items": [
+            { "q": "Precisam dos dados da nossa prensa?", "a": "Sim, de preferência: tonelagem, tamanho da mesa, curso, altura de fecho e direção de alimentação. Com isso concebemos o estampo para a sua prensa em vez de pedir à sua prensa que se adapte ao nosso estampo." },
+            { "q": "Conseguem copiar um estampo existente?", "a": "Sim: a partir de desenhos, de fotografias e medições do estampo ou de amostras gastas. As peças de desgaste e os punções sobressalentes são uma encomenda habitual para nós." },
+            { "q": "Como são tratados os ensaios se estivermos no estrangeiro?", "a": "Ensayamos internamente, enviamos as primeiras peças, as medições, fotografias da tira e vídeo da produção, e o cliente aprova antes do envio." }
+          ]
+        }
+      ]
+    },
+    "cnc": {
+      "hero": {
+        "eyebrow": "Fabrico de peças de precisão",
+        "title": "Maquinação CNC para peças que têm de assentar à primeira.",
+        "lead": "Fresagem de 3, 4 e 5 eixos e torneamento de precisão para carcaças, insertos, placas, coletores e protótipos, em metal e plásticos técnicos, com um relatório medido, não uma promessa."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Maquinação planeada, não improvisada",
+          "body": [
+            "Todo o trabalho começa com um plano de processo: como se fixa a peça, que características se maquinam em cada operação, onde está o datum e que tolerância exige realmente esforço. É esse planeamento que mantém o custo baixo sem comprometer a função.",
+            "Maquinamos insertos de molde e estampos na mesma oficina, pelo que os mesmos dispositivos de fixação, ferramentas e hábitos de inspeção se aplicam às peças de cliente e às nossas próprias ferramentas."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Processos",
+          "items": [
+            { "title": "Fresagem de 3 / 4 / 5 eixos", "text": "Peças prismáticas, cavidades, superfícies de contorno e características em várias faces, com capacidade de 5 eixos simultâneos para geometrias complexas." },
+            { "title": "Torneamento de precisão e torneamento-fresagem", "text": "Eixos, casquilhos, uniões e componentes roscados, com fresagem e furação na mesma fixação quando melhora a precisão." },
+            { "title": "EDM e EDM por fio", "text": "Nervos profundos, arestas interiores vivas e insertos temperados: as operações a que a fresagem não chega." },
+            { "title": "Acabamento superficial", "text": "Retificação, lapidação, polimento, anodização, revestimento e passivação coordenados com parceiros de acabamento qualificados." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Envelope de capacidade típico",
+          "note": "Os valores são confirmados por desenho e material no orçamento.",
+          "rows": [
+            { "k": "Tolerância", "v": "Classe ±0.01 mm em características críticas, confirmada segundo desenho" },
+            { "k": "Rugosidade superficial", "v": "Até superfícies polidas a espelho, a pedido" },
+            { "k": "Lote mínimo", "v": "Uma peça: os protótipos são trabalho corrente para nós" },
+            { "k": "Tamanho máximo de peça", "v": "Planeado segundo o envelope da máquina e a geometria da peça" },
+            { "k": "Materiais", "v": "Alumínio, inox, aços para ferramentas e ligados, cobre e latão, titânio, POM, PEEK, PTFE, PPS" },
+            { "k": "Inspeção", "v": "Medição por CMM, visão e rugosidade com relatório dimensional" }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Materiais que maquinamos",
+          "items": [
+            { "title": "Alumínio", "items": ["6061-T6", "7075-T6", "5083", "2024"] },
+            { "title": "Aço", "items": ["1045 / C45", "4140", "P20", "718H", "S136", "H13", "17-4PH", "Inox 316L"] },
+            { "title": "Ligas de cobre", "items": ["Cobre C11000", "Latão C36000", "Berílio-cobre a pedido"] },
+            { "title": "Plásticos técnicos", "items": ["POM", "PA6 / PA66", "PEEK", "PTFE", "PPS", "PEI (Ultem)"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Documentação com cada lote",
+          "items": [
+            "Relatório dimensional das características críticas indicadas no seu desenho",
+            "Certificado de material da siderurgia ou do fornecedor de stock",
+            "Registos de tratamento superficial e dureza, quando aplicável",
+            "Fotografias das peças acabadas e da embalagem",
+            "Rastreabilidade do lote por número de obra"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Aplicações típicas",
+          "items": [
+            "Carcaças, tampas e suportes maquinados",
+            "Insertos de molde, machos e componentes de estampo",
+            "Coletores, blocos e peças para fluidos",
+            "Eixos, casquilhos e uniões de precisão",
+            "Protótipos funcionais antes de construir a ferramenta"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Perguntas frequentes",
+          "items": [
+            { "q": "Conseguem maquinar apenas a partir de um modelo 3D?", "a": "Sim. Envie STEP ou IGES com uma nota sobre que características são críticas; se uma tolerância não estiver especificada, aplicamos normas de tolerância geral e indicamos quais assumimos." },
+            { "q": "Trabalham lotes pequenos e protótipos?", "a": "Sim, as peças unitárias e os lotes pequenos são trabalho corrente. Para volumes maiores indicaremos se a maquinação, a impressão ou um molde é a via mais adequada." },
+            { "q": "Conseguem fazer engenharia inversa de uma peça gasta ou partida?", "a": "Sim. Envie a peça ou uma nuvem de pontos ou uma digitalização, e reconstruímos o modelo, acordamos o desenho consigo e maquinamos a peça de substituição." }
+          ]
+        }
+      ]
+    },
+    "metal3d": {
+      "hero": {
+        "eyebrow": "Fabrico de peças de precisão",
+        "title": "Impressão 3D em metal para geometrias a que a maquinação não chega.",
+        "lead": "Fusão laser em leito de pó de aços para ferramentas, inox e ligas especiais, utilizada sobretudo em insertos de arrefecimento conforme, mas também em estruturas leves e peças funcionais difíceis de fabricar."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "A impressão é um processo, não um botão",
+          "body": [
+            "Uma peça impressa vale tanto como a sua preparação de construção e o seu pós-processamento. A orientação, a estratégia de suportes, a compensação da contração e o alívio de tensões decidem-se antes da construção; a maquinação, a retificação e o polimento planeiam-se em conjunto com a impressão.",
+            "Imprimimos internamente, o que significa que o projeto de arrefecimento do seu inserto e a forma de o fabricar são decididos pela mesma equipa de engenharia."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "O que imprimimos",
+          "items": [
+            { "title": "Insertos e machos de arrefecimento conforme", "text": "A aplicação com retorno mais rápido: circuitos de arrefecimento integrados no inserto, impressos em aço para ferramentas e acabados de forma convencional." },
+            { "title": "Peças leves e otimizadas topologicamente", "text": "Estruturas em treliça e ocas que reduzem massa e inércia mantendo a rigidez onde o caminho de carga o exige." },
+            { "title": "Conjuntos consolidados", "text": "Várias peças maquinadas integradas numa única peça impressa: menos uniões, menos fixações e menos pontos de falha." },
+            { "title": "Peças obsoletas ou difíceis de obter", "text": "Peças sobressalentes quando já não existem desenhos nem ferramentas, reconstruídas a partir da amostra gasta." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Envelope de capacidade típico",
+          "note": "A liga, o volume de construção e a tolerância alcançável são confirmados por projeto.",
+          "rows": [
+            { "k": "Processo", "v": "Fusão laser em leito de pó (LPBF / DMLS)" },
+            { "k": "Materiais", "v": "Aço para ferramentas 1.2709 / MS1, inox 316L e 17-4PH, AlSi10Mg, Ti6Al4V, CoCr e outros a pedido" },
+            { "k": "Precisão típica", "v": "As características de precisão de impressão são maquinadas à tolerância do desenho quando necessário" },
+            { "k": "Pós-processamento", "v": "Alívio de tensões, corte, maquinação CNC, retificação, polimento e tratamento superficial" },
+            { "k": "Controlo de qualidade", "v": "Inspeção dimensional, controlos de densidade e dureza, teste de caudal e pressão em insertos de arrefecimento" },
+            { "k": "Tamanho de lote", "v": "De insertos unitários a pequenas séries de produção" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Do modelo à peça acabada",
+          "items": [
+            { "title": "Conceção e preparação da construção", "text": "Revisão da geometria quanto à imprimibilidade, orientação, suportes, compensação de contração e distribuição na placa." },
+            { "title": "Impressão", "text": "Produção em máquinas LPBF com parâmetros monitorizados e rastreabilidade do pó." },
+            { "title": "Alívio de tensões e separação", "text": "Tratamento térmico para eliminar as tensões residuais e, em seguida, separação da placa e remoção dos suportes." },
+            { "title": "Maquinação de acabamento", "text": "Faces críticas maquinadas, retificadas ou cortadas por fio à tolerância do desenho; superfícies funcionais polidas." },
+            { "title": "Inspeção e documentação", "text": "Controlo dimensional, densidade e dureza quando exigido, e teste de caudal dos canais em insertos de arrefecimento." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Convém saber antes de especificar",
+          "items": [
+            "As superfícies tal como são impressas são rugosas; qualquer face de estanquidade ou ajuste é maquinada depois",
+            "As paredes finas, as grandes saliências e o pó retido exigem atenção no projeto; assinalamo-lo no DFM",
+            "O aço para ferramentas impresso pode ser tratado termicamente até à dureza que a sua aplicação exigir",
+            "Em insertos de arrefecimento, testamos o caudal e a pressão dos canais antes de montar o inserto no molde"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Aplicações típicas",
+          "items": [
+            "Insertos e machos de arrefecimento conforme",
+            "Coletores e canais de fluidos complexos",
+            "Suportes leves e componentes de braço robótico",
+            "Reparações de moldes e estampos com insertos de substituição impressos",
+            "Peças metálicas funcionais de baixo volume"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Perguntas frequentes",
+          "items": [
+            { "q": "Uma peça impressa é tão resistente como uma maquinada?", "a": "Em ferramentas e peças funcionais com a liga e o tratamento térmico adequados, sim na prática; a orientação das camadas é relevante, pelo que especificamos a orientação de construção em função da direção da carga." },
+            { "q": "Quanto custa um inserto de arrefecimento impresso face a um maquinado?", "a": "O inserto custa mais do que um inserto convencional, mas normalmente muito menos do que a poupança gerada por um ciclo mais curto. Orçamentamos ambas as opções com o efeito esperado no ciclo, para que possa decidir." },
+            { "q": "Conseguem acabar as peças impressas com polimento a espelho?", "a": "Sim. Os insertos impressos são maquinados e polidos de forma convencional após o tratamento térmico, e os canais internos são testados em caudal antes da montagem." }
+          ]
+        }
+      ]
+    },
+    "capabilities": {
+      "hero": {
+        "eyebrow": "Capacidades de fabrico",
+        "title": "Uma oficina, uma folha de percurso, uma equipa responsável.",
+        "lead": "Processos, formatos de ficheiro e documentação que pode esperar quando a JUMOIM fabrica para si um molde, um estampo ou um lote de peças."
+      },
+      "blocks": [
+        {
+          "type": "groups",
+          "title": "Processos internos",
+          "items": [
+            { "title": "Maquinação", "items": ["Fresagem CNC de 3 eixos", "Fresagem CNC de 4 / 5 eixos", "Torneamento CNC de precisão", "Retificação plana"] },
+            { "title": "Eletroerosão", "items": ["EDM de penetração", "EDM por fio", "Furação de microorifícios"] },
+            { "title": "Fabrico aditivo", "items": ["Impressão metálica LPBF", "Tratamento térmico de alívio de tensões", "Remoção de suportes e acabamento"] },
+            { "title": "Montagem e acabamento", "items": ["Montagem e ajuste de moldes", "Polimento e texturização", "Montagem e calçamento de estampos", "Coordenação de tratamentos superficiais"] },
+            { "title": "Metrologia", "items": ["Medição por CMM", "Medição por visão", "Controlo de rugosidade superficial", "Controlo de dureza"] }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Formatos de ficheiro e dados do projeto",
+          "rows": [
+            { "k": "Modelos 3D", "v": "STEP, IGES, X_T, SolidWorks, STL" },
+            { "k": "Desenhos 2D", "v": "DWG, DXF, PDF" },
+            { "k": "Preferência", "v": "STEP ou X_T com um desenho em PDF que indique as cotas e tolerâncias críticas" },
+            { "k": "O que devolvemos", "v": "Relatório DFM, projeto para aprovação, relatório de inspeção, relatório de ensaios e documentos de entrega" },
+            { "k": "Idioma", "v": "Comunicação técnica em inglês; a RFQ pode ser enviada em qualquer dos 11 idiomas do nosso site" }
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Trabalhar com um fornecedor a 8.000 km",
+          "items": [
+            { "title": "Ritmo de comunicação fixo", "text": "Estado semanal com fotografias, lista de pontos em aberto e próximos marcos: sem silêncios entre o arranque e o envio." },
+            { "title": "Pontos de aprovação", "text": "DFM, projeto, primeira peça e fotografias do envio requerem a sua confirmação antes do passo seguinte." },
+            { "title": "Fuso horário que funciona", "text": "Agendamos chamadas na sobreposição com as manhãs europeias e norte-americanas e respondemos por e-mail num dia útil." },
+            { "title": "Logística de exportação", "text": "Embalagem, marcação, Incoterms e documentação preparados para os requisitos de importação da UE e da América do Norte." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Conjunto documental por encomenda",
+          "items": [
+            "Documentos de DFM e de projeto tal como são aprovados",
+            "Certificados de material e de tratamento térmico",
+            "Relatório de inspeção das características críticas",
+            "Relatório de ensaios ou de primeira peça com fotografias",
+            "Lista de embalagem e documentos de transporte"
+          ],
+          "note": "Precisa de um certificado, de uma norma ou de um formato de relatório específico para o seu sistema de qualidade? Indique-o na RFQ e confirmaremos se o podemos entregar."
+        },
+        {
+          "type": "faq",
+          "title": "Perguntas frequentes",
+          "items": [
+            { "q": "O que acontece depois de enviar uma RFQ?", "a": "Um engenheiro revê os seus ficheiros, volta com questões em aberto ou uma nota de fabricabilidade e, em seguida, recebe um orçamento discriminado. A revisão é feita pela pessoa que irá conduzir o projeto." },
+            { "q": "Quais são as vossas condições comerciais?", "a": "Os orçamentos são emitidos com indicação clara de Incoterms, prazo de entrega, condições de pagamento e validade. As condições e o plano de pagamentos habituais são acordados por projeto na fase de orçamentação." },
+            { "q": "Enviam para a Europa e para a América do Norte?", "a": "Sim, a maioria do nosso trabalho é exportada. Enviamos por via aérea ou marítima com a documentação exigida pelo seu transitário ou despachante aduaneiro." }
+          ]
+        }
+      ]
+    },
+    "quality": {
+      "hero": {
+        "eyebrow": "Controlo de qualidade e inspeção",
+        "title": "A qualidade planeia-se no DFM e comprova-se antes do envio.",
+        "lead": "Nenhum molde, estampo ou lote sai da nossa oficina sem dados de medição. Esta página mostra o que verificamos, como, e que documentos recebe com cada encomenda."
+      },
+      "blocks": [
+        {
+          "type": "cards",
+          "title": "Os nossos princípios de qualidade",
+          "items": [
+            { "title": "Prevenção antes da inspeção", "text": "A maioria dos defeitos decide-se no projeto e na preparação. As conclusões do DFM, as tolerâncias com margem no aço e os controlos em processo evitam o refugo em vez de o separarem." },
+            { "title": "Características críticas definidas cedo", "text": "Acordamos consigo quais as cotas e superfícies críticas, e são essas que são medidas e comunicadas na totalidade." },
+            { "title": "Dados, não adjetivos", "text": "Os relatórios contêm valores medidos face à cota nominal e à tolerância do desenho, não afirmações como \"dentro da tolerância\"." },
+            { "title": "Afirmações que podemos documentar", "text": "Só publicamos as capacidades e certificações que conseguimos sustentar com documentos. O âmbito da certificação é confirmado em cada orçamento." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Fluxo de inspeção",
+          "items": [
+            { "title": "Controlo de material à receção", "text": "O aço, os insertos, os componentes normalizados e as resinas são verificados face à encomenda e ao certificado da siderurgia antes da utilização." },
+            { "title": "Inspeção em processo", "text": "As operações críticas são medidas na folha de percurso: após o desbaste, o tratamento térmico, o acabamento e o EDM por fio." },
+            { "title": "Inspeção dimensional final", "text": "Medição por CMM, visão e rugosidade de todas as características críticas face ao desenho aprovado." },
+            { "title": "Validação de ensaio / primeira peça", "text": "As amostras T1 ou as primeiras peças estampadas são medidas, comparadas com o desenho e documentadas com registos de parâmetros." },
+            { "title": "Revisão antes do envio", "text": "O conjunto documental, as peças sobressalentes, a marcação e a embalagem são verificados face à lista de controlo antes de fechar a caixa." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Métodos de inspeção",
+          "rows": [
+            { "k": "Medição por coordenadas", "v": "CMM para geometria prismática e de contorno, posições de furos e perfis" },
+            { "k": "Medição ótica", "v": "Medição por visão e projeção de perfis para características pequenas e contornos 2D" },
+            { "k": "Superfície", "v": "Medição de rugosidade em superfícies funcionais e estéticas" },
+            { "k": "Dureza", "v": "Controlos de dureza em insertos e punções tratados termicamente" },
+            { "k": "Ensaios funcionais", "v": "Teste de pressão e de estanquidade de circuitos de água, teste de caudal de circuitos conformes e verificações de extração e de bloqueio" },
+            { "k": "Documentação", "v": "Relatório dimensional com valores nominais, medidos e desvios; certificados anexados" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Documentos que recebe",
+          "items": [
+            "Relatório de inspeção dimensional das características críticas",
+            "Certificados de material e de tratamento térmico",
+            "Relatório de ensaios / primeira peça com registo de parâmetros e fotografias",
+            "Desenhos do molde ou do estampo e lista de peças sobressalentes",
+            "Lista de embalagem e documentos de transporte"
+          ],
+          "note": "Se o seu sistema de qualidade exigir um certificado, um formato de inspeção ou um relatório de primeira peça específicos, indique-o na RFQ. Confirmamos o que podemos fornecer antes de orçamentar."
+        },
+        {
+          "type": "faq",
+          "title": "Perguntas frequentes",
+          "items": [
+            { "q": "Têm certificação ISO 9001?", "a": "O nosso sistema de qualidade segue procedimentos documentados de inspeção à receção, controlo em processo e inspeção final. O estado de certificação é indicado em cada orçamento e, a pedido, fornecemos a documentação para a qualificação de fornecedores." },
+            { "q": "Conseguem inspecionar segundo as normas dos nossos desenhos?", "a": "Sim: envie o seu desenho com GD&T e o requisito de inspeção, e comunicamos os valores medidos face aos seus datums e tolerâncias." },
+            { "q": "E se a primeira peça não passar a inspeção?", "a": "Corrigimos a ferramenta e repetimos os ensaios por nossa conta antes do envio. O cliente aprova a amostra antes de a ferramenta ou as peças serem libertadas." }
+          ]
+        }
+      ]
+    },
+    "about": {
+      "hero": {
+        "eyebrow": "Sobre a JUMOIM",
+        "title": "Uma oficina de ferramentas chinesa que trabalha como os compradores europeus esperam.",
+        "lead": "A JUMOIM é um parceiro de ferramentas de precisão e fabrico para fabricantes OEM industriais. Combinamos o fabrico interno de moldes e estampos, a maquinação CNC e a impressão 3D em metal com uma comunicação de projeto clara, documentada e em inglês."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Quem somos",
+          "body": [
+            "A JUMOIM fabrica moldes de injeção de plástico de precisão — incluindo insertos de arrefecimento conforme —, estampos de estampagem metálica de precisão, componentes maquinados por CNC e peças metálicas impressas em 3D. Os nossos clientes são fabricantes OEM industriais e fornecedores Tier-1 da Europa, da América do Norte e de outros mercados de exportação que necessitam de ferramentas e peças segundo os seus desenhos, dentro do prazo e com documentação que possam arquivar.",
+            "Estamos na China e trabalhamos em inglês. Cada projeto tem um engenheiro responsável, pontos de aprovação por escrito e um conjunto documental na entrega, porque é isso que torna um fornecedor do outro lado do mundo utilizável em vez de arriscado."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Como trabalhamos",
+          "items": [
+            { "title": "Primeiro a fabricabilidade", "text": "Preferimos dizer-lhe que um projeto é caro de fabricar do que descobri-lo durante os ensaios. As conclusões do DFM são documentadas e enviadas antes do orçamento." },
+            { "title": "Pontos de aprovação", "text": "O DFM, o projeto, a primeira peça e as fotografias do envio são aprovados por si antes de o projeto avançar." },
+            { "title": "Decisões documentadas", "text": "As alterações, os parâmetros e os resultados de inspeção são registados e partilhados, para que a sua equipa de qualidade possa auditar o trabalho." },
+            { "title": "Âmbito honesto", "text": "Se um processo for melhor realizado fora, ou se uma tolerância ultrapassar a nossa capacidade, indicamo-lo no orçamento." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Quem faz o quê no seu projeto",
+          "items": [
+            { "title": "Engenheiro de projeto", "text": "O seu único interlocutor: DFM, orçamento, aprovação de projeto, planeamento e relatórios de estado." },
+            { "title": "Projetistas de ferramentas e programadores CAM", "text": "Projeto de molde e estampo, conceito de arrefecimento, estratégia de maquinação, dispositivos de fixação e dados de corte." },
+            { "title": "Ferramenteiros e operadores de máquinas", "text": "CNC, EDM, EDM por fio, retificação, ajuste, montagem e impressão: as pessoas que fabricam a ferramenta." },
+            { "title": "Engenheiro da qualidade", "text": "Planeamento da inspeção, medição, documentação dos ensaios e revisão final de libertação." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Os nossos compromissos com clientes de exportação",
+          "items": [
+            "Primeira resposta técnica a uma RFQ num dia útil (objetivo)",
+            "Conclusões do DFM por escrito antes do orçamento",
+            "Comunicação em inglês com um engenheiro de projeto designado",
+            "Documentação de exportação, embalagem e Incoterms preparados por encomenda",
+            "Confidencialidade: NDA assinado antes da troca de dados, a pedido"
+          ]
+        }
+      ]
+    }
+  },
+  "cases": {
+    "hero": {
+      "eyebrow": "Casos práticos",
+      "title": "Estudos de aplicação de engenharia",
+      "lead": "Cada estudo mostra a restrição, a decisão de engenharia, a forma como a verificámos e o que mudou. Descrevem o nosso método para problemas típicos de cada processo."
+    },
+    "note": {
+      "title": "Sobre estes estudos",
+      "text": "São ilustrações de capacidade, não registos de clientes. Os nomes de clientes, os desenhos e os dados de projeto são confidenciais. Os registos e referências de projetos concretos são partilhados com compradores qualificados mediante NDA."
+    },
+    "filters": {
+      "all": "Todos",
+      "plasticMold": "Molde de plástico",
+      "conformalCooling": "Arrefecimento conforme",
+      "metalMold": "Estampo metálico",
+      "cnc": "Maquinação CNC",
+      "metal3d": "Impressão 3D em metal",
+      "integrated": "Programa integrado"
+    },
+    "labels": {
+      "scope": "Âmbito",
+      "challenge": "Desafio de engenharia",
+      "approach": "Abordagem de fabrico",
+      "verification": "Verificação",
+      "outcome": "Resultado",
+      "specs": "Parâmetros-chave",
+      "related": "Capacidades relacionadas",
+      "similar": "Pedir um projeto semelhante",
+      "division": "Divisão"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contacto e RFQ",
+      "title": "Pedir um orçamento técnico",
+      "lead": "Diga-nos o que precisa de ver fabricado e envie os seus desenhos. Um engenheiro revê os ficheiros e responde com uma opinião de fabricabilidade e um orçamento discriminado."
+    },
+    "channels": {
+      "title": "Prefere escrever diretamente?",
+      "emailLabel": "E-mail",
+      "emailNote": "Anexe os desenhos STEP, DWG ou PDF diretamente ao e-mail.",
+      "whatsappLabel": "WhatsApp",
+      "whatsappNote": "Envie uma fotografia da peça ou uma captura de ecrã do desenho.",
+      "responseLabel": "Tempo de resposta",
+      "responseValue": "Primeira resposta técnica num dia útil (seg–sáb, UTC+8).",
+      "languageLabel": "Comunicação",
+      "languageValue": "Em inglês, com um engenheiro de projeto designado."
+    },
+    "checklist": {
+      "title": "O que enviar para um orçamento rápido e preciso",
+      "items": [
+        "Modelo 3D (STEP / IGES / X_T) e, se disponível, um desenho 2D com tolerâncias",
+        "Preferência de material ou resina, ou indique-nos a função da peça e proporemos um",
+        "Quantidade anual ou por lote estimada e data de entrega pretendida",
+        "Cotas críticas, acabamento superficial e qualquer norma que a peça tenha de cumprir",
+        "Ferramentas ou amostras existentes, se pretender que as copiemos ou reparemos"
+      ]
+    },
+    "nda": {
+      "title": "Confidencialidade",
+      "text": "Os seus ficheiros são utilizados apenas para avaliar e fabricar o seu projeto e nunca são partilhados com terceiros. Assinamos o seu NDA a pedido antes de qualquer troca de dados, ou fornecemos o nosso."
+    },
+    "form": {
+      "title": "Pedir um orçamento técnico",
+      "lead": "Os campos assinalados com * são obrigatórios. Nada é enviado automaticamente: depois de preencher, escolhe enviá-lo por e-mail ou WhatsApp.",
+      "name": "O seu nome",
+      "namePh": "Nome e apelido",
+      "company": "Empresa",
+      "companyPh": "Empresa ou organização",
+      "country": "País / região",
+      "countryPh": "p. ex. Alemanha",
+      "email": "E-mail profissional",
+      "emailPh": "voce@empresa.com",
+      "projectType": "Tipo de projeto",
+      "projectTypes": [
+        "Molde de plástico de precisão",
+        "Molde com arrefecimento conforme",
+        "Estampo de estampagem metálica",
+        "Maquinação CNC",
+        "Impressão 3D em metal",
+        "Ainda não sei, preciso de aconselhamento"
+      ],
+      "material": "Material ou resina",
+      "materialPh": "p. ex. P20 / S136 / PA66-GF30 / 6061-T6",
+      "quantity": "Quantidade estimada",
+      "quantityPh": "p. ex. 1 molde / 5.000 un. por ano",
+      "tolerance": "Requisito de tolerância",
+      "tolerancePh": "p. ex. ±0.02 mm em cotas críticas",
+      "surfaceFinish": "Acabamento superficial",
+      "surfaceFinishPh": "p. ex. SPI B1, Ra 0.4, anodizado",
+      "targetDate": "Entrega prevista",
+      "targetDatePh": "p. ex. em 10 semanas",
+      "description": "Descrição técnica",
+      "descriptionPh": "Função da peça, características críticas, volume anual, ferramentas existentes, normas a cumprir…",
+      "filesTitle": "Ficheiros de desenho",
+      "filesNote": "Os ficheiros não são carregados neste site. Anexe os ficheiros STEP, IGES, STL, DWG, DXF ou PDF ao e-mail que preparamos para si.",
+      "submit": "Preparar o meu pedido",
+      "required": "Obrigatório",
+      "errorRequired": "Este campo é obrigatório.",
+      "errorEmail": "Introduza um endereço de e-mail profissional válido.",
+      "handoffTitle": "O seu pedido está pronto: escolha como enviá-lo",
+      "handoffLead": "Ainda nada foi enviado. Envie-o por e-mail ou WhatsApp; o número de referência mantém o seu projeto rastreável.",
+      "referenceLabel": "Referência",
+      "sendEmail": "Enviar por e-mail",
+      "sendWhatsapp": "Enviar por WhatsApp",
+      "attachNote": "Anexe os seus ficheiros 3D e 2D ao e-mail antes de o enviar.",
+      "composedNote": "O texto do pedido é redigido em inglês para que os nossos engenheiros o possam processar sem atraso.",
+      "edit": "Editar dados",
+      "copy": "Copiar texto do pedido",
+      "copied": "Copiado"
+    }
+  },
+  "footer": {
+    "blurb": "Moldes de injeção de precisão, arrefecimento conforme, estampos de estampagem, maquinação CNC e impressão 3D em metal para fabricantes OEM industriais da Europa, da América do Norte e de todo o mundo.",
+    "divisionsTitle": "Capacidades",
+    "companyTitle": "Empresa",
+    "contactTitle": "Contacto",
+    "languagesTitle": "Idiomas",
+    "rights": "Todos os direitos reservados.",
+    "note": "Os orçamentos são emitidos por projeto. Os dados técnicos deste site são confirmados no orçamento de cada encomenda."
+  },
+  "notFound": {
+    "eyebrow": "Erro 404",
+    "title": "Esta página não existe.",
+    "lead": "É possível que a página tenha sido movida ou que a ligação esteja incompleta. Utilize a navegação ou contacte-nos diretamente: um engenheiro responderá.",
+    "cta": "Ir para a página inicial"
+  }
+}

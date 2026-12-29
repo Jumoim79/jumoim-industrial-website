@@ -1,183 +1,90 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
-
-import Header from "@/components/layout/Header";
-import Footer from "@/components/layout/Footer";
-
-
-
-const locales = [
-  "en",
-  "zh",
-  "de",
-  "fr",
-  "es",
-  "it",
-  "ja",
-  "ko"
-];
-
-
-
-export const metadata: Metadata = {
-
-
-  title: {
-
-    default:
-      "JUMOIM | Precision Mold & Advanced Manufacturing Solutions",
-
-    template:
-      "%s | JUMOIM"
-
-  },
-
-
-  description:
-    "JUMOIM provides precision injection molds, metal stamping molds, CNC machining and metal 3D printing solutions for global industrial customers.",
-
-
-  keywords:[
-
-    "precision mold manufacturer",
-
-    "plastic injection mold",
-
-    "metal stamping mold",
-
-    "CNC machining",
-
-    "metal 3D printing",
-
-    "conformal cooling mold",
-
-    "precision manufacturing"
-
-  ],
-
-
-
-  authors:[
-
-    {
-      name:"JUMOIM Technology"
-    }
-
-  ],
-
-
-
-  creator:
-    "JUMOIM Technology",
-
-
-
-  openGraph:{
-
-
-    title:
-      "JUMOIM | Precision Mold Manufacturing Partner",
-
-
-    description:
-      "Precision plastic molds, metal tooling, CNC machining and advanced manufacturing solutions.",
-
-
-    url:
-      "https://www.jumoim.com",
-
-
-    siteName:
-      "JUMOIM",
-
-
-    locale:
-      "en_US",
-
-
-    type:
-      "website"
-
-
-  },
-
-
-
-  robots:{
-
-
-    index:true,
-
-    follow:true
-
-
-  },
-
-
-};
-
-
-
-export default function LocaleLayout({
-
-  children,
-
-  params,
-
-}: {
-
-  children: React.ReactNode;
-
-  params:{
-    locale:string;
-  };
-
-}) {
-
-
-
-const locale = params.locale;
-
-
-
-if(!locales.includes(locale)){
-
-  notFound();
-
+import "../globals.css";
+import { Footer } from "@/components/site/Footer";
+import { Header } from "@/components/site/Header";
+import { company } from "@/config/company";
+import { isLocale, localeMeta, locales, type Locale } from "@/i18n/config";
+import { getSite } from "@/lib/i18n";
+import { SITE_URL } from "@/lib/seo";
+import { organizationJsonLd } from "@/lib/seo";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return locales.map((locale) => ({ locale }));
 }
 
+export async function generateMetadata({
+  params,
+}: {
+  params: { locale: string };
+}): Promise<Metadata> {
+  const locale: Locale = isLocale(params.locale) ? params.locale : "en";
+  const site = getSite(locale);
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: {
+      default: site.meta.pages.home.title,
+      template: "%s",
+    },
+    description: site.meta.pages.home.description,
+    applicationName: company.brand,
+    authors: [{ name: company.brand, url: SITE_URL }],
+    icons: {
+      icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
+      shortcut: "/favicon.svg",
+      apple: "/favicon.svg",
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
+    formatDetection: { telephone: false },
+  };
+}
 
+export const viewport: Viewport = {
+  themeColor: "#0a1418",
+  width: "device-width",
+  initialScale: 1,
+};
 
-return (
+export default function LocaleLayout({
+  children,
+  params,
+}: {
+  children: React.ReactNode;
+  params: { locale: string };
+}) {
+  if (!isLocale(params.locale)) notFound();
+  const locale = params.locale;
+  const site = getSite(locale);
 
-<html lang={locale}>
-
-
-<body>
-
-
-<Header locale={locale}/>
-
-
-
-<main>
-
-{children}
-
-</main>
-
-
-
-<Footer locale={locale}/>
-
-
-
-</body>
-
-
-</html>
-
-);
-
-
+  return (
+    <html lang={localeMeta[locale].htmlLang}>
+      <body className="min-h-screen bg-paper font-sans text-ink antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd()) }}
+        />
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-[100] focus:bg-ink focus:px-4 focus:py-2 focus:text-sm focus:text-white"
+        >
+          {site.common.skip}
+        </a>
+        <Header locale={locale} d={{ nav: site.nav, common: site.common }} />
+        <main id="main">{children}</main>
+        <Footer locale={locale} />
+      </body>
+    </html>
+  );
 }

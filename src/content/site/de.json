@@ -1,0 +1,924 @@
+{
+  "meta": {
+    "pages": {
+      "home": {
+        "title": "Präzisions-Spritzgießformen, Stanzwerkzeuge & Präzisionsteile | JUMOIM",
+        "description": "JUMOIM fertigt Präzisions-Spritzgießformen mit konturnaher Kühlung, Stanzwerkzeuge, CNC-Bearbeitungsteile und metall-3D-gedruckte Komponenten für industrielle OEMs in Europa und Nordamerika."
+      },
+      "plasticMold": {
+        "title": "Präzisions-Spritzgießformen | JUMOIM",
+        "description": "Auslegung und Bau von Spritzgießformen: Mehrfachformen, Heißkanal, 2K und dichte Trennebenen mit DFM-Prüfung, eigenen Einsätzen für konturnahe Kühlung, dokumentierter Musterung und Maßberichten."
+      },
+      "conformalCooling": {
+        "title": "Formen mit konturnaher Kühlung | JUMOIM",
+        "description": "Einsätze und Kerne mit gedruckten Kühlkanälen, die der Bauteilgeometrie folgen — kürzere Zyklen, weniger Verzug und weniger Einfallstellen. Auslegung, Druck und Fertigbearbeitung im eigenen Haus."
+      },
+      "metalMold": {
+        "title": "Präzisions-Stanzwerkzeuge | JUMOIM",
+        "description": "Folgeverbund-, Kombinations- und Transferwerkzeuge für Blech: Schneiden, Umformen, Biegen und Beschneiden, mit Streifenlayout, Werkzeugauslegung, Musterung und Bauteilprüfung."
+      },
+      "cnc": {
+        "title": "CNC-Bearbeitung von Präzisionsteilen aus Metall und Kunststoff | JUMOIM",
+        "description": "3-, 4- und 5-Achs-CNC-Fräsen und -Drehen für eng tolerierte Gehäuse, Einsätze, Platten und Prototypen aus Aluminium, Edelstahl, Werkzeugstahl, Kupferlegierungen und technischen Kunststoffen."
+      },
+      "metal3d": {
+        "title": "Metall-3D-Druck (LPBF) | JUMOIM",
+        "description": "Laser-Pulverbettschmelzen für Einsätze zur konturnahen Kühlung, Leichtbaustrukturen und funktionale Metallteile, mit Spannungsarmglühen, Bearbeitung, Polieren und Prüfung im eigenen Haus."
+      },
+      "capabilities": {
+        "title": "Fertigungsmöglichkeiten | JUMOIM",
+        "description": "So arbeitet JUMOIM: CNC-Fräsen, EDM, Drahterodieren, Schleifen, Metall-3D-Druck, Polieren, Montage und Messtechnik — dazu die Dateiformate, Dokumentation und der Projektablauf, mit denen wir arbeiten."
+      },
+      "quality": {
+        "title": "Qualitätssicherung & Prüfung | JUMOIM",
+        "description": "Qualität wird im DFM geplant und vor dem Versand nachgewiesen: Wareneingangsprüfung, Zwischenprüfung, CMM- und optische Messung, Musterungsabnahme und vollständige Dokumentation je Auftrag."
+      },
+      "about": {
+        "title": "Über JUMOIM | Partner für Präzisionswerkzeuge und Fertigung",
+        "description": "JUMOIM ist ein in China ansässiger Partner für Präzisionswerkzeuge und Fertigung für industrielle OEMs in Europa und Nordamerika, mit englischsprachiger technischer Kommunikation von DFM bis zur Lieferung."
+      },
+      "cases": {
+        "title": "Anwendungsbeispiele aus der Technik | JUMOIM",
+        "description": "Sechs Anwendungsbeispiele zeigen, wie JUMOIM Aufgaben bei Spritzgießformen, konturnaher Kühlung, Stanzwerkzeugen, CNC-Bearbeitung und Metall-3D-Druck angeht — Methode, Parameter und Ergebnis."
+      },
+      "contact": {
+        "title": "Technisches Angebot anfordern | JUMOIM",
+        "description": "Senden Sie Zeichnungen, Werkstoff, Stückzahl und Toleranzvorgaben. JUMOIM antwortet mit einer Fertigbarkeitsprüfung und einem Angebot — per E-Mail oder WhatsApp, bearbeitet von einem Ingenieur."
+      }
+    }
+  },
+  "nav": {
+    "home": "Start",
+    "capabilities": "Fertigungsmöglichkeiten",
+    "quality": "Qualität",
+    "cases": "Anwendungsbeispiele",
+    "company": "Unternehmen",
+    "plasticMold": "Präzisions-Spritzgießform",
+    "conformalCooling": "Form mit konturnaher Kühlung",
+    "metalMold": "Präzisions-Stanzwerkzeug",
+    "cnc": "CNC-Bearbeitung",
+    "metal3d": "Metall-3D-Druck",
+    "allCapabilities": "Fertigungsmöglichkeiten",
+    "about": "Über JUMOIM",
+    "contact": "Kontakt & Anfrage",
+    "quote": "Angebot anfordern",
+    "menu": "Menü"
+  },
+  "common": {
+    "home": "Start",
+    "explore": "Entdecken",
+    "learnMore": "Mehr erfahren",
+    "requestQuote": "Technisches Angebot anfordern",
+    "whatsapp": "Ingenieur per WhatsApp kontaktieren",
+    "emailUs": "E-Mail an die Technik",
+    "viewAllCases": "Alle Anwendungsbeispiele ansehen",
+    "readStudy": "Anwendungsbeispiel lesen",
+    "breadcrumb": "Navigationspfad",
+    "skip": "Zum Hauptinhalt springen",
+    "responseNote": "Erste technische Rückmeldung innerhalb eines Arbeitstags (Mo–Sa, UTC+8).",
+    "relatedPages": "Passende Fertigungsbereiche",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "close": "Schließen",
+    "language": "Sprache",
+    "switchLanguage": "Sprache wechseln",
+    "confidential": "Zeichnungen bleiben vertraulich. NDA vor der Weitergabe von Dateien möglich.",
+    "formatsLabel": "Dateien, mit denen wir arbeiten"
+  },
+  "divisions": {
+    "plasticMold": {
+      "name": "Präzisions-Spritzgießform",
+      "summary": "Spritzgießformen werden bei uns ausgelegt, bearbeitet, montiert und gemustert — von der Einfachform als Überbrückungswerkzeug bis zur Mehrfach-Heißkanal-Serienform.",
+      "points": ["Mehrfach- und Familienformen", "Heißkanal- & 2K-Systeme", "Dichte Trennebenen und Gratkontrolle"]
+    },
+    "conformalCooling": {
+      "name": "Form mit konturnaher Kühlung",
+      "summary": "Gedruckte Kühlkanäle, die der Bauteilgeometrie folgen statt gerader Bohrlöcher — der Kern unserer Werkzeugtechnologie.",
+      "points": ["Gedruckte Einsätze und Kerne", "Analyse von Zykluszeit und Verzug", "Hybride Werkzeuge aus konventionellen und gedruckten Komponenten"]
+    },
+    "metalMold": {
+      "name": "Präzisions-Stanzwerkzeug",
+      "summary": "Folgeverbund-, Kombinations- und Transferwerkzeuge für Blech, vom Streifenlayout bis zur Freigabe des Erstmusterteils.",
+      "points": ["Folgeverbund- & Kombinationswerkzeuge", "Schneiden, Umformen, Biegen, Beschneiden", "Werkzeugwartung und Ersatzstempel"]
+    },
+    "parts": {
+      "name": "Fertigung von Präzisionsteilen",
+      "summary": "Zwei sich ergänzende Wege für Metallteile: subtraktive CNC-Bearbeitung und additives Metall-3D-Drucken — oft in einem Bauteil kombiniert.",
+      "points": ["3- / 4- / 5-Achs-CNC", "Metall-3D-Druck (LPBF)", "Prototypen und Kleinserie"]
+    },
+    "cnc": {
+      "name": "CNC-Bearbeitung",
+      "summary": "Fräs- und Drehteile aus Aluminium, Edelstahl, Werkzeugstahl, Kupferlegierungen und technischen Kunststoffen, eng toleriert und dokumentiert.",
+      "points": ["5-Achs-Simultanfräsen", "Präzisionsdrehen & Dreh-Fräsen", "Koordination der Oberflächenbehandlung"]
+    },
+    "metal3d": {
+      "name": "Metall-3D-Druck",
+      "summary": "Laser-Pulverbettschmelzen für Einsätze zur konturnahen Kühlung, komplexe Geometrien und funktionale Metallteile, auf unseren eigenen Anlagen fertigbearbeitet.",
+      "points": ["Einsätze für konturnahe Kühlung", "Topologieoptimierte Bauteile", "Spannungsarmglühen, Bearbeitung & Polieren"]
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Präzisionswerkzeuge & moderne Fertigung",
+      "title": "Formen, Stanzwerkzeuge und Präzisionsteile — gefertigt nach Ihren Zeichnungen.",
+      "lead": "JUMOIM ist ein in China ansässiger Fertigungspartner für industrielle OEMs in Europa und Nordamerika. Wir bauen Präzisions-Spritzgießformen — mit konturnaher Kühlung als Kerntechnologie —, Stanzwerkzeuge, CNC-bearbeitete Teile und metall-3D-gedruckte Komponenten, mit englischsprachiger technischer Betreuung von der DFM bis zum Versand.",
+      "bullets": [
+        "DFM-Prüfung Ihrer STEP- und 2D-Zeichnungen, bevor wir anbieten",
+        "Einsätze für konturnahe Kühlung, im eigenen Haus gedruckt und fertigbearbeitet",
+        "Ein Projektingenieur, der von der Auftragsklärung bis zur Lieferung verantwortlich ist"
+      ],
+      "imageAlt": "Einsatz einer Präzisions-Spritzgießform auf einem Maschinentisch"
+    },
+    "statLabels": [
+      "Präzisionstoleranz an kritischen Passungen, bestätigt in Ihrer Zeichnung",
+      "Ziel für die erste technische Rückmeldung auf Ihre Anfrage",
+      "Kerngeschäftsbereiche: Kunststoffformen, Stanzwerkzeuge, Präzisionsteile",
+      "Anteil kritischer Maße, die vor dem Versand gemessen und dokumentiert werden"
+    ],
+    "capabilities": {
+      "eyebrow": "01 — Kernkompetenzen",
+      "title": "Drei Fertigungsbereiche, ein Ingenieurteam",
+      "lead": "Jedes Projekt beginnt mit einer Fertigbarkeitsprüfung, nicht mit einer Preisliste. Wählen Sie den Bereich, den Ihr Bauteil braucht — oder senden Sie die Zeichnung, und wir sagen Ihnen, welcher Weg am wirtschaftlichsten ist."
+    },
+    "process": {
+      "eyebrow": "02 — So arbeiten wir",
+      "title": "Von der Zeichnung zur Lieferung in sechs kontrollierten Schritten",
+      "lead": "Sie wissen jederzeit, in welchem Schritt Ihr Projekt steht, wer daran arbeitet und welches Dokument als nächstes kommt.",
+      "steps": [
+        { "title": "Zeichnungs- und Anforderungsprüfung", "text": "Wir lesen Ihre 3D- und 2D-Dateien, Stückzahl, Werkstoff und Normen und listen jeden offenen Punkt schriftlich auf." },
+        { "title": "DFM & Angebot", "text": "Ein Fertigbarkeitsbericht mit Risiken und Alternativen sowie ein positionsweises Angebot — kein Pauschalpreis." },
+        { "title": "Werkzeug- oder Prozessauslegung", "text": "Form- bzw. Werkzeugauslegung, Streifenlayout, Kühlkonzept und Bearbeitungsplan, zur Freigabe vorgelegt, bevor Stahl geschnitten wird." },
+        { "title": "Präzisionsfertigung", "text": "CNC-Fräsen, EDM, Drahterodieren, Schleifen und Metall-3D-Druck im eigenen Haus, mit Zwischenprüfungen bei jedem Arbeitsgang." },
+        { "title": "Prüfung & Musterung", "text": "CMM- und optische Messung, Musterung mit Parameterprotokoll, Korrekturen bis das Bauteil der Zeichnung entspricht." },
+        { "title": "Lieferung & Dokumentation", "text": "Werkzeugzeichnungen, Werkstoffzeugnisse, Prüfbericht, Ersatzteilliste und Packliste — exportfertig." }
+      ]
+    },
+    "advantages": {
+      "eyebrow": "03 — Warum JUMOIM",
+      "title": "Ingenieurmäßige Disziplin, die Sie prüfen können",
+      "lead": "Wir konkurrieren nicht mit Schlagworten. Dies sind die Arbeitsweisen, die einen chinesischen Werkzeugbauer für Einkauf und Technik in Europa und Nordamerika kalkulierbar machen.",
+      "items": [
+        { "title": "Ein Ingenieur, ein Ansprechpartner", "text": "Ein fester Projektingenieur verantwortet Ihren Auftrag von der DFM bis zum Versand und antwortet auf Englisch — ohne Übergabe an den Vertrieb." },
+        { "title": "Konturnahe Kühlung im eigenen Haus", "text": "Wir legen gedruckte Einsätze selbst aus, drucken und bearbeiten sie — die Technik wird dort eingesetzt, wo sie sich rechnet, und nicht standardmäßig verkauft." },
+        { "title": "Entscheidungen dokumentiert", "text": "DFM-Ergebnisse, Konstruktionsänderungen, Musterungsparameter und Prüfergebnisse werden schriftlich festgehalten und mit Ihnen geteilt." },
+        { "title": "Für den Export gebaut", "text": "Incoterms, Verpackung, Kennzeichnung und Dokumentation werden nach den Anforderungen von Zoll und Frachtführern in der EU und in Nordamerika vorbereitet." }
+      ]
+    },
+    "industries": {
+      "eyebrow": "04 — Branchen",
+      "title": "Wo unsere Formen und Teile laufen",
+      "items": [
+        { "title": "Automobil", "text": "Innenraumverkleidungen, Teile im Motorraum, Elektronikgehäuse, Strukturhalter — einschließlich Betreuung von Tier-1-Programmen." },
+        { "title": "Medizin & Diagnostik", "text": "Einwegartikel, Diagnostikgehäuse, fluidische Teile und Präzisionswerkzeuge mit dokumentierter Validierung." },
+        { "title": "Unterhaltungselektronik", "text": "Gehäuse, Steckverbinder und Halter für Präzisionsoptik, bei denen Sichtfehler nicht zulässig sind." },
+        { "title": "Industrieanlagen", "text": "Gehäuse, Zahnräder, Dichtungen, Verteilerblöcke und Automatisierungsteile, gefertigt nach Zeichnung oder wiederhergestellt aus verschlissenen Werkzeugen." },
+        { "title": "Verpackung", "text": "Kappen, Verschlüsse, dünnwandige Behälter und Formen mit hoher Kavitätenzahl, ausgelegt auf Prozesstabilität." },
+        { "title": "Energie & Elektrotechnik", "text": "Isolatoren, Stromschienen-Teile, Steckverbinder und Wärmemanagement-Komponenten aus technischen Kunststoffen und Kupferlegierungen." }
+      ]
+    },
+    "cases": {
+      "eyebrow": "05 — Ausgewählte Arbeiten",
+      "title": "Anwendungsbeispiele aus der Technik",
+      "lead": "Wie wir typische technische Aufgaben in jedem Verfahren angehen: die Randbedingung, die Entscheidung, die Prüfung, das Ergebnis."
+    },
+    "quality": {
+      "eyebrow": "06 — Qualität",
+      "title": "Gemessen, dokumentiert, nachvollziehbar",
+      "lead": "Qualität wird in der DFM-Phase festgelegt und vor dem Versand nachgewiesen. Jeder Auftrag erhält ein Dokumentationspaket — unabhängig davon, ob Sie es anfordern.",
+      "points": [
+        "Wareneingangsprüfung von Stahl, Einsätzen und Normteilen gegen das Zeugnis",
+        "Zwischenprüfung nach jedem kritischen Arbeitsgang, erfasst auf der Laufkarte",
+        "CMM-, optische und Oberflächenmessung jedes kritischen Merkmals",
+        "Musterungs- und Erstmusterabnahme mit Parameterprotokoll und Musterbericht"
+      ],
+      "cta": "So prüfen wir"
+    },
+    "cta": {
+      "eyebrow": "Projekt starten",
+      "title": "Sie haben eine Zeichnung? Dann zuerst die technische Prüfung.",
+      "lead": "Senden Sie Dateien, Werkstoff, Stückzahl und Toleranzen. Sie erhalten eine Fertigbarkeitsbeurteilung und ein positionsweises Angebot — keinen automatisiert erzeugten Preis."
+    }
+  },
+  "pages": {
+    "plasticMold": {
+      "hero": {
+        "eyebrow": "Präzisions-Spritzgießform",
+        "title": "Spritzgießformen, die zuverlässig und maßhaltig laufen.",
+        "lead": "Von der Einfachform als Überbrückungswerkzeug bis zur Mehrfach-Heißkanal-Serienform: Wir legen aus, bearbeiten, passen ein, erodieren, mustern und dokumentieren das Werkzeug, bevor es uns verlässt."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Eine Form ist ein Produktionsmittel, kein Bearbeitungsauftrag",
+          "body": [
+            "Bevor Stahl geschnitten wird, prüfen wir Ihr Bauteil auf Entformungsschräge, Wanddicke, Schwindung, Anschnittlage, Entformung und stahlgerechte Toleranzen — und halten die Ergebnisse zusammen mit dem Angebot schriftlich fest.",
+            "Bearbeitung, EDM, Drahterodieren, Schleifen, Einpassen und Musterung laufen unter einem Dach, damit die Verantwortung nicht zwischen Nachunternehmern verloren geht. Wenn ein Einsatz von konturnaher Kühlung profitiert, drucken wir ihn im eigenen Haus und bearbeiten ihn konventionell fertig."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Formarten, die wir bauen",
+          "items": [
+            { "title": "Mehrfach-Serienformen", "text": "Ausgewogene Angusssysteme mit geeigneten Werkzeugstählen für lange Serienläufe und gleichbleibende Teilequalität." },
+            { "title": "Heißkanal- & 2K-Systeme", "text": "Heißkanalspitzen- und Nadelverschlusssysteme, Zwei-Komponenten- und Umspritzkonfigurationen mit bereits in der Auslegung geplantem Wärmehaushalt." },
+            { "title": "Eng tolerierte Präzisionsteile", "text": "Formen für medizinische, elektronische und optische Bauteile, bei denen Ebenheit, Maßgenauigkeit und Grat an der Trennebene entscheidend sind." },
+            { "title": "Prototypen- & Überbrückungswerkzeuge", "text": "Schnelles, wirtschaftliches Werkzeug für die Funktionsprüfung, bevor Sie in Serienstahl investieren." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typischer Leistungsrahmen",
+          "note": "Die Werte werden im Angebot anhand Ihrer Zeichnung bestätigt — wir bieten keine Toleranz an, die wir nicht messen können.",
+          "rows": [
+            { "k": "Formgröße", "v": "Ausgelegt nach Pressenkraft und Bauteilgröße" },
+            { "k": "Kavitätenzahl", "v": "Von der Einzelform bis zu Mehrfach- und Familienformen" },
+            { "k": "Toleranz an kritischen Passungen", "v": "Klasse ±0.01 mm, je Zeichnung bestätigt" },
+            { "k": "Oberflächengüte", "v": "Poliert, texturiert (VDI / SPI) oder nach Vorgabe" },
+            { "k": "Angusssysteme", "v": "Kaltkanal, Heißkanal, Nadelverschluss, 2K" },
+            { "k": "Stahlsorten", "v": "P20 · 718H · NAK80 · S136 · H13 und Vergleichswerkstoffe" },
+            { "k": "Musterung", "v": "T1-Muster, Maßbericht und Parameterprotokoll vor dem Versand" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "So läuft das Projekt",
+          "items": [
+            { "title": "Zeichnungs- und Anforderungsprüfung", "text": "Ihre 3D-/2D-Dateien, der Kunststoff, Stückzahlen und Normen werden geprüft und offene Fragen schriftlich gestellt." },
+            { "title": "DFM & Angebot", "text": "Fertigbarkeitsbericht mit Risikopunkten, Vorschlag zu Anschnitt und Kühlung sowie ein positionsweises Angebot." },
+            { "title": "Formauslegung & Freigabe", "text": "Vollständige 3D-Formauslegung mit Trennung, Entformung, Kühlung, Entlüftung und stahlgerechten Toleranzen, zur Freigabe vorgelegt." },
+            { "title": "Bearbeitung, EDM & Montage", "text": "Kern und Formnest im eigenen Haus bearbeitet und fertigbearbeitet; Einsätze werden gedruckt, wo sich konturnahe Kühlung rechnet." },
+            { "title": "Musterung & Optimierung", "text": "T1-Muster, Mustervermessung und Parameterabstimmung, bis das Bauteil der Zeichnung entspricht." },
+            { "title": "Dokumentation & Versand", "text": "Werkzeugzeichnungen, Musterungsbericht, Maßbericht, Ersatzteilliste und Packliste." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Kunststoffe und Materialien, die wir verarbeiten",
+          "items": [
+            { "title": "Technische Kunststoffe", "items": ["ABS / PC-ABS", "PA6 und PA66 (glasfaserverstärkt)", "POM", "PBT / PET", "PP / PE"] },
+            { "title": "Hochleistungskunststoffe", "items": ["PEEK / PEI", "PPS", "LCP", "TPU / TPE", "PA mit Flammschutzmitteln"] },
+            { "title": "Mehrkomponentig", "items": ["Hart-Weich-2K-Kombinationen", "Hinterspritzen von Einlegeteilen", "Metall-Kunststoff-Umspritzen"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Prüfung vor dem Versand",
+          "items": [
+            "Stahl- und Wärmebehandlungszeugnisse vom Walzwerk oder Lohnhärter",
+            "Vollständiger Maßbericht aus CMM- und optischer Messung an kritischen Merkmalen",
+            "T1-Musterlauf mit Parameterprotokoll und Musterfotos",
+            "Druck- und Dichtheitsprüfung der Kühlkreisläufe",
+            "Funktionsprüfung von Schließen, Auswerfen und Verriegelung"
+          ],
+          "note": "Die Dokumentation zum Qualitätsmanagement wird je Auftrag ausgestellt. Wenn Ihr Programm eine bestimmte Zertifizierung verlangt, nennen Sie sie in der Anfrage, und wir bestätigen den Umfang im Angebot."
+        },
+        {
+          "type": "checklist",
+          "title": "Typische Anwendungen",
+          "items": [
+            "Innenraum- und Motorraumteile im Automobil",
+            "Medizinische Einwegartikel und Diagnostikgehäuse",
+            "Gehäuse und Steckverbinder der Unterhaltungselektronik",
+            "Verpackungskappen, Verschlüsse und dünnwandige Behälter",
+            "Industrielle Ventile, Dichtungen und Pumpenteile"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Häufige Fragen",
+          "items": [
+            { "q": "Entwickeln Sie die Form, oder fertigen Sie nach unserer Formauslegung?", "a": "Beides. Wir können aus Ihrem freigegebenen 3D-Bauteil die Form entwickeln oder nach Ihrer vollständigen Formauslegung fertigen — in beiden Fällen erhalten Sie eine Fertigbarkeitsprüfung zurück." },
+            { "q": "Wie werden unsere Zeichnungen geschützt?", "a": "Projektdateien liegen in zugriffsgeschützten Ordnern, werden ausschließlich für Ihr Projekt verwendet und nie an Dritte weitergegeben. Auf Wunsch unterzeichnen wir eine NDA, bevor wir Daten erhalten." },
+            { "q": "Unterstützen Sie die Form auch, wenn sie in Europa steht?", "a": "Ja. Das Werkzeug wird mit Ersatzteilliste und Wartungshinweisen geliefert; bei Störungen unterstützen wir per Video oder E-Mail. Vor-Ort-Unterstützung wird je Projekt vereinbart." }
+          ]
+        }
+      ]
+    },
+    "conformalCooling": {
+      "hero": {
+        "eyebrow": "Kerntechnologie",
+        "title": "Konturnahe Kühlung: Der Kanal folgt der Wärme.",
+        "lead": "Gebohrte Kühlkanäle verlaufen immer gerade. Gedruckte Kanäle liegen dort, wo die Wärme entsteht — um Kerne, unter Hot Spots und in tiefen Rippen —, sodass das Bauteil gleichmäßig abkühlt und der Zyklus kürzer wird."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Warum sich die Wirtschaftlichkeit einer Form ändert",
+          "body": [
+            "Konventionelle Kühlung ist durch gerade Bohrungen begrenzt: Jeder Kanal hält Abstand zur Formnestoberfläche, Hot Spots kühlen zuletzt ab, und das Bauteil wird entformt, während es noch schwindet. Die Folgen sind längere Zyklen, Verzug, Einfallstellen und Eigenspannungen.",
+            "Ein konturnaher Kanal hält nahezu konstanten Abstand zur Formnestwand. Die Form kühlt gleichmäßig, der Zyklus ist oft deutlich kürzer, und die Maßhaltigkeit des Bauteils verbessert sich. In vielen Programmen amortisieren sich die Mehrkosten des gedruckten Einsatzes über die Zykluszeit bereits im ersten Serienlauf."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Drei Wege, wie wir es einsetzen",
+          "items": [
+            { "title": "Gedruckte konturnahe Einsätze", "text": "Der Kern- oder Formnesteinsatz wird im Laser-Pulverbettschmelzverfahren mit integriertem Kühlkreislauf aufgebaut — die stärkste Option für heiße Kerne und tiefe Geometrien." },
+            { "title": "Hybride Werkzeuge", "text": "Gedruckte Einsätze kombiniert mit konventionell bearbeitetem Formrahmen und Normteilen: konturnahe Kühlung dort, wo sie sich rechnet, bewährte Normteile überall sonst." },
+            { "title": "Neu ausgelegte konventionelle Kühlung", "text": "Wenn der Druck nicht begründet ist, optimieren wir Schikanen, Sprudelkühler, konturnahe Hülsen und Wärmerohre und zeigen Ihnen den Wärmevergleich, bevor Sie entscheiden." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "So läuft ein Projekt zur konturnahen Kühlung",
+          "items": [
+            { "title": "Thermische Prüfung", "text": "Wir untersuchen Wanddicken, Hot Spots und die von Ihnen gemeldeten kühlungsbedingten Fehler und schätzen den Nutzen bei der Zykluszeit ab." },
+            { "title": "Kühlauslegung", "text": "Die Kanalführung folgt der Formnestoberfläche mit definiertem Abstand und Mindestwandstärke zwischen den Kreisläufen, geprüft auf Druckbarkeit." },
+            { "title": "Drucken", "text": "Der Einsatz wird im geeigneten Werkzeugstahl gedruckt, spannungsarm geglüht und auf Dichtheit und Durchfluss der inneren Kanäle geprüft." },
+            { "title": "Fertigbearbeitung", "text": "Der gedruckte Einsatz wird wie ein konventioneller Einsatz bearbeitet, geschliffen, eingepasst und poliert." },
+            { "title": "Musterung & Validierung", "text": "Durchfluss und Druck werden getestet, anschließend werden T1-Muster und Zyklusdaten mit Ihnen gegen die Zielwerte verglichen." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Auslegungsregeln, nach denen wir arbeiten",
+          "note": "Die endgültigen Werte werden je Projekt in der Besprechung zur Kühlauslegung festgelegt.",
+          "rows": [
+            { "k": "Kanalposition", "v": "Folgt der Formnestoberfläche in gleichmäßigem Abstand, wo die Geometrie es zulässt" },
+            { "k": "Mindestwand zwischen Kanälen", "v": "Je Werkstoff und Druck festgelegt, vor dem Drucken geprüft" },
+            { "k": "Kanalquerschnitt", "v": "Runder oder freier Querschnitt, gewählt nach Durchfluss und Druckbarkeit" },
+            { "k": "Kreislaufaufbau", "v": "Serien-, Parallel- oder konturnahes Schikanenkonzept, auf gleichmäßige Strömung abgeglichen" },
+            { "k": "Werkstoffe", "v": "Für das Pulverbettverfahren geeignete Werkzeugstähle, abgestimmt auf Kunststoff, Druck und Stückzahl" },
+            { "k": "Prüfung", "v": "Durchfluss- und Drucktest, Bauteilvermessung, Zyklusvergleich gegen konventionelle Kühlung" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Was Sie erhalten",
+          "items": [
+            "Vergleich der Kühlkonzepte: konventionell und konturnah, mit der erwarteten Wirkung",
+            "Zeichnung der Kanalführung und Prüfung der Druckbarkeit",
+            "Druck- und Nachbearbeitungsprotokolle für den Einsatz",
+            "Protokoll der Durchfluss- und Druckprüfung",
+            "Musterungsbericht mit Zykluszeit und Ergebnissen der Bauteilvermessung"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Wo sich konturnahe Kühlung am meisten rechnet",
+          "items": [
+            "Dickwandige Bauteile mit Einfallstellen und inneren Lunkern",
+            "Tiefe Kerne, hohe Rippen und schmale Kerne, die schwer zu kühlen sind",
+            "Bauteile mit engen Anforderungen an Ebenheit und Verzug",
+            "Großserien, bei denen wenige Sekunden Zykluszeit zählen",
+            "Technische Kunststoffe, die für gleichbleibende Eigenschaften eine gleichmäßige Formtemperatur brauchen"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Häufige Fragen",
+          "items": [
+            { "q": "Wann lohnt sich konturnahe Kühlung nicht?", "a": "Bei dünnwandigen, einfachen Bauteilen, bei Werkzeugen ohne Hot Spots oder bei sehr kleinen Stückzahlen. Wir sagen es Ihnen und schlagen stattdessen die günstigere konventionelle Lösung vor." },
+            { "q": "Sind gedruckte Einsätze weniger haltbar als gefräste?", "a": "Ein gedruckter Einsatz wird spannungsarm geglüht, bearbeitet und poliert wie jeder andere Einsatz. In anspruchsvollen Anwendungen kann seine Standzeit kürzer sein als die von geschmiedetem Stahl; wir empfehlen ihn deshalb dort, wo der Kühlungsnutzen überwiegt, und wählen den Werkstoff entsprechend." },
+            { "q": "Können Sie konturnahe Kühlung in eine bestehende Form nachrüsten?", "a": "Oft ja. Wenn der Formaufbau einen gedruckten Einsatz anstelle des konventionellen Kerns zulässt, prüfen wir das bestehende Werkzeug zuerst und bieten die Nachrüstung an." }
+          ]
+        }
+      ]
+    },
+    "metalMold": {
+      "hero": {
+        "eyebrow": "Präzisions-Stanzwerkzeug",
+        "title": "Stanzwerkzeuge, die über die gesamte Serie maßhaltig bleiben.",
+        "lead": "Folgeverbund-, Kombinations- und Transferwerkzeuge für Blech: Wir beginnen mit dem Streifenlayout und enden mit einem Erstmusterteil, das Ihren Maßbericht besteht."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Werkzeugtechnik vor dem Werkzeugbau",
+          "body": [
+            "Ein Stanzproblem entscheidet sich meist im Streifenlayout: Materialnutzung, Folge, Stationsreihenfolge und die Kräfte, die in die Presse gelangen. Wir entwickeln zuerst das Layout und prüfen die Umformbarkeit, dann bauen wir das Werkzeug darum.",
+            "Einsätze, Stempel, Werkzeugplatten und Komponenten werden im eigenen Haus bearbeitet, gehärtet, draht erodiert und montiert — das Werkzeug, das wir liefern, ist das Werkzeug, das wir gemustert haben."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Werkzeugarten, die wir bauen",
+          "items": [
+            { "title": "Folgeverbundwerkzeuge", "text": "Mehrstationswerkzeuge für Schneiden, Lochen, Umformen, Biegen und Beschneiden, mit definierter Folge und ausgelegtem Trägerstreifen." },
+            { "title": "Kombinationswerkzeuge", "text": "Schneiden und Umformen in einem Hub — wenn bei runden oder symmetrischen Teilen Ebenheit, Rundlauf und Grathöhe entscheidend sind." },
+            { "title": "Umform- & Biegewerkzeuge", "text": "Sequenzielles Biegen, Tiefziehen und Nachprägen mit Rückfederungskorrektur, die bereits im ersten Layout geplant wird." },
+            { "title": "Werkzeugwartung & Ersatzteile", "text": "Ersatzstempel, Einsätze, Federn und Verschleißteile für bestehende Werkzeuge — gefertigt nach Ihrem verschlissenen Muster oder Ihrer Zeichnung." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typischer Leistungsrahmen",
+          "note": "Die endgültigen Werte werden je Projekt nach Prüfung Ihrer Zeichnung und Pressendaten festgelegt.",
+          "rows": [
+            { "k": "Werkstoff", "v": "Kaltgewalzter, verzinkter und nichtrostender Stahl, Kupfer- und Aluminiumlegierungen" },
+            { "k": "Blechdicke", "v": "Von Dünnblech bis zur Umformung dickerer Querschnitte, je Bauteil bestätigt" },
+            { "k": "Werkzeuggröße", "v": "Ausgelegt nach Pressenkraft und Tischgröße" },
+            { "k": "Stationen", "v": "Von der Einzelstation bis zum Mehrstations-Folgeverbund" },
+            { "k": "Werkzeugstähle", "v": "D2, SKD11, Cr12MoV, DC53 und pulvermetallurgische Sorten, wo der Verschleiß es verlangt" },
+            { "k": "Musterung", "v": "Erstmusterteil mit Maßbericht und Streifenfotos vor dem Versand" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "So läuft das Projekt",
+          "items": [
+            { "title": "Bauteil- & Prozessprüfung", "text": "Wir lesen Bauteilzeichnung und Pressendaten, prüfen die Machbarkeit und schlagen einen Prozessplan vor." },
+            { "title": "Streifenlayout & DFM", "text": "Materialnutzung, Folge, Stationsreihenfolge und Kräftegleichgewicht, mit aufgelisteten Risikopunkten." },
+            { "title": "Werkzeugauslegung & Freigabe", "text": "Vollständige 3D-Werkzeugauslegung: Stempel, Abstreifer, Einsätze, Führung, Auswerfer und Sensorik, zur Freigabe vorgelegt." },
+            { "title": "Bearbeitung & Montage", "text": "CNC, EDM, Drahterodieren, Schleifen und Wärmebehandlung mit Zwischenprüfungen an kritischen Passungen." },
+            { "title": "Musterung & Erstmusterfreigabe", "text": "Versuch in der Presse, Vermessung des Erstmusterteils, Anpassung und Freigabe vor dem Versand." },
+            { "title": "Dokumentation & Lieferung", "text": "Werkzeugzeichnungen, Komponentenliste, Musterungsbericht, Verschleißteilliste und Packliste." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Prüfung vor dem Versand",
+          "items": [
+            "Maßbericht des Erstmusterteils gegen die Zeichnung",
+            "Grathöhe, Ebenheit und Biegewinkel an kritischen Merkmalen geprüft",
+            "Zeugnisse für Werkzeugstahl und Wärmebehandlung",
+            "Funktionsprüfung von Abstreifer, Auswerfer, Sensorik und Schutzeinrichtungen",
+            "Verschleißteilliste mit empfohlenen Ersatzteilen"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Typische Anwendungen",
+          "items": [
+            "Halter, Klemmen und Strukturblechteile im Automobil",
+            "Elektrische Kontakte, Stromschienen und Steckverbinder-Abschirmbleche",
+            "Gehäuse, Deckel und Chassisteile",
+            "Blechkomponenten für Medizinprodukte",
+            "Teile für Hausgeräte und Klimatechnik"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Häufige Fragen",
+          "items": [
+            { "q": "Benötigen Sie unsere Pressendaten?", "a": "Ja, idealerweise: Pressenkraft, Tischgröße, Hub, Einbauhöhe und Vorschubrichtung. Damit legen wir das Werkzeug für Ihre Presse aus, statt Ihre Presse an unser Werkzeug anzupassen." },
+            { "q": "Können Sie ein bestehendes Werkzeug nachbauen?", "a": "Ja — nach Zeichnungen, nach Fotos und Maßen des Werkzeugs oder nach verschlissenen Mustern. Verschleißteile und Ersatzstempel sind für uns ein Routineauftrag." },
+            { "q": "Wie wird die Musterung abgewickelt, wenn Sie im Ausland sind?", "a": "Wir mustern im eigenen Haus, senden Ihnen Erstmusterteile, Messwerte, Streifenfotos und ein Video des Laufs, und Sie geben vor dem Versand frei." }
+          ]
+        }
+      ]
+    },
+    "cnc": {
+      "hero": {
+        "eyebrow": "Fertigung von Präzisionsteilen",
+        "title": "CNC-Bearbeitung für Teile, die beim ersten Mal passen müssen.",
+        "lead": "3-, 4- und 5-Achs-Fräsen und Präzisionsdrehen für Gehäuse, Einsätze, Platten, Verteilerblöcke und Prototypen — in Metall und technischen Kunststoffen, mit einem Messbericht statt eines Versprechens."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Bearbeitung, die geplant und nicht improvisiert wird",
+          "body": [
+            "Jeder Auftrag beginnt mit einem Prozessplan: wie das Bauteil gespannt wird, welche Merkmale in welchem Arbeitsgang bearbeitet werden, wo die Bezüge liegen und welche Toleranz den Aufwand tatsächlich rechtfertigt. Diese Planung senkt die Kosten, ohne die Funktion zu gefährden.",
+            "Wir bearbeiten Formeinsätze und Werkzeuge im selben Betrieb, deshalb gelten für Kundenbauteile dieselben Vorrichtungen, Werkzeuge und Prüfgewohnheiten wie für unsere eigenen Werkzeuge."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Verfahren",
+          "items": [
+            { "title": "3- / 4- / 5-Achs-Fräsen", "text": "Prismatische Teile, Taschen, freie Flächen und Merkmale über mehrere Seiten, mit simultaner 5-Achs-Fähigkeit für komplexe Geometrien." },
+            { "title": "Präzisionsdrehen & Dreh-Fräsen", "text": "Wellen, Buchsen, Fittings und Gewindeteile, mit Fräsen und Bohren in derselben Aufspannung, wo es die Genauigkeit verbessert." },
+            { "title": "EDM & Drahterodieren", "text": "Tiefe Rippen, scharfe Innenkanten und gehärtete Einsätze — Arbeitsgänge, die das Fräsen nicht erreicht." },
+            { "title": "Oberflächenbehandlung", "text": "Schleifen, Läppen, Polieren, Eloxieren, Beschichten und Passivieren, koordiniert mit qualifizierten Partnerbetrieben." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typischer Leistungsrahmen",
+          "note": "Die Werte werden je Zeichnung und Werkstoff im Angebot bestätigt.",
+          "rows": [
+            { "k": "Toleranz", "v": "Klasse ±0.01 mm an kritischen Merkmalen, je Zeichnung bestätigt" },
+            { "k": "Oberflächenrauheit", "v": "Auf Wunsch bis zur spiegelpolierten Oberfläche" },
+            { "k": "Mindestlosgröße", "v": "Ein Stück — Prototypen sind für uns Routine" },
+            { "k": "Maximale Bauteilgröße", "v": "Ausgelegt nach Maschinenraum und Bauteilgeometrie" },
+            { "k": "Werkstoffe", "v": "Aluminium, Edelstahl, Werkzeug- und legierte Stähle, Kupfer und Messing, Titan, POM, PEEK, PTFE, PPS" },
+            { "k": "Prüfung", "v": "CMM-, optische und Oberflächenmessung mit Maßbericht" }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Werkstoffe, die wir bearbeiten",
+          "items": [
+            { "title": "Aluminium", "items": ["6061-T6", "7075-T6", "5083", "2024"] },
+            { "title": "Stahl", "items": ["1045 / C45", "4140", "P20", "718H", "S136", "H13", "17-4PH", "316L Edelstahl"] },
+            { "title": "Kupferlegierungen", "items": ["Kupfer C11000", "Messing C36000", "Berylliumkupfer auf Anfrage"] },
+            { "title": "Technische Kunststoffe", "items": ["POM", "PA6 / PA66", "PEEK", "PTFE", "PPS", "PEI (Ultem)"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Dokumentation mit jeder Charge",
+          "items": [
+            "Maßbericht für die in Ihrer Zeichnung genannten kritischen Merkmale",
+            "Werkstoffzeugnis vom Walzwerk oder Lagerlieferanten",
+            "Nachweise zu Oberflächenbehandlung und Härte, wo zutreffend",
+            "Fotos der fertigen Teile und der Verpackung",
+            "Chargenrückverfolgbarkeit über die Auftragsnummer"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Typische Anwendungen",
+          "items": [
+            "Bearbeitete Gehäuse, Deckel und Halter",
+            "Formeinsätze, Kerne und Werkzeugkomponenten",
+            "Verteilerblöcke, Blöcke und fluidische Teile",
+            "Wellen, Buchsen und Präzisionsfittings",
+            "Funktionsprototypen vor dem Werkzeugbau"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Häufige Fragen",
+          "items": [
+            { "q": "Können Sie ausschließlich nach einem 3D-Modell fertigen?", "a": "Ja. Senden Sie STEP oder IGES mit einem Hinweis, welche Merkmale kritisch sind; wenn eine Toleranz nicht angegeben ist, wenden wir allgemeine Toleranznormen an und teilen Ihnen mit, welche wir zugrunde legen." },
+            { "q": "Bearbeiten Sie auch Kleinserien und Prototypen?", "a": "Ja, Einzelstücke und Kleinserien sind Routine. Bei größeren Stückzahlen schlagen wir vor, ob Bearbeitung, Druck oder eine Form der bessere Weg ist." },
+            { "q": "Können Sie ein verschlissenes oder gebrochenes Teil rückkonstruieren?", "a": "Ja. Senden Sie das Teil oder eine Punktwolke bzw. einen Scan, wir bauen das Modell neu auf, stimmen die Zeichnung mit Ihnen ab und bearbeiten das Ersatzteil." }
+          ]
+        }
+      ]
+    },
+    "metal3d": {
+      "hero": {
+        "eyebrow": "Fertigung von Präzisionsteilen",
+        "title": "Metall-3D-Druck für Geometrien, die die Bearbeitung nicht erreicht.",
+        "lead": "Laser-Pulverbettschmelzen von Werkzeugstählen, nichtrostenden und Sonderlegierungen — vor allem für Einsätze zur konturnahen Kühlung, aber auch für Leichtbaustrukturen und schwer herstellbare Funktionsteile."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Drucken ist ein Prozess, kein Knopfdruck",
+          "body": [
+            "Ein gedrucktes Bauteil ist nur so gut wie seine Bauvorbereitung und Nachbearbeitung. Ausrichtung, Stützstrategie, Schwindungskompensation und Spannungsarmglühen werden vor dem Bau festgelegt; Bearbeitung, Schleifen und Polieren werden zusammen mit dem Druck geplant.",
+            "Wir drucken im eigenen Haus — deshalb werden die Kühlauslegung Ihres Formeinsatzes und seine Fertigung vom selben Ingenieurteam entschieden."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Was wir drucken",
+          "items": [
+            { "title": "Einsätze & Kerne mit konturnaher Kühlung", "text": "Die Anwendung, die sich am schnellsten rechnet: in den Einsatz integrierte Kühlkreisläufe, gedruckt in Werkzeugstahl und konventionell fertigbearbeitet." },
+            { "title": "Leichtbau- & topologieoptimierte Teile", "text": "Gitter- und Hohlstrukturen, die Masse und Trägheit reduzieren und die Steifigkeit dort halten, wo der Lastpfad sie braucht." },
+            { "title": "Konsolidierte Baugruppen", "text": "Mehrere bearbeitete Teile zu einem gedruckten Bauteil zusammengeführt — weniger Fügestellen, weniger Verbindungselemente, weniger Fehlerquellen." },
+            { "title": "Nicht mehr lieferbare & schwer beschaffbare Teile", "text": "Ersatzteile, für die Zeichnungen und Werkzeuge nicht mehr existieren, rekonstruiert aus dem verschlissenen Muster." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typischer Leistungsrahmen",
+          "note": "Legierungswahl, Bauraum und erreichbare Toleranz werden je Projekt bestätigt.",
+          "rows": [
+            { "k": "Verfahren", "v": "Laser-Pulverbettschmelzen (LPBF / DMLS)" },
+            { "k": "Werkstoffe", "v": "Werkzeugstahl 1.2709 / MS1, nichtrostender Stahl 316L und 17-4PH, AlSi10Mg, Ti6Al4V, CoCr und weitere auf Anfrage" },
+            { "k": "Typische Genauigkeit", "v": "Druckgenaue Merkmale werden bei Bedarf auf Zeichnungstoleranz bearbeitet" },
+            { "k": "Nachbearbeitung", "v": "Spannungsarmglühen, Sägen, CNC-Bearbeitung, Schleifen, Polieren, Oberflächenbehandlung" },
+            { "k": "Qualitätsprüfung", "v": "Maßprüfung, Dichte- und Härteprüfung, Durchfluss- und Drucktest für Kühleinsätze" },
+            { "k": "Losgröße", "v": "Von einzelnen Einsätzen bis zu kleinen Serien" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Vom Modell zum fertigen Bauteil",
+          "items": [
+            { "title": "Auslegung & Bauvorbereitung", "text": "Geometrieprüfung auf Druckbarkeit, Ausrichtung, Stützen, Schwindungskompensation und Belegung der Bauplattform." },
+            { "title": "Drucken", "text": "Fertigung auf LPBF-Anlagen mit überwachten Parametern und Rückverfolgbarkeit des Pulvers." },
+            { "title": "Spannungsarmglühen & Trennen", "text": "Wärmebehandlung zum Abbau von Eigenspannungen, danach Trennen von der Bauplattform und Entfernen der Stützen." },
+            { "title": "Fertigbearbeitung", "text": "Kritische Flächen werden auf Zeichnungstoleranz bearbeitet, geschliffen oder draht erodiert; Funktionsflächen poliert." },
+            { "title": "Prüfung & Dokumentation", "text": "Maßprüfung, Dichte und Härte, wo gefordert, Durchflusstest der Kanäle bei Kühleinsätzen." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Gut zu wissen, bevor Sie spezifizieren",
+          "items": [
+            "Oberflächen im Bauzustand sind rau; jede Dichtfläche und jede Passung wird anschließend bearbeitet",
+            "Dünne Wände, große Überhänge und eingeschlossenes Pulver erfordern Aufmerksamkeit in der Auslegung — wir weisen im DFM darauf hin",
+            "Gedruckter Werkzeugstahl kann auf die für Ihre Anwendung erforderliche Härte wärmebehandelt werden",
+            "Bei Kühleinsätzen prüfen wir Durchfluss und Druck der Kanäle, bevor der Einsatz in die Form kommt"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Typische Anwendungen",
+          "items": [
+            "Einsätze und Kerne mit konturnaher Kühlung",
+            "Komplexe Verteilerblöcke und Fluidkanäle",
+            "Leichte Halter und Komponenten für Roboterarme",
+            "Reparaturen von Formen und Werkzeugen mit gedruckten Ersatzteilen",
+            "Funktionale Metallteile in kleinen Stückzahlen"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Häufige Fragen",
+          "items": [
+            { "q": "Ist ein gedrucktes Teil so fest wie ein bearbeitetes?", "a": "Für Werkzeuge und Funktionsteile in der passenden Legierung und Wärmebehandlung ja, in der Praxis. Die Schichtorientierung ist entscheidend, deshalb legen wir die Bauausrichtung nach der Lastrichtung fest." },
+            { "q": "Was kostet ein gedruckter Kühleinsatz im Vergleich zu einem bearbeiteten?", "a": "Der Einsatz kostet mehr als ein konventioneller Einsatz, aber in der Regel weit weniger als die Einsparung durch einen kürzeren Zyklus. Wir bieten beide Varianten mit der erwarteten Wirkung auf den Zyklus an, damit Sie entscheiden können." },
+            { "q": "Können Sie gedruckte Teile auf Spiegelglanz fertigbearbeiten?", "a": "Ja. Gedruckte Einsätze werden nach dem Spannungsarmglühen konventionell bearbeitet und poliert, die inneren Kanäle werden vor der Montage auf Durchfluss geprüft." }
+          ]
+        }
+      ]
+    },
+    "capabilities": {
+      "hero": {
+        "eyebrow": "Fertigungsmöglichkeiten",
+        "title": "Ein Betrieb, eine Laufkarte, ein verantwortliches Team.",
+        "lead": "Verfahren, Dateiformate und Dokumentation, die Sie erwarten können, wenn JUMOIM eine Form, ein Werkzeug oder eine Charge von Teilen für Sie fertigt."
+      },
+      "blocks": [
+        {
+          "type": "groups",
+          "title": "Verfahren im eigenen Haus",
+          "items": [
+            { "title": "Bearbeitung", "items": ["3-Achs-CNC-Fräsen", "4- / 5-Achs-CNC-Fräsen", "Präzisions-CNC-Drehen", "Flachschleifen"] },
+            { "title": "Funkenerosion", "items": ["Senkerodieren", "Drahterodieren", "Mikrobohren"] },
+            { "title": "Additiv", "items": ["Metall-3D-Druck (LPBF)", "Spannungsarmglühen", "Entfernen der Stützen und Fertigbearbeitung"] },
+            { "title": "Montage & Fertigbearbeitung", "items": ["Montage und Einpassen von Formen", "Polieren und Texturieren", "Montage und Ausgleichen von Stanzwerkzeugen", "Koordination der Oberflächenbehandlung"] },
+            { "title": "Messtechnik", "items": ["CMM-Messung", "Optische Messung", "Prüfung der Oberflächenrauheit", "Härteprüfung"] }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Dateiformate und Projektdaten",
+          "rows": [
+            { "k": "3D-Modelle", "v": "STEP, IGES, X_T, SolidWorks, STL" },
+            { "k": "2D-Zeichnungen", "v": "DWG, DXF, PDF" },
+            { "k": "Bevorzugt", "v": "STEP oder X_T mit einer PDF-Zeichnung, die kritische Maße und Toleranzen zeigt" },
+            { "k": "Was wir liefern", "v": "DFM-Bericht, Freigabezeichnung, Prüfbericht, Musterungsbericht, Lieferdokumente" },
+            { "k": "Sprache", "v": "Technische Kommunikation auf Englisch; die Anfrage kann in jeder unserer 11 Website-Sprachen eingehen" }
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Zusammenarbeit mit einem Lieferanten 8.000 km entfernt",
+          "items": [
+            { "title": "Fester Kommunikationsrhythmus", "text": "Wöchentlicher Status mit Fotos, Liste offener Punkte und nächsten Meilensteinen — kein Schweigen zwischen Auftragsklärung und Versand." },
+            { "title": "Freigabestufen", "text": "DFM, Auslegung, Erstmusterteil und Versandfotos müssen jeweils von Ihnen bestätigt werden, bevor der nächste Schritt beginnt." },
+            { "title": "Eine Zeitzone, die funktioniert", "text": "Wir legen Termine in die Überschneidung mit dem europäischen und nordamerikanischen Vormittag und antworten per E-Mail innerhalb eines Arbeitstags." },
+            { "title": "Exportlogistik", "text": "Verpackung, Kennzeichnung, Incoterms und Dokumentation werden nach den Einfuhrvorgaben der EU und Nordamerikas vorbereitet." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Dokumentationspaket je Auftrag",
+          "items": [
+            "DFM- und Auslegungsdokumente im freigegebenen Stand",
+            "Werkstoff- und Wärmebehandlungszeugnisse",
+            "Prüfbericht für kritische Merkmale",
+            "Musterungs- oder Erstmusterbericht mit Fotos",
+            "Packliste und Versanddokumente"
+          ],
+          "note": "Benötigen Sie ein bestimmtes Zeugnis, eine Norm oder ein Berichtsformat für Ihr Qualitätsmanagement? Nennen Sie es in der Anfrage, und wir bestätigen, ob wir es liefern können."
+        },
+        {
+          "type": "faq",
+          "title": "Häufige Fragen",
+          "items": [
+            { "q": "Was passiert, nachdem ich eine Anfrage gesendet habe?", "a": "Ein Ingenieur prüft Ihre Dateien, meldet sich mit offenen Fragen oder einer Fertigbarkeitsbeurteilung, und danach erhalten Sie ein positionsweises Angebot. Die Prüfung macht die Person, die das Projekt auch leitet." },
+            { "q": "Wie lauten Ihre Handelsbedingungen?", "a": "Angebote werden mit klar angegebenen Incoterms, Lieferzeit, Zahlungsbedingungen und Gültigkeit ausgestellt. Übliche Bedingungen und Zahlungsplan werden je Projekt in der Angebotsphase vereinbart." },
+            { "q": "Liefern Sie nach Europa und Nordamerika?", "a": "Ja — der größte Teil unserer Arbeiten wird exportiert. Wir versenden per Luft- oder Seefracht mit der Dokumentation, die Ihr Spediteur oder Zollagent benötigt." }
+          ]
+        }
+      ]
+    },
+    "quality": {
+      "hero": {
+        "eyebrow": "Qualitätssicherung & Prüfung",
+        "title": "Qualität wird im DFM geplant und vor dem Versand nachgewiesen.",
+        "lead": "Keine Form, kein Werkzeug und keine Charge verlässt unseren Betrieb ohne Messdaten. Diese Seite zeigt, was wir prüfen, wie wir prüfen und welche Dokumente Sie mit jedem Auftrag erhalten."
+      },
+      "blocks": [
+        {
+          "type": "cards",
+          "title": "Unsere Qualitätsgrundsätze",
+          "items": [
+            { "title": "Vorbeugen statt aussortieren", "text": "Die meisten Fehler entstehen in Auslegung und Rüstung. DFM-Ergebnisse, stahlgerechte Toleranzen und Zwischenprüfungen verhindern Ausschuss, statt ihn zu sortieren." },
+            { "title": "Kritische Merkmale früh benannt", "text": "Wir legen mit Ihnen fest, welche Maße und Flächen kritisch sind; diese werden vollständig gemessen und berichtet." },
+            { "title": "Daten statt Adjektive", "text": "Berichte enthalten Messwerte gegen Nennmaß und Toleranz der Zeichnung — keine Aussagen wie \"innerhalb der Toleranz\"." },
+            { "title": "Aussagen, die wir belegen können", "text": "Wir nennen nur Fähigkeiten und Zertifizierungen, die wir mit Dokumenten belegen können. Der Umfang einer Zertifizierung wird in jedem Angebot bestätigt." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Ablauf der Prüfung",
+          "items": [
+            { "title": "Wareneingangsprüfung", "text": "Stahl, Einsätze, Normteile und Kunststoffe werden vor der Verwendung gegen Auftrag und Walzzeugnis geprüft." },
+            { "title": "Zwischenprüfung", "text": "Kritische Arbeitsgänge werden auf der Laufkarte vermessen — nach dem Schruppen, der Wärmebehandlung, der Fertigbearbeitung und dem Drahterodieren." },
+            { "title": "Abschließende Maßprüfung", "text": "CMM-, optische und Oberflächenmessung aller kritischen Merkmale gegen die freigegebene Zeichnung." },
+            { "title": "Musterungs- / Erstmusterabnahme", "text": "T1-Muster oder Erstmuster-Stanzteile werden vermessen, mit der Zeichnung verglichen und mit Parameterprotokollen dokumentiert." },
+            { "title": "Prüfung vor dem Versand", "text": "Dokumentationspaket, Ersatzteile, Kennzeichnung und Verpackung werden gegen die Checkliste geprüft, bevor die Kiste geschlossen wird." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Prüfverfahren",
+          "rows": [
+            { "k": "Koordinatenmesstechnik", "v": "CMM für prismatische und freie Geometrien, Bohrungslagen und Profile" },
+            { "k": "Optische Messung", "v": "Optische Messung und Profilprojektion für kleine Merkmale und 2D-Konturen" },
+            { "k": "Oberfläche", "v": "Rauheitsmessung an Funktions- und Sichtflächen" },
+            { "k": "Härte", "v": "Härteprüfung an wärmebehandelten Einsätzen und Stempeln" },
+            { "k": "Funktionsprüfungen", "v": "Druck- und Dichtheitsprüfung der Kühlkanäle, Durchflusstest konturnaher Kreisläufe, Prüfung von Auswerfern und Verriegelungen" },
+            { "k": "Dokumentation", "v": "Maßbericht mit Nenn-, Ist- und Abweichungswerten; Zeugnisse beigefügt" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Dokumente, die Sie erhalten",
+          "items": [
+            "Maßprüfbericht für die kritischen Merkmale",
+            "Werkstoff- und Wärmebehandlungszeugnisse",
+            "Musterungs- oder Erstmusterbericht mit Parameterprotokoll und Fotos",
+            "Form- oder Werkzeugzeichnungen und Ersatzteilliste",
+            "Packliste und Versanddokumente"
+          ],
+          "note": "Wenn Ihr Qualitätsmanagement ein bestimmtes Zeugnis, Prüfformat oder einen Erstmusterprüfbericht verlangt, teilen Sie es uns in der Anfrage mit. Wir bestätigen vor dem Angebot, was wir liefern können."
+        },
+        {
+          "type": "faq",
+          "title": "Häufige Fragen",
+          "items": [
+            { "q": "Sind Sie nach ISO 9001 zertifiziert?", "a": "Unser Qualitätsmanagement folgt dokumentierten Verfahren für Wareneingangsprüfung, Zwischenkontrolle und Endprüfung. Der Zertifizierungsstatus wird in jedem Angebot angegeben; Dokumente für Ihre Lieferantenqualifizierung stellen wir auf Anfrage bereit." },
+            { "q": "Können Sie nach unseren Zeichnungsnormen prüfen?", "a": "Ja — senden Sie Ihre Zeichnung mit GD&T und der Prüfanforderung, und wir berichten Messwerte gegen Ihre Bezüge und Toleranzen." },
+            { "q": "Was passiert, wenn das Erstmusterteil nicht besteht?", "a": "Wir korrigieren das Werkzeug und mustern vor dem Versand auf unsere Kosten erneut. Sie geben das Muster frei, bevor Werkzeug oder Teile ausgeliefert werden." }
+          ]
+        }
+      ]
+    },
+    "about": {
+      "hero": {
+        "eyebrow": "Über JUMOIM",
+        "title": "Ein chinesischer Werkzeugbau, der so arbeitet, wie europäische Einkäufer es erwarten.",
+        "lead": "JUMOIM ist Partner für Präzisionswerkzeuge und Fertigung für industrielle OEMs. Wir verbinden eigenen Formen- und Werkzeugbau, CNC-Bearbeitung und Metall-3D-Druck mit klarer, dokumentierter Projektkommunikation auf Englisch."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Wer wir sind",
+          "body": [
+            "JUMOIM fertigt Präzisions-Spritzgießformen — einschließlich Einsätze mit konturnaher Kühlung —, Präzisions-Stanzwerkzeuge, CNC-bearbeitete Komponenten und metall-3D-gedruckte Teile. Unsere Kunden sind industrielle OEMs und Tier-1-Zulieferer in Europa, Nordamerika und weiteren Exportmärkten, die Werkzeuge und Teile nach ihren Zeichnungen brauchen, termingerecht und mit Dokumentation, die sie ablegen können.",
+            "Wir sitzen in China und kommunizieren auf Englisch. Jedes Projekt hat einen verantwortlichen Ingenieur, schriftliche Freigabestufen und ein Dokumentationspaket bei der Lieferung — denn genau das macht einen Lieferanten auf der anderen Seite der Welt nutzbar statt riskant."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "So arbeiten wir",
+          "items": [
+            { "title": "Fertigbarkeit zuerst", "text": "Wir sagen Ihnen lieber, dass eine Konstruktion aufwendig zu fertigen ist, als es erst in der Musterung festzustellen. DFM-Ergebnisse werden schriftlich festgehalten und vor dem Angebot gesendet." },
+            { "title": "Freigabestufen", "text": "DFM, Auslegung, Erstmusterteil und Versandfotos werden von Ihnen freigegeben, bevor das Projekt weiterläuft." },
+            { "title": "Dokumentierte Entscheidungen", "text": "Änderungen, Parameter und Prüfergebnisse werden festgehalten und geteilt, damit Ihr Qualitätsteam den Auftrag prüfen kann." },
+            { "title": "Ehrlicher Leistungsumfang", "text": "Wenn ein Verfahren anderswo besser gemacht wird oder eine Toleranz außerhalb unserer Möglichkeiten liegt, sagen wir es im Angebot." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Wer in Ihrem Projekt was macht",
+          "items": [
+            { "title": "Projektingenieur", "text": "Ihr einziger Ansprechpartner: DFM, Angebot, Konstruktionsfreigabe, Terminplanung und Statusberichte." },
+            { "title": "Werkzeugkonstrukteure & CAM-Programmierer", "text": "Form- und Werkzeugauslegung, Kühlkonzept, Bearbeitungsstrategie, Vorrichtungen und Schnittdaten." },
+            { "title": "Werkzeugmacher & Zerspaner", "text": "CNC, EDM, Drahterodieren, Schleifen, Einpassen, Montage und Drucken — die Menschen, die das Werkzeug bauen." },
+            { "title": "Qualitätsingenieur", "text": "Prüfplanung, Messung, Musterungsdokumentation und die abschließende Freigabeprüfung." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Unsere Zusagen an Exportkunden",
+          "items": [
+            "Erste technische Rückmeldung auf eine Anfrage innerhalb eines Arbeitstags (Ziel)",
+            "Schriftliche DFM-Ergebnisse vor dem Angebot",
+            "Kommunikation auf Englisch mit einem festen Projektingenieur",
+            "Exportdokumentation, Verpackung und Incoterms je Auftrag vorbereitet",
+            "Vertraulichkeit: NDA wird auf Wunsch vor dem Datenaustausch unterzeichnet"
+          ]
+        }
+      ]
+    }
+  },
+  "cases": {
+    "hero": {
+      "eyebrow": "Anwendungsbeispiele",
+      "title": "Anwendungsbeispiele aus der Technik",
+      "lead": "Jedes Beispiel zeigt die Randbedingung, die technische Entscheidung, wie wir sie geprüft haben und was sich geändert hat. Sie beschreiben unsere Methode für typische Aufgaben in jedem Verfahren."
+    },
+    "note": {
+      "title": "Zu diesen Beispielen",
+      "text": "Diese Beispiele zeigen unsere Fähigkeiten und sind keine Kundenunterlagen. Kundennamen, Zeichnungen und Projektdaten bleiben vertraulich. Projektspezifische Nachweise und Referenzen teilen wir mit qualifizierten Einkäufern unter NDA."
+    },
+    "filters": {
+      "all": "Alle",
+      "plasticMold": "Kunststoffform",
+      "conformalCooling": "Konturnahe Kühlung",
+      "metalMold": "Stanzwerkzeug",
+      "cnc": "CNC-Bearbeitung",
+      "metal3d": "Metall-3D-Druck",
+      "integrated": "Integriertes Programm"
+    },
+    "labels": {
+      "scope": "Umfang",
+      "challenge": "Technische Herausforderung",
+      "approach": "Fertigungsansatz",
+      "verification": "Prüfung",
+      "outcome": "Ergebnis",
+      "specs": "Kennwerte",
+      "related": "Passende Fertigungsbereiche",
+      "similar": "Ähnliches Projekt anfragen",
+      "division": "Bereich"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Kontakt & Anfrage",
+      "title": "Technisches Angebot anfordern",
+      "lead": "Beschreiben Sie, was gefertigt werden soll, und senden Sie Ihre Zeichnungen. Ein Ingenieur prüft die Dateien und antwortet mit einer Fertigbarkeitsbeurteilung und einem positionsweisen Angebot."
+    },
+    "channels": {
+      "title": "Sie schreiben lieber direkt?",
+      "emailLabel": "E-Mail",
+      "emailNote": "Hängen Sie STEP-, DWG- oder PDF-Zeichnungen direkt an die E-Mail an.",
+      "whatsappLabel": "WhatsApp",
+      "whatsappNote": "Senden Sie ein Foto des Bauteils oder einen Screenshot der Zeichnung.",
+      "responseLabel": "Antwortzeit",
+      "responseValue": "Erste technische Rückmeldung innerhalb eines Arbeitstags (Mo–Sa, UTC+8).",
+      "languageLabel": "Kommunikation",
+      "languageValue": "Englisch mit einem festen Projektingenieur."
+    },
+    "checklist": {
+      "title": "Was Sie für ein schnelles, genaues Angebot senden sollten",
+      "items": [
+        "3D-Modell (STEP / IGES / X_T) und, falls vorhanden, eine 2D-Zeichnung mit Toleranzen",
+        "Werkstoff- oder Kunststoffwunsch — oder nennen Sie die Funktion des Bauteils, dann schlagen wir einen Werkstoff vor",
+        "Geschätzte Jahres- oder Losmenge und gewünschter Liefertermin",
+        "Kritische Maße, Oberflächengüte und Normen, die das Bauteil erfüllen muss",
+        "Bestehende Werkzeuge oder Muster, wenn wir sie nachbauen oder instand setzen sollen"
+      ]
+    },
+    "nda": {
+      "title": "Vertraulichkeit",
+      "text": "Ihre Dateien werden ausschließlich zur Bewertung und Fertigung Ihres Projekts verwendet und nie an Dritte weitergegeben. Auf Wunsch unterzeichnen wir Ihre NDA vor jedem Datenaustausch — oder stellen unsere eigene."
+    },
+    "form": {
+      "title": "Technisches Angebot anfordern",
+      "lead": "Mit * gekennzeichnete Felder sind Pflichtfelder. Es wird nichts automatisch gesendet — nach dem Ausfüllen entscheiden Sie, ob Sie die Anfrage per E-Mail oder WhatsApp senden.",
+      "name": "Ihr Name",
+      "namePh": "Vor- und Nachname",
+      "company": "Unternehmen",
+      "companyPh": "Unternehmen oder Organisation",
+      "country": "Land / Region",
+      "countryPh": "z. B. Deutschland",
+      "email": "Geschäftliche E-Mail-Adresse",
+      "emailPh": "you@company.com",
+      "projectType": "Projektart",
+      "projectTypes": [
+        "Präzisions-Spritzgießform",
+        "Form mit konturnaher Kühlung",
+        "Stanzwerkzeug",
+        "CNC-Bearbeitung",
+        "Metall-3D-Druck",
+        "Noch offen — bitte beraten"
+      ],
+      "material": "Werkstoff oder Kunststoff",
+      "materialPh": "z. B. P20 / S136 / PA66-GF30 / 6061-T6",
+      "quantity": "Geschätzte Stückzahl",
+      "quantityPh": "z. B. 1 Form / 5.000 Stück pro Jahr",
+      "tolerance": "Toleranzanforderung",
+      "tolerancePh": "z. B. ±0.02 mm an kritischen Maßen",
+      "surfaceFinish": "Oberflächengüte",
+      "surfaceFinishPh": "z. B. SPI B1, Ra 0.4, eloxiert",
+      "targetDate": "Gewünschter Liefertermin",
+      "targetDatePh": "z. B. in 10 Wochen",
+      "description": "Technische Beschreibung",
+      "descriptionPh": "Funktion des Bauteils, kritische Merkmale, Jahresmenge, bestehende Werkzeuge, zu erfüllende Normen…",
+      "filesTitle": "Zeichnungsdateien",
+      "filesNote": "Dateien werden nicht auf diese Website hochgeladen. Hängen Sie STEP-, IGES-, STL-, DWG-, DXF- oder PDF-Dateien an die E-Mail an, die wir für Sie vorbereiten.",
+      "submit": "Anfrage vorbereiten",
+      "required": "Pflichtfeld",
+      "errorRequired": "Dieses Feld ist erforderlich.",
+      "errorEmail": "Geben Sie eine gültige geschäftliche E-Mail-Adresse ein.",
+      "handoffTitle": "Ihre Anfrage ist fertig — wählen Sie den Versandweg",
+      "handoffLead": "Es wurde noch nichts gesendet. Senden Sie die Anfrage per E-Mail oder WhatsApp; die Referenznummer hält Ihr Projekt nachvollziehbar.",
+      "referenceLabel": "Referenz",
+      "sendEmail": "Per E-Mail senden",
+      "sendWhatsapp": "Per WhatsApp senden",
+      "attachNote": "Hängen Sie Ihre 3D- und 2D-Dateien vor dem Senden an die E-Mail an.",
+      "composedNote": "Der Anfragetext wird auf Englisch erstellt, damit unsere Ingenieure ihn ohne Verzögerung bearbeiten können.",
+      "edit": "Angaben ändern",
+      "copy": "Anfragetext kopieren",
+      "copied": "Kopiert"
+    }
+  },
+  "footer": {
+    "blurb": "Präzisions-Spritzgießformen, konturnahe Kühlung, Stanzwerkzeuge, CNC-Bearbeitung und Metall-3D-Druck für industrielle OEMs in Europa, Nordamerika und weltweit.",
+    "divisionsTitle": "Fertigungsmöglichkeiten",
+    "companyTitle": "Unternehmen",
+    "contactTitle": "Kontakt",
+    "languagesTitle": "Sprachen",
+    "rights": "Alle Rechte vorbehalten.",
+    "note": "Angebote werden je Projekt ausgestellt. Technische Angaben auf dieser Website werden im Angebot für jeden Auftrag bestätigt."
+  },
+  "notFound": {
+    "eyebrow": "Fehler 404",
+    "title": "Diese Seite existiert nicht.",
+    "lead": "Die Seite wurde möglicherweise verschoben oder der Link ist unvollständig. Nutzen Sie die Navigation oder fragen Sie uns direkt — ein Ingenieur antwortet.",
+    "cta": "Zur Startseite"
+  }
+}

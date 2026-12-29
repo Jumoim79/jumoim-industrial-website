@@ -1,0 +1,924 @@
+{
+  "meta": {
+    "pages": {
+      "home": {
+        "title": "Stampi di iniezione, stampi di tranciatura e particolari lavorati di precisione | JUMOIM",
+        "description": "JUMOIM realizza stampi di iniezione plastica di precisione con raffreddamento conforme, stampi di tranciatura per lamiera, particolari lavorati CNC e componenti stampati in 3D metallo per OEM industriali in Europa e Nord America."
+      },
+      "plasticMold": {
+        "title": "Stampi di iniezione plastica di precisione | JUMOIM",
+        "description": "Progettazione e costruzione di stampi di iniezione: multi-impronta, a canali caldi, 2K e con piano di divisione critico, con revisione DFM, inserti a raffreddamento conforme prodotti internamente, collaudi documentati e report dimensionale."
+      },
+      "conformalCooling": {
+        "title": "Stampi a raffreddamento conforme | JUMOIM",
+        "description": "Inserti e punzoni a raffreddamento conforme con canali stampati che seguono la geometria del particolare — cicli più brevi, minore deformazione e meno ritiri. Progettati, stampati e finiti internamente."
+      },
+      "metalMold": {
+        "title": "Stampi di tranciatura metallo di precisione | JUMOIM",
+        "description": "Stampi di tranciatura progressivi, compositi e di transfer per lamiera: taglio, formatura, piegatura e rifilatura, con layout della striscia, progettazione dello stampo, collaudo e controllo dei particolari."
+      },
+      "cnc": {
+        "title": "Lavorazione CNC di particolari metallici e plastici di precisione | JUMOIM",
+        "description": "Fresatura e tornitura CNC a 3, 4 e 5 assi per contenitori, inserti, piastre e prototipi a tolleranza stretta, in alluminio, inox, acciaio per stampi, leghe di rame e plastiche tecniche."
+      },
+      "metal3d": {
+        "title": "Stampa 3D metallica (LPBF) | JUMOIM",
+        "description": "Fusione laser a letto di polvere per inserti di stampi a raffreddamento conforme, strutture alleggerite e particolari metallici funzionali, con distensione, lavorazione, lucidatura e controllo interni."
+      },
+      "capabilities": {
+        "title": "Capacità produttive | JUMOIM",
+        "description": "Come lavora JUMOIM: fresatura CNC, EDM, elettroerosione a filo, rettifica, stampa 3D metallica, lucidatura, montaggio e metrologia — oltre ai formati di file, alla documentazione e al flusso di progetto che utilizziamo."
+      },
+      "quality": {
+        "title": "Controllo qualità e collaudo | JUMOIM",
+        "description": "La qualità si pianifica in fase DFM e si verifica prima della spedizione: controllo dei materiali in ingresso, ispezione in processo, misura CMM e visione, validazione dei collaudi e documentazione completa per ogni ordine."
+      },
+      "about": {
+        "title": "Partner di stampi e produzione di precisione | JUMOIM",
+        "description": "JUMOIM è un partner di stampi e produzione di precisione con sede in Cina, al servizio di OEM industriali in Europa e Nord America, con comunicazione tecnica in inglese dal DFM alla consegna."
+      },
+      "cases": {
+        "title": "Casi applicativi di ingegneria | JUMOIM",
+        "description": "Sei casi applicativi che mostrano come JUMOIM affronta problemi di stampi di iniezione, raffreddamento conforme, stampi di tranciatura, lavorazione CNC e stampa 3D metallica — metodo, parametri e risultato."
+      },
+      "contact": {
+        "title": "Richiedi un preventivo tecnico | JUMOIM",
+        "description": "Invii i disegni, il materiale, la quantità e i requisiti di tolleranza. JUMOIM risponde con una revisione di producibilità e un preventivo — via e-mail o WhatsApp, gestiti da un ingegnere."
+      }
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "capabilities": "Capacità",
+    "quality": "Qualità",
+    "cases": "Casi di studio",
+    "company": "Azienda",
+    "plasticMold": "Stampo di iniezione di precisione",
+    "conformalCooling": "Stampo a raffreddamento conforme",
+    "metalMold": "Stampo di tranciatura di precisione",
+    "cnc": "Lavorazione CNC",
+    "metal3d": "Stampa 3D metallica",
+    "allCapabilities": "Capacità produttive",
+    "about": "Chi è JUMOIM",
+    "contact": "Contatti e preventivo",
+    "quote": "Richiedi un preventivo",
+    "menu": "Menu"
+  },
+  "common": {
+    "home": "Home",
+    "explore": "Esplora",
+    "learnMore": "Scopri di più",
+    "requestQuote": "Richiedi un preventivo tecnico",
+    "whatsapp": "Scrivi a un ingegnere su WhatsApp",
+    "emailUs": "Scrivi all'ufficio tecnico",
+    "viewAllCases": "Vedi tutti i casi applicativi",
+    "readStudy": "Leggi il caso",
+    "breadcrumb": "Percorso di navigazione",
+    "skip": "Vai al contenuto principale",
+    "responseNote": "Prima risposta tecnica entro un giorno lavorativo (lun–sab, UTC+8).",
+    "relatedPages": "Capacità correlate",
+    "openMenu": "Apri il menu",
+    "closeMenu": "Chiudi il menu",
+    "close": "Chiudi",
+    "language": "Lingua",
+    "switchLanguage": "Cambia lingua",
+    "confidential": "I disegni restano riservati. NDA disponibile prima di condividere i file.",
+    "formatsLabel": "Formati con cui lavoriamo"
+  },
+  "divisions": {
+    "plasticMold": {
+      "name": "Stampo di iniezione di precisione",
+      "summary": "Stampi di iniezione progettati, lavorati, montati e collaudati sotto lo stesso tetto — dallo stampo ponte a una impronta allo stampo di produzione multi-impronta a canali caldi.",
+      "points": ["Stampi multi-impronta e a famiglia", "Sistemi a canali caldi e 2K", "Controllo fine del piano di divisione e delle bave"]
+    },
+    "conformalCooling": {
+      "name": "Stampo a raffreddamento conforme",
+      "summary": "Canali di raffreddamento stampati che seguono la geometria del particolare invece di fori diritti — il cuore della nostra tecnologia di stampaggio.",
+      "points": ["Inserti e punzoni stampati", "Analisi del tempo ciclo e della deformazione", "Attrezzatura ibrida convenzionale / stampata"]
+    },
+    "metalMold": {
+      "name": "Stampo di tranciatura di precisione",
+      "summary": "Stampi di tranciatura progressivi, compositi e di transfer per lamiera, dal layout della striscia all'approvazione del primo pezzo.",
+      "points": ["Stampi progressivi e compositi", "Taglio, formatura, piegatura, rifilatura", "Manutenzione stampi e punzoni di ricambio"]
+    },
+    "parts": {
+      "name": "Produzione di particolari di precisione",
+      "summary": "Due strade complementari per i particolari metallici: lavorazione CNC per asportazione e stampa 3D metallica additiva — spesso combinate nello stesso componente.",
+      "points": ["CNC 3 / 4 / 5 assi", "Stampa 3D metallica LPBF", "Prototipi e produzione a basso volume"]
+    },
+    "cnc": {
+      "name": "Lavorazione CNC",
+      "summary": "Particolari fresati e torniti in alluminio, inox, acciaio per stampi, leghe di rame e plastiche tecniche, con tolleranze strette e documentate.",
+      "points": ["Fresatura simultanea a 5 assi", "Tornitura di precisione e tornitura-fresatura", "Coordinamento dei trattamenti superficiali"]
+    },
+    "metal3d": {
+      "name": "Stampa 3D metallica",
+      "summary": "Fusione laser a letto di polvere per inserti a raffreddamento conforme, geometrie complesse e particolari metallici funzionali, finiti sulle nostre macchine.",
+      "points": ["Inserti a raffreddamento conforme", "Particolari ottimizzati topologicamente", "Distensione, lavorazione e lucidatura"]
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Attrezzature di precisione e produzione avanzata",
+      "title": "Stampi, attrezzature e particolari di precisione, costruiti sui suoi disegni.",
+      "lead": "JUMOIM è un partner produttivo con sede in Cina per OEM industriali in Europa e Nord America. Realizziamo stampi di iniezione di precisione — con il raffreddamento conforme come tecnologia di base —, stampi di tranciatura, particolari lavorati CNC e componenti stampati in 3D metallo, con supporto tecnico in inglese dal DFM alla spedizione.",
+      "bullets": [
+        "Revisione DFM dei file STEP e dei disegni 2D prima del preventivo",
+        "Inserti a raffreddamento conforme stampati e finiti internamente",
+        "Un ingegnere di progetto responsabile dall'avvio alla consegna"
+      ],
+      "imageAlt": "Inserto di stampo di iniezione di precisione su un piano di lavoro"
+    },
+    "statLabels": [
+      "Tolleranza di precisione sugli accoppiamenti critici, confermata sul suo disegno",
+      "Obiettivo di prima risposta tecnica alla richiesta di preventivo",
+      "Divisioni principali: stampi plastica, stampi di tranciatura, particolari di precisione",
+      "Delle dimensioni critiche misurate e riportate prima della spedizione"
+    ],
+    "capabilities": {
+      "eyebrow": "01 — Capacità principali",
+      "title": "Tre divisioni produttive, un solo team di ingegneri",
+      "lead": "Ogni progetto inizia con una revisione di producibilità, non con un listino. Scelga la divisione adatta al suo particolare — oppure invii il disegno e le indicheremo la via più economica."
+    },
+    "process": {
+      "eyebrow": "02 — Come lavoriamo",
+      "title": "Dal disegno alla consegna, in sei fasi controllate",
+      "lead": "Sa sempre a che punto è il suo progetto, chi ci sta lavorando e quale documento seguirà.",
+      "steps": [
+        { "title": "Esame del disegno e dei requisiti", "text": "Leggiamo i file 3D e 2D, il volume, il materiale e le norme, poi elenchiamo per iscritto ogni punto aperto." },
+        { "title": "DFM e preventivo", "text": "Un report di producibilità con rischi e alternative, più un preventivo voce per voce — non un prezzo forfettario." },
+        { "title": "Progettazione dell'attrezzatura o del processo", "text": "Progettazione di stampo o attrezzatura, layout della striscia, concept di raffreddamento e piano di lavorazione, emessi per la sua approvazione prima di tagliare l'acciaio." },
+        { "title": "Produzione di precisione", "text": "Fresatura CNC, EDM, elettroerosione a filo, rettifica e stampa 3D metallica internamente, con controlli in processo a ogni operazione." },
+        { "title": "Collaudo e controllo", "text": "Misura CMM e visione, collaudo con registro dei parametri, correzioni fino alla conformità del particolare al disegno." },
+        { "title": "Consegna e documentazione", "text": "Disegni dell'attrezzatura, certificati dei materiali, report di controllo, lista ricambi e packing list — pronti per l'esportazione." }
+      ]
+    },
+    "advantages": {
+      "eyebrow": "03 — Perché JUMOIM",
+      "title": "Disciplina ingegneristica che può essere verificata",
+      "lead": "Non competiamo a colpi di slogan. Queste sono le prassi che rendono un costruttore di stampi cinese affidabile per l'Europa e il Nord America.",
+      "items": [
+        { "title": "Un ingegnere, un unico referente", "text": "Un solo ingegnere di progetto segue il suo ordine dal DFM alla spedizione e risponde in inglese — senza passaggi al reparto commerciale." },
+        { "title": "Raffreddamento conforme interno", "text": "Progettiamo, stampiamo e finiamo gli inserti stampati noi stessi, così la tecnologia si applica dove conviene — e non viene venduta per default." },
+        { "title": "Decisioni documentate", "text": "Risultanze DFM, modifiche di progetto, parametri di collaudo ed esiti dei controlli vengono messi per iscritto e condivisi con lei." },
+        { "title": "Costruito per l'esportazione", "text": "Incoterms, imballo, marcatura e documentazione sono preparati secondo i requisiti doganali e dei vettori UE e nordamericani." }
+      ]
+    },
+    "industries": {
+      "eyebrow": "04 — Settori",
+      "title": "Dove lavorano i nostri stampi e i nostri particolari",
+      "items": [
+        { "title": "Automobilistico", "text": "Rivestimenti interni, componenti sottocofano, contenitori elettronici, staffe strutturali — incluso il supporto a programmi Tier-1." },
+        { "title": "Medicale e diagnostica", "text": "Materiali di consumo, contenitori per diagnostica, particolari fluidici e attrezzature di precisione con validazione documentata." },
+        { "title": "Elettronica di consumo", "text": "Contenitori, connettori e supporti ottici di precisione dove i difetti estetici non sono accettabili." },
+        { "title": "Impianti industriali", "text": "Contenitori, ingranaggi, tenute, collettori e particolari per automazione prodotti su disegno o ricostruiti da attrezzature usurate." },
+        { "title": "Imballaggio", "text": "Tappi, chiusure, contenitori a parete sottile e stampi ad alta impronta costruiti per la stabilità del ciclo." },
+        { "title": "Energia ed elettrico", "text": "Isolatori, particolari per barre conduttrici, connettori e componenti di gestione termica in plastiche tecniche e leghe di rame." }
+      ]
+    },
+    "cases": {
+      "eyebrow": "05 — Lavori selezionati",
+      "title": "Casi applicativi di ingegneria",
+      "lead": "Come affrontiamo problemi ingegneristici reali in ogni processo: il vincolo, la decisione, la verifica, il risultato."
+    },
+    "quality": {
+      "eyebrow": "06 — Qualità",
+      "title": "Misurato, documentato, tracciabile",
+      "lead": "La qualità è progettata in fase DFM e dimostrata prima che la spedizione parta. Ogni ordine riceve un dossier documentale, richiesto o no.",
+      "points": [
+        "Controllo in ingresso di acciaio, inserti e componenti standard rispetto al certificato",
+        "Ispezione in processo dopo ogni operazione critica, registrata sulla scheda di ciclo",
+        "Misura CMM, visione e rugosità di ogni caratteristica critica",
+        "Validazione con collaudo / primo pezzo, registro dei parametri e report dei campioni"
+      ],
+      "cta": "Vedi come controlliamo"
+    },
+    "cta": {
+      "eyebrow": "Avvia un progetto",
+      "title": "Ha un disegno? Riceva prima una revisione tecnica.",
+      "lead": "Invii file, materiale, quantità e tolleranze. Riceverà un parere di producibilità e un preventivo voce per voce — non un prezzo automatico."
+    }
+  },
+  "pages": {
+    "plasticMold": {
+      "hero": {
+        "eyebrow": "Stampo di iniezione di precisione",
+        "title": "Stampi di iniezione costruiti per produrre — in modo affidabile e a disegno.",
+        "lead": "Dallo stampo ponte a una impronta allo stampo di produzione multi-impronta a canali caldi: progettiamo, lavoriamo, montiamo, cabliamo, collaudiamo e documentiamo l'attrezzatura prima della spedizione."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Lo stampo è un asset produttivo, non un ordine di lavorazione",
+          "body": [
+            "Prima di tagliare l'acciaio analizziamo il particolare per spogliamenti, spessore di parete, ritiro, posizione di iniezione, estrazione e tolleranze compatibili con la sicurezza dell'acciaio — e mettiamo per iscritto le conclusioni insieme al preventivo.",
+            "Lavorazione, EDM, elettroerosione a filo, rettifica, montaggio e collaudo avvengono sotto lo stesso tetto: la responsabilità non si diluisce tra fornitori. Quando un inserto trae vantaggio dal raffreddamento conforme, lo stampiamo internamente e poi lo finiamo in modo convenzionale."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Tipi di stampo che costruiamo",
+          "items": [
+            { "title": "Stampi di produzione multi-impronta", "text": "Bilanciamento delle impronte con acciai dedicati, per serie lunghe e qualità costante del particolare." },
+            { "title": "Sistemi a canali caldi e 2K", "text": "Sistemi a punta calda e a valvola, configurazioni bicomponente e sovrastampaggio, con gestione termica pianificata già in progettazione." },
+            { "title": "Particolari di precisione a tolleranze strette", "text": "Stampi per componenti medicali, elettronici e ottici, dove planarità, precisione dell'impronta e bave sul piano di divisione sono critiche." },
+            { "title": "Attrezzatura per prototipi e ponte", "text": "Stampo rapido ed economico per la validazione funzionale prima di impegnarsi su un acciaio da produzione." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Capacità tipiche",
+          "note": "I valori sono confermati sul suo disegno nel preventivo — non quotiamo mai tolleranze che non siamo in grado di misurare.",
+          "rows": [
+            { "k": "Dimensione stampo", "v": "Definita in base al tonnellaggio della pressa e alla dimensione del particolare" },
+            { "k": "Numero di impronte", "v": "Da una impronta a stampi multi-impronta e a famiglia" },
+            { "k": "Tolleranza sugli accoppiamenti critici", "v": "Classe ±0.01 mm, confermata a disegno" },
+            { "k": "Finitura superficiale", "v": "Lucidato, testurizzato (VDI / SPI) o come specificato" },
+            { "k": "Sistemi di alimentazione", "v": "Canale freddo, canale caldo, valvola, 2K" },
+            { "k": "Acciai", "v": "P20 · 718H · NAK80 · S136 · H13 ed equivalenti" },
+            { "k": "Collaudo", "v": "Campione T1, report dimensionale e registro dei parametri prima della spedizione" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Come si svolge il progetto",
+          "items": [
+            { "title": "Esame del disegno e dei requisiti", "text": "I file 3D/2D, la resina, i volumi e le norme vengono verificati e le domande aperte formulate per iscritto." },
+            { "title": "DFM e preventivo", "text": "Report di producibilità con punti di rischio, proposta di iniezione e di raffreddamento e preventivo voce per voce." },
+            { "title": "Progettazione dello stampo e approvazione", "text": "Progettazione 3D completa dello stampo su piano di divisione, estrazione, raffreddamento, sfiato e tolleranze compatibili con la sicurezza dell'acciaio, emessa per la sua approvazione." },
+            { "title": "Lavorazione, EDM e montaggio", "text": "Impronta e punzone lavorati e finiti internamente; inserti stampati dove il raffreddamento conforme conviene." },
+            { "title": "Collaudo e messa a punto", "text": "Prova T1, misura dei campioni e messa a punto dei parametri fino alla conformità del particolare al disegno." },
+            { "title": "Documentazione e spedizione", "text": "Disegni dell'attrezzatura, report di collaudo, report dimensionale, lista ricambi e packing list." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Resine e materiali che stampiamo",
+          "items": [
+            { "title": "Resine tecniche", "items": ["ABS / PC-ABS", "PA6 e PA66 (caricate GF)", "POM", "PBT / PET", "PP / PE"] },
+            { "title": "Resine ad alte prestazioni", "items": ["PEEK / PEI", "PPS", "LCP", "TPU / TPE", "PA con ritardanti di fiamma"] },
+            { "title": "Multimateriale", "items": ["Combinazioni 2K rigido-flessibile", "Sovrastampaggio di inserti", "Sovrastampaggio metallo-plastica"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Verifiche prima della spedizione",
+          "items": [
+            "Certificati dell'acciaio e del trattamento termico dell'acciaieria o del fornitore",
+            "Report dimensionale completo da misura CMM e visione sulle caratteristiche critiche",
+            "Prova T1 con registro dei parametri e fotografie dei campioni",
+            "Prova di pressione e tenuta dei circuiti dell'acqua",
+            "Controllo funzionale di chiusura, estrazione e bloccaggi"
+          ],
+          "note": "La documentazione di gestione qualità viene emessa per ogni ordine. Se il suo programma richiede una certificazione specifica, la indichi nella richiesta di preventivo e ne confermeremo l'ambito nel preventivo."
+        },
+        {
+          "type": "checklist",
+          "title": "Applicazioni tipiche",
+          "items": [
+            "Componenti automobilistici interni e sottocofano",
+            "Materiali di consumo medicali e contenitori per diagnostica",
+            "Contenitori e connettori per elettronica di consumo",
+            "Tappi, chiusure e contenitori a parete sottile per imballaggio",
+            "Valvole, tenute e componenti per pompe industriali"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Domande frequenti",
+          "items": [
+            { "q": "Progettate lo stampo o lo costruite sul nostro progetto?", "a": "Entrambe le cose. Possiamo partire dal suo particolare 3D rilasciato e progettare lo stampo intorno, oppure costruire sul suo progetto completo di stampo — e in entrambi i casi restituiamo una revisione di producibilità." },
+            { "q": "Come vengono protetti i nostri disegni?", "a": "I file di progetto sono conservati in cartelle ad accesso controllato, usati solo per il suo progetto e mai condivisi con terzi. Su richiesta firmiamo un NDA prima di ricevere i dati." },
+            { "q": "Potete supportare lo stampo una volta arrivato in Europa?", "a": "Sì. L'attrezzatura viene fornita con lista ricambi e indicazioni di manutenzione; supportiamo la risoluzione dei problemi a distanza via video o e-mail, mentre il supporto in loco viene concordato per singolo progetto." }
+          ]
+        }
+      ]
+    },
+    "conformalCooling": {
+      "hero": {
+        "eyebrow": "Tecnologia di base",
+        "title": "Raffreddamento conforme: lasciare che il canale segua il calore.",
+        "lead": "I canali forati vanno solo diritti. I canali stampati vanno dove c'è il calore — attorno ai punzoni, sotto i punti caldi e dentro le nervature profonde — così il particolare si raffredda in modo uniforme e il ciclo si accorcia."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Perché cambia l'economia di uno stampo",
+          "body": [
+            "Il raffreddamento convenzionale è limitato dalla foratura diritta: ogni canale mantiene la propria distanza dalla superficie dell'impronta, i punti caldi si raffreddano per ultimi e il particolare viene estratto mentre si sta ancora ritirando. Il risultato è cicli più lunghi, deformazione, ritiri e tensioni residue.",
+            "Un canale conforme mantiene una distanza quasi costante dalla parete dell'impronta. Lo stampo raffredda in modo uniforme, il ciclo è spesso sensibilmente più breve e la stabilità dimensionale del particolare migliora. In molti programmi il costo aggiuntivo dell'inserto stampato si ripaga con il tempo ciclo già nella prima serie di produzione."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Tre modi in cui lo applichiamo",
+          "items": [
+            { "title": "Inserti conformi stampati", "text": "Il punzone o l'inserto dell'impronta viene realizzato in metallo con fusione laser a letto di polvere e circuito di raffreddamento integrato — l'opzione più efficace per punzoni caldi e forme profonde." },
+            { "title": "Attrezzatura ibrida", "text": "Inserti stampati combinati con piastra base lavorata in modo convenzionale e componenti standard: raffreddamento conforme dove conviene, componenti standard collaudati in tutto il resto." },
+            { "title": "Raffreddamento convenzionale riprogettato", "text": "Quando la stampa non è giustificata, ottimizziamo deflettori, diffusori, camicie conformi e tubi di calore e le presentiamo il confronto termico prima della decisione." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Come si svolge un progetto di raffreddamento conforme",
+          "items": [
+            { "title": "Analisi termica", "text": "Esaminiamo spessori di parete, punti caldi e difetti legati al raffreddamento che lei segnala, e stimiamo il beneficio in tempo ciclo." },
+            { "title": "Progettazione del raffreddamento", "text": "Il tracciato dei canali segue la superficie dell'impronta con una distanza definita e uno spessore minimo di parete tra circuiti, verificato per la stampabilità." },
+            { "title": "Stampa", "text": "L'inserto viene stampato nell'acciaio per stampi adatto, disteso e controllato per integrità e portata dei canali interni." },
+            { "title": "Lavorazione di finitura", "text": "L'inserto stampato viene lavorato, rettificato, montato e lucidato secondo lo stesso standard di un inserto convenzionale." },
+            { "title": "Collaudo e validazione", "text": "Portata e pressione del raffreddamento vengono provate, poi i campioni T1 e i dati di ciclo vengono confrontati con l'obiettivo definito con lei." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Regole di progetto che applichiamo",
+          "note": "I valori finali vengono fissati nella revisione di progetto del raffreddamento, progetto per progetto.",
+          "rows": [
+            { "k": "Posizione dei canali", "v": "Segue la superficie dell'impronta a distanza costante dove la geometria lo consente" },
+            { "k": "Parete minima tra canali", "v": "Definita per materiale e pressione, verificata prima della stampa" },
+            { "k": "Sezione dei canali", "v": "Sezione circolare o a forma libera, scelta per portata e stampabilità" },
+            { "k": "Architettura del circuito", "v": "Concept in serie, in parallelo o a deflettori conformi, bilanciato per una portata uniforme" },
+            { "k": "Materiali", "v": "Acciai per stampi idonei alla fusione a letto di polvere, scelti in base a resina, pressione e volume" },
+            { "k": "Verifica", "v": "Prova di portata e pressione, misura del particolare, confronto del ciclo con il raffreddamento convenzionale" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Cosa riceve",
+          "items": [
+            "Confronto dei concept di raffreddamento: convenzionale e conforme, con l'effetto atteso",
+            "Disegno del tracciato dei canali e verifica di stampabilità",
+            "Registrazioni di stampa e post-trattamento dell'inserto",
+            "Verbale della prova di portata e pressione",
+            "Report di collaudo con tempo ciclo ed esiti di misura del particolare"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Dove il raffreddamento conforme conviene di più",
+          "items": [
+            "Particolari a parete spessa con ritiri e vuoti interni",
+            "Punzoni profondi, nervature alte e punzoni stretti difficili da raffreddare",
+            "Particolari con requisiti severi di planarità e deformazione",
+            "Programmi ad alto volume dove pochi secondi di ciclo fanno la differenza",
+            "Resine tecniche che richiedono temperatura di stampo uniforme per proprietà costanti"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Domande frequenti",
+          "items": [
+            { "q": "Quando il raffreddamento conforme non conviene?", "a": "Quando il particolare è semplice e a parete sottile, quando lo stampo non ha punti caldi o quando il volume è molto basso. Glielo diremo e proporremo la soluzione convenzionale, meno costosa." },
+            { "q": "Gli inserti stampati sono meno durevoli di quelli lavorati?", "a": "Un inserto stampato viene disteso, lavorato e lucidato come qualsiasi altro inserto. Nelle applicazioni più impegnative può mostrare una vita inferiore rispetto a un acciaio forgiato: lo consigliamo quindi quando il beneficio di raffreddamento compensa questo aspetto, e specifichiamo il materiale di conseguenza." },
+            { "q": "È possibile integrare il raffreddamento conforme in uno stampo esistente?", "a": "Spesso sì. Se la costruzione dello stampo consente di sostituire il punzone convenzionale con un inserto stampato, valutiamo prima l'attrezzatura esistente e quotiamo l'adeguamento." }
+          ]
+        }
+      ]
+    },
+    "metalMold": {
+      "hero": {
+        "eyebrow": "Stampo di tranciatura di precisione",
+        "title": "Stampi di tranciatura che mantengono la tolleranza per tutta la commessa.",
+        "lead": "Stampi progressivi, compositi e di transfer per lamiera: partiamo dal layout della striscia e arriviamo a un primo pezzo conforme al suo report dimensionale."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Progettare lo stampo prima di costruirlo",
+          "body": [
+            "Un problema di tranciatura si decide di norma nel layout della striscia: utilizzo del materiale, progressione, sequenza delle stazioni e forze che arrivano alla pressa. Sviluppiamo prima il layout e verifichiamo la fattibilità della formatura, poi costruiamo lo stampo intorno a esso.",
+            "Inserti, punzoni, piastre e componenti vengono lavorati, temprati, tagliati a filo e montati internamente: lo stampo che spediamo è quindi quello che abbiamo collaudato."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Tipi di stampo che costruiamo",
+          "items": [
+            { "title": "Stampi progressivi", "text": "Stampi pluristazione per taglio, punzonatura, formatura, piegatura e rifilatura, con progressione definita e progetto della striscia portante." },
+            { "title": "Stampi compositi", "text": "Taglio e formatura in una sola corsa — quando planarità, concentricità e altezza bava contano su particolari tondi o simmetrici." },
+            { "title": "Stampi di formatura e piegatura", "text": "Piegatura sequenziale, imbutitura profonda e ripiegatura, con compensazione del ritorno elastico pianificata dal primo layout." },
+            { "title": "Manutenzione stampi e ricambi", "text": "Punzoni, inserti, molle e parti soggette a usura di ricambio per stampi esistenti — costruiti dal suo particolare usurato o dal suo disegno." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Capacità tipiche",
+          "note": "I valori finali vengono fissati per singolo progetto dopo l'esame del suo disegno e dei dati della pressa.",
+          "rows": [
+            { "k": "Materiale", "v": "Lamiera laminata a freddo, zincata e inossidabile, leghe di rame e di alluminio" },
+            { "k": "Spessore lamiera", "v": "Dalla lamiera sottile alla formatura di forte spessore, confermato per singolo particolare" },
+            { "k": "Dimensione stampo", "v": "Definita in base al tonnellaggio e al piano della pressa" },
+            { "k": "Stazioni", "v": "Da una singola stazione a layout progressivi pluristazione" },
+            { "k": "Acciai per stampi", "v": "D2, SKD11, Cr12MoV, DC53 e gradi della metallurgia delle polveri quando l'usura lo richiede" },
+            { "k": "Collaudo", "v": "Primo pezzo con report dimensionale e fotografie della striscia prima della spedizione" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Come si svolge il progetto",
+          "items": [
+            { "title": "Esame del particolare e del processo", "text": "Leggiamo il disegno del particolare e i dati della pressa, verifichiamo la fattibilità e proponiamo un piano di processo." },
+            { "title": "Layout della striscia e DFM", "text": "Utilizzo del materiale, progressione, sequenza delle stazioni ed equilibrio delle forze, con l'elenco dei punti di rischio." },
+            { "title": "Progettazione dello stampo e approvazione", "text": "Progettazione 3D completa: punzoni, spogliatori, inserti, guide, estrazione e sensori, emessa per la sua approvazione." },
+            { "title": "Lavorazione e montaggio", "text": "CNC, EDM, elettroerosione a filo, rettifica e trattamento termico con controlli in processo sugli accoppiamenti critici." },
+            { "title": "Collaudo e approvazione del primo pezzo", "text": "Prova in pressa, misura del primo pezzo, regolazioni e approvazione prima della spedizione." },
+            { "title": "Documentazione e consegna", "text": "Disegni dello stampo, distinta componenti, report di collaudo, lista delle parti soggette a usura e packing list." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Verifiche prima della spedizione",
+          "items": [
+            "Report dimensionale del primo pezzo rispetto al disegno",
+            "Altezza bava, planarità e angolo di piega controllati sulle caratteristiche critiche",
+            "Certificati degli acciai per stampi e dei trattamenti termici",
+            "Controllo funzionale di spogliatore, estrattore, sensori e dispositivi di sicurezza",
+            "Lista delle parti soggette a usura con ricambi consigliati"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Applicazioni tipiche",
+          "items": [
+            "Staffe, fascette e particolari strutturali in lamiera per l'automotive",
+            "Contatti elettrici, barre conduttrici e schermi per connettori",
+            "Contenitori, coperchi e particolari di telaio",
+            "Componenti in lamiera per dispositivi medicali",
+            "Particolari per elettrodomestici e impianti HVAC"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Domande frequenti",
+          "items": [
+            { "q": "Avete bisogno dei dati della nostra pressa?", "a": "Sì, preferibilmente: tonnellaggio, piano della pressa, corsa, altezza di chiusura e direzione di avanzamento. Con questi dati progettiamo lo stampo per la sua pressa invece di chiedere alla sua pressa di adattarsi al nostro stampo." },
+            { "q": "Potete copiare uno stampo esistente?", "a": "Sì — da disegni, da fotografie e misure dello stampo, oppure da particolari usurati. Parti soggette a usura e punzoni di ricambio sono per noi ordini di routine." },
+            { "q": "Come vengono gestiti i collaudi quando siamo all'estero?", "a": "Eseguiamo il collaudo internamente, le inviamo i primi pezzi, le misure, le fotografie della striscia e un video della prova, e lei approva prima della spedizione." }
+          ]
+        }
+      ]
+    },
+    "cnc": {
+      "hero": {
+        "eyebrow": "Produzione di particolari di precisione",
+        "title": "Lavorazione CNC per particolari che devono accoppiarsi al primo colpo.",
+        "lead": "Fresatura 3, 4 e 5 assi e tornitura di precisione per contenitori, inserti, piastre, collettori e prototipi — in metallo e in plastiche tecniche, con un report misurato e non una promessa."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Una lavorazione pianificata, non improvvisata",
+          "body": [
+            "Ogni ordine parte da un piano di processo: come viene bloccato il particolare, quali caratteristiche si lavorano in quale operazione, dove si trova il riferimento e quale tolleranza richiede davvero lo sforzo. È questa pianificazione che tiene bassi i costi senza mettere a rischio la funzione.",
+            "Lavoriamo inserti di stampi e stampi di tranciatura nella stessa officina: gli stessi attrezzaggi, utensili e abitudini di controllo valgono quindi per i particolari dei clienti come per le nostre attrezzature."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Processi",
+          "items": [
+            { "title": "Fresatura 3 / 4 / 5 assi", "text": "Particolari prismatici, tasche, superfici a profilo libero e caratteristiche su più facce, con capacità simultanea a 5 assi per geometrie complesse." },
+            { "title": "Tornitura di precisione e tornitura-fresatura", "text": "Alberi, boccole, raccordi e componenti filettati, con fresatura e foratura sullo stesso attrezzaggio quando questo migliora la precisione." },
+            { "title": "EDM ed elettroerosione a filo", "text": "Nervature profonde, spigoli interni vivi e inserti temprati — le operazioni che la fresatura non riesce a raggiungere." },
+            { "title": "Trattamenti superficiali", "text": "Rettifica, lappatura, lucidatura, anodizzazione, rivestimento e passivazione, coordinati con partner di finitura qualificati." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Capacità tipiche",
+          "note": "I valori vengono confermati per disegno e materiale nel preventivo.",
+          "rows": [
+            { "k": "Tolleranza", "v": "Classe ±0.01 mm sulle caratteristiche critiche, confermata a disegno" },
+            { "k": "Rugosità superficiale", "v": "Fino a superfici lucidate a specchio su richiesta" },
+            { "k": "Lotto minimo", "v": "Un pezzo — i prototipi sono per noi attività quotidiana" },
+            { "k": "Dimensioni massime del particolare", "v": "Definite in base all'inviluppo macchina e alla geometria del particolare" },
+            { "k": "Materiali", "v": "Alluminio, inox, acciai per stampi e legati, rame e ottone, titanio, POM, PEEK, PTFE, PPS" },
+            { "k": "Controllo", "v": "Misura CMM, visione e rugosità con report dimensionale" }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Materiali che lavoriamo",
+          "items": [
+            { "title": "Alluminio", "items": ["6061-T6", "7075-T6", "5083", "2024"] },
+            { "title": "Acciaio", "items": ["1045 / C45", "4140", "P20", "718H", "S136", "H13", "17-4PH", "inox 316L"] },
+            { "title": "Leghe di rame", "items": ["Rame C11000", "Ottone C36000", "Rame-berillio su richiesta"] },
+            { "title": "Plastiche tecniche", "items": ["POM", "PA6 / PA66", "PEEK", "PTFE", "PPS", "PEI (Ultem)"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Documentazione per ogni lotto",
+          "items": [
+            "Report dimensionale delle caratteristiche critiche indicate sul suo disegno",
+            "Certificato del materiale dell'acciaieria o del fornitore di magazzino",
+            "Registrazioni di trattamento superficiale e durezza, dove applicabile",
+            "Fotografie dei particolari finiti e dell'imballo",
+            "Tracciabilità dei lotti per numero di commessa"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Applicazioni tipiche",
+          "items": [
+            "Contenitori, coperchi e staffe lavorati",
+            "Inserti di stampi, punzoni e componenti di stampi di tranciatura",
+            "Collettori, blocchi e particolari fluidici",
+            "Alberi, boccole e raccordi di precisione",
+            "Prototipi funzionali prima dell'attrezzatura"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Domande frequenti",
+          "items": [
+            { "q": "È possibile lavorare solo da un modello 3D?", "a": "Sì. Invii un file STEP o IGES con una nota che indichi le caratteristiche critiche; se una tolleranza non è specificata applichiamo le norme di tolleranza generale e le indichiamo quali." },
+            { "q": "Gestite piccole serie e prototipi?", "a": "Sì, pezzi singoli e piccoli lotti sono la nostra routine. Per volumi maggiori le indicheremo se la lavorazione, la stampa o uno stampo rappresentano la via migliore." },
+            { "q": "Potete ricostruire un particolare usurato o rotto?", "a": "Sì. Invii il particolare oppure una nuvola di punti / una scansione: ricostruiremo il modello, concorderemo il disegno con lei e lavoreremo il ricambio." }
+          ]
+        }
+      ]
+    },
+    "metal3d": {
+      "hero": {
+        "eyebrow": "Produzione di particolari di precisione",
+        "title": "Stampa 3D metallica per geometrie fuori dalla portata della lavorazione per asportazione.",
+        "lead": "Fusione laser a letto di polvere di acciai per stampi, inox e leghe speciali — usata soprattutto per inserti a raffreddamento conforme, ma anche per strutture alleggerite e particolari funzionali difficili da produrre."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Stampare è un processo, non un pulsante",
+          "body": [
+            "Un particolare stampato vale quanto la sua preparazione e il suo post-trattamento. Orientamento, strategia dei supporti, compensazione del ritiro e distensione si decidono prima della costruzione; lavorazione, rettifica e lucidatura vengono pianificate insieme alla stampa.",
+            "Stampiamo internamente: il progetto del raffreddamento del suo inserto di stampo e il modo in cui viene prodotto sono quindi decisi dallo stesso team di ingegneri."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Cosa stampiamo",
+          "items": [
+            { "title": "Inserti e punzoni a raffreddamento conforme", "text": "L'applicazione che si ripaga più in fretta: circuiti di raffreddamento integrati nell'inserto, stampati in acciaio per stampi e finiti in modo convenzionale." },
+            { "title": "Particolari alleggeriti e ottimizzati topologicamente", "text": "Strutture reticolari e cave che riducono massa e inerzia mantenendo la rigidezza dove il percorso dei carichi la richiede." },
+            { "title": "Gruppi consolidati", "text": "Più particolari lavorati riuniti in un unico particolare stampato — meno giunzioni, meno fissaggi, meno punti di rottura." },
+            { "title": "Particolari obsoleti e difficili da reperire", "text": "Ricambi di cui non esistono più disegni e attrezzature, ricostruiti dal campione usurato." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Capacità tipiche",
+          "note": "Scelta della lega, inviluppo di costruzione e tolleranza raggiungibile vengono confermati per singolo progetto.",
+          "rows": [
+            { "k": "Processo", "v": "Fusione laser a letto di polvere (LPBF / DMLS)" },
+            { "k": "Materiali", "v": "Acciaio per stampi 1.2709 / MS1, inox 316L e 17-4PH, AlSi10Mg, Ti6Al4V, CoCr e altri su richiesta" },
+            { "k": "Precisione tipica", "v": "Caratteristiche alla precisione di stampa, lavorate alla tolleranza di disegno dove necessario" },
+            { "k": "Post-trattamento", "v": "Distensione, taglio, lavorazione CNC, rettifica, lucidatura, trattamento superficiale" },
+            { "k": "Controllo qualità", "v": "Controllo dimensionale, verifiche di densità e durezza, prova di portata e pressione per gli inserti di raffreddamento" },
+            { "k": "Dimensione del lotto", "v": "Da singoli inserti a piccole serie di produzione" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Dal modello al particolare finito",
+          "items": [
+            { "title": "Progettazione e preparazione della costruzione", "text": "Esame della geometria per la stampabilità, orientamento, supporti, compensazione del ritiro e disposizione sulla piastra." },
+            { "title": "Stampa", "text": "Produzione su macchine LPBF con parametri monitorati e tracciabilità della polvere." },
+            { "title": "Distensione e distacco", "text": "Trattamento termico per eliminare le tensioni residue, poi distacco dalla piastra e rimozione dei supporti." },
+            { "title": "Lavorazione di finitura", "text": "Facce critiche lavorate, rettificate o tagliate a filo alla tolleranza di disegno; superfici funzionali lucidate." },
+            { "title": "Controllo e documentazione", "text": "Controllo dimensionale, densità e durezza dove richiesto, prova di portata dei canali per gli inserti di raffreddamento." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Da sapere prima di specificare",
+          "items": [
+            "Le superfici come stampate sono rugose; qualsiasi faccia di tenuta o accoppiamento viene lavorata successivamente",
+            "Pareti sottili, forti sbalzi e polvere intrappolata richiedono attenzione in progetto — lo segnaliamo nel DFM",
+            "L'acciaio per stampi stampato può essere trattato termicamente per raggiungere la durezza richiesta dall'applicazione",
+            "Per gli inserti di raffreddamento proviamo portata e pressione dei canali prima di inserire l'inserto nello stampo"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Applicazioni tipiche",
+          "items": [
+            "Inserti e punzoni a raffreddamento conforme",
+            "Collettori complessi e canali fluidici",
+            "Staffe alleggerite e componenti per bracci robotici",
+            "Riparazioni di stampi e attrezzature con inserti di ricambio stampati",
+            "Particolari metallici funzionali in piccole serie"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Domande frequenti",
+          "items": [
+            { "q": "Un particolare stampato è resistente quanto uno lavorato?", "a": "Per attrezzature e particolari funzionali nella lega e con il trattamento termico corretti, in pratica sì; l'orientamento degli strati conta, per questo definiamo l'orientamento di costruzione in base alla direzione dei carichi." },
+            { "q": "Quanto costa un inserto di raffreddamento stampato rispetto a uno lavorato?", "a": "L'inserto costa più di un inserto convenzionale, ma di norma molto meno di quanto si risparmia con un ciclo più breve. Quotiamo entrambe le opzioni con l'effetto atteso sul ciclo, così lei può decidere." },
+            { "q": "Potete finire i particolari stampati a lucido a specchio?", "a": "Sì. Gli inserti stampati vengono lavorati e lucidati in modo convenzionale dopo il trattamento termico e i canali interni vengono provati in portata prima del montaggio." }
+          ]
+        }
+      ]
+    },
+    "capabilities": {
+      "hero": {
+        "eyebrow": "Capacità produttive",
+        "title": "Un'officina, una scheda di ciclo, un team responsabile.",
+        "lead": "I processi, i formati di file e la documentazione che può attendersi quando JUMOIM realizza per lei uno stampo, un'attrezzatura o un lotto di particolari."
+      },
+      "blocks": [
+        {
+          "type": "groups",
+          "title": "Processi interni",
+          "items": [
+            { "title": "Lavorazioni meccaniche", "items": ["Fresatura CNC 3 assi", "Fresatura CNC 4 / 5 assi", "Tornitura CNC di precisione", "Rettifica piana"] },
+            { "title": "Elettroerosione", "items": ["EDM a tuffo", "Elettroerosione a filo", "Foratura di micro-fori"] },
+            { "title": "Additivo", "items": ["Stampa metallica LPBF", "Trattamento termico di distensione", "Rimozione dei supporti e finitura"] },
+            { "title": "Montaggio e finitura", "items": ["Montaggio e accoppiamento stampi", "Lucidatura e testurizzazione", "Montaggio e spessoramento stampi di tranciatura", "Coordinamento dei trattamenti superficiali"] },
+            { "title": "Metrologia", "items": ["Misura CMM", "Misura con visione", "Controllo di rugosità", "Controllo di durezza"] }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Formati di file e dati di progetto",
+          "rows": [
+            { "k": "Modelli 3D", "v": "STEP, IGES, X_T, SolidWorks, STL" },
+            { "k": "Disegni 2D", "v": "DWG, DXF, PDF" },
+            { "k": "Preferenza", "v": "STEP o X_T con disegno PDF che indichi dimensioni e tolleranze critiche" },
+            { "k": "Cosa restituiamo", "v": "Report DFM, progetto per approvazione, report di controllo, report di collaudo, documenti di consegna" },
+            { "k": "Lingua", "v": "Comunicazione tecnica in inglese; la richiesta di preventivo può essere inviata in una qualsiasi delle nostre 11 lingue del sito" }
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Lavorare con un fornitore a 8.000 km di distanza",
+          "items": [
+            { "title": "Ritmo di comunicazione fisso", "text": "Stato settimanale con fotografie, elenco dei punti aperti e prossime scadenze — nessun silenzio tra l'avvio e la spedizione." },
+            { "title": "Approvazioni intermedie", "text": "DFM, progetto, primo pezzo e fotografie di spedizione richiedono ciascuno la sua conferma prima del passo successivo." },
+            { "title": "Un fuso orario che funziona", "text": "Programmiamo le call nelle fasce comuni con le mattinate europee e nordamericane e rispondiamo via e-mail entro un giorno lavorativo." },
+            { "title": "Logistica per l'export", "text": "Imballo, marcatura, Incoterms e documentazione preparati secondo i requisiti di importazione UE e nordamericani." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Dossier documentale per ordine",
+          "items": [
+            "Documenti DFM e di progetto come rilasciati",
+            "Certificati dei materiali e dei trattamenti termici",
+            "Report di controllo delle caratteristiche critiche",
+            "Report di collaudo o del primo pezzo con fotografie",
+            "Packing list e documenti di spedizione"
+          ],
+          "note": "Serve un certificato, una norma o un formato di report specifico per il suo sistema qualità? Lo indichi nella richiesta di preventivo e confermeremo cosa siamo in grado di fornire."
+        },
+        {
+          "type": "faq",
+          "title": "Domande frequenti",
+          "items": [
+            { "q": "Cosa succede dopo l'invio di una richiesta di preventivo?", "a": "Un ingegnere esamina i suoi file, torna con domande aperte o con una nota di producibilità, poi lei riceve un preventivo voce per voce. L'esame è svolto dalla persona che gestirà il progetto." },
+            { "q": "Quali sono le vostre condizioni commerciali?", "a": "I preventivi riportano in modo esplicito Incoterms, tempi di consegna, condizioni di pagamento e validità. Condizioni e scadenze di pagamento usuali vengono concordate progetto per progetto in fase di preventivo." },
+            { "q": "Spedite in Europa e in Nord America?", "a": "Sì — la maggior parte del nostro lavoro è destinata all'esportazione. Spediamo via aerea o marittima con la documentazione richiesta dallo spedizioniere o dal suo agente doganale." }
+          ]
+        }
+      ]
+    },
+    "quality": {
+      "hero": {
+        "eyebrow": "Controllo qualità e collaudo",
+        "title": "La qualità si pianifica nel DFM e si dimostra prima della spedizione.",
+        "lead": "Nessuno stampo, attrezzatura o lotto lascia la nostra officina senza dati di misura. Questa pagina mostra cosa controlliamo, come, e quali documenti riceve con ogni ordine."
+      },
+      "blocks": [
+        {
+          "type": "cards",
+          "title": "I nostri principi di qualità",
+          "items": [
+            { "title": "Prevenire prima di ispezionare", "text": "La maggior parte dei difetti si decide in progetto e in attrezzaggio. Le risultanze DFM, le tolleranze compatibili con la sicurezza dell'acciaio e i controlli in processo evitano lo scarto invece di selezionarlo." },
+            { "title": "Caratteristiche critiche definite subito", "text": "Concordiamo con lei quali dimensioni e superfici sono critiche, e sono quelle misurate e riportate per intero." },
+            { "title": "Dati, non aggettivi", "text": "I report contengono i valori misurati rispetto al nominale e alla tolleranza di disegno — non formule come \"entro tolleranza\"." },
+            { "title": "Impegni documentabili", "text": "Pubblichiamo solo le capacità e le certificazioni che possiamo supportare con documenti. L'ambito della certificazione viene confermato in ogni preventivo." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Flusso di ispezione",
+          "items": [
+            { "title": "Controllo dei materiali in ingresso", "text": "Acciai, inserti, componenti standard e resine vengono controllati rispetto all'ordine e al certificato dell'acciaieria prima dell'uso." },
+            { "title": "Ispezione in processo", "text": "Le operazioni critiche vengono misurate sulla scheda di ciclo — dopo sgrossatura, trattamento termico, finitura ed elettroerosione a filo." },
+            { "title": "Controllo dimensionale finale", "text": "Misura CMM, visione e rugosità di tutte le caratteristiche critiche rispetto al disegno rilasciato." },
+            { "title": "Validazione con collaudo / primo pezzo", "text": "I campioni T1 o i primi pezzi tranciati vengono misurati, confrontati con il disegno e documentati con i registri dei parametri." },
+            { "title": "Revisione prima della spedizione", "text": "Dossier documentale, ricambi, marcatura e imballo vengono verificati rispetto alla lista prima di chiudere la cassa." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Metodi di ispezione",
+          "rows": [
+            { "k": "Misura a coordinate", "v": "CMM per geometrie prismatiche e a profilo libero, posizioni dei fori e profili" },
+            { "k": "Misura ottica", "v": "Misura con visione e proiezione di profilo per piccole caratteristiche e contorni 2D" },
+            { "k": "Superfici", "v": "Misura di rugosità su superfici funzionali ed estetiche" },
+            { "k": "Durezza", "v": "Controlli di durezza su inserti e punzoni trattati" },
+            { "k": "Prove funzionali", "v": "Prova di pressione e tenuta dei circuiti dell'acqua, prova di portata dei circuiti conformi, controlli di estrazione e bloccaggi" },
+            { "k": "Documentazione", "v": "Report dimensionale con valori nominali, misurati e scostamenti; certificati allegati" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Documenti che riceve",
+          "items": [
+            "Report di controllo dimensionale delle caratteristiche critiche",
+            "Certificati dei materiali e dei trattamenti termici",
+            "Report di collaudo / primo pezzo con registro dei parametri e fotografie",
+            "Disegni dello stampo o dell'attrezzatura e lista ricambi",
+            "Packing list e documenti di spedizione"
+          ],
+          "note": "Se il suo sistema qualità richiede un certificato, un formato di ispezione o un report di primo articolo specifici, lo indichi nella richiesta di preventivo. Confermiamo cosa possiamo fornire prima di quotare."
+        },
+        {
+          "type": "faq",
+          "title": "Domande frequenti",
+          "items": [
+            { "q": "Siete certificati ISO 9001?", "a": "Il nostro sistema qualità segue procedure documentate per il controllo in ingresso, il controllo in processo e il controllo finale. Lo stato di certificazione è indicato in ogni preventivo e, su richiesta, forniamo la documentazione necessaria alla sua qualifica fornitori." },
+            { "q": "Potete ispezionare secondo i nostri standard di disegno?", "a": "Sì — invii il disegno con GD&T e il requisito di ispezione: riportiamo i valori misurati rispetto ai suoi riferimenti e alle sue tolleranze." },
+            { "q": "Cosa succede se il primo pezzo non è conforme?", "a": "Correggiamo l'attrezzatura e ripetiamo il collaudo a nostre spese prima della spedizione. Lei approva il campione prima del rilascio dell'attrezzatura o dei particolari." }
+          ]
+        }
+      ]
+    },
+    "about": {
+      "hero": {
+        "eyebrow": "Chi è JUMOIM",
+        "title": "Un'officina di stampi cinese che lavora come gli acquirenti europei si aspettano.",
+        "lead": "JUMOIM è un partner di attrezzature e produzione di precisione per OEM industriali. Uniamo progettazione e costruzione interna di stampi e attrezzature, lavorazione CNC e stampa 3D metallica con una comunicazione di progetto chiara, documentata e in inglese."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Chi siamo",
+          "body": [
+            "JUMOIM realizza stampi di iniezione plastica di precisione — compresi inserti a raffreddamento conforme —, stampi di tranciatura metallo di precisione, componenti lavorati CNC e particolari stampati in 3D metallo. I nostri clienti sono OEM industriali e fornitori Tier-1 in Europa, Nord America e altri mercati di esportazione, che richiedono attrezzature e particolari conformi ai loro disegni, consegnati puntualmente, con documentazione archiviabile.",
+            "Abbiamo sede in Cina e comunichiamo in inglese. Ogni progetto ha un ingegnere responsabile, approvazioni scritte e un dossier documentale alla consegna — perché è questo che rende un fornitore dall'altra parte del mondo utilizzabile e non rischioso."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Come lavoriamo",
+          "items": [
+            { "title": "Prima la producibilità", "text": "Preferiamo dirle che un progetto è costoso da realizzare piuttosto che scoprirlo durante il collaudo. Le risultanze DFM vengono scritte e inviate prima del preventivo." },
+            { "title": "Approvazioni intermedie", "text": "DFM, progetto, primo pezzo e fotografie di spedizione vengono approvati da lei prima che il progetto prosegua." },
+            { "title": "Decisioni documentate", "text": "Modifiche, parametri ed esiti dei controlli vengono registrati e condivisi, così il suo team qualità può verificare l'ordine." },
+            { "title": "Ambito dichiarato con onestà", "text": "Se un processo è meglio realizzarlo altrove, o se una tolleranza supera la nostra capacità, lo dichiariamo nel preventivo." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Chi fa cosa nel suo progetto",
+          "items": [
+            { "title": "Ingegnere di progetto", "text": "Il suo unico referente: DFM, preventivo, approvazione di progetto, pianificazione e report di avanzamento." },
+            { "title": "Progettisti stampi e programmatori CAM", "text": "Progettazione di stampi e attrezzature, concept di raffreddamento, strategia di lavorazione, attrezzaggi e dati di taglio." },
+            { "title": "Costruttori di stampi e operatori macchine", "text": "CNC, EDM, elettroerosione a filo, rettifica, montaggio, assemblaggio e stampa — le persone che realizzano l'attrezzatura." },
+            { "title": "Ingegnere qualità", "text": "Pianificazione delle ispezioni, misura, documentazione dei collaudi e revisione finale di rilascio." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "I nostri impegni verso i clienti esteri",
+          "items": [
+            "Prima risposta tecnica a una richiesta di preventivo entro un giorno lavorativo (obiettivo)",
+            "Risultanze DFM scritte prima del preventivo",
+            "Comunicazione in inglese con un ingegnere di progetto nominativo",
+            "Documentazione di esportazione, imballo e Incoterms preparati per ordine",
+            "Riservatezza: firma di un NDA prima di qualsiasi scambio di dati, su richiesta"
+          ]
+        }
+      ]
+    }
+  },
+  "cases": {
+    "hero": {
+      "eyebrow": "Casi di studio",
+      "title": "Casi applicativi di ingegneria",
+      "lead": "Ogni caso presenta il vincolo, la decisione ingegneristica, come l'abbiamo verificata e cosa è cambiato. Descrivono il nostro metodo per i problemi tipici di ogni processo."
+    },
+    "note": {
+      "title": "Su questi casi",
+      "text": "Sono esempi di capacità, non archivi di clienti. Nomi dei clienti, disegni e dati di progetto restano riservati. Registrazioni e referenze specifiche di progetto vengono condivise con acquirenti qualificati sotto NDA."
+    },
+    "filters": {
+      "all": "Tutti",
+      "plasticMold": "Stampo plastica",
+      "conformalCooling": "Raffreddamento conforme",
+      "metalMold": "Stampo di tranciatura",
+      "cnc": "Lavorazione CNC",
+      "metal3d": "Stampa 3D metallica",
+      "integrated": "Programma integrato"
+    },
+    "labels": {
+      "scope": "Ambito",
+      "challenge": "Sfida ingegneristica",
+      "approach": "Approccio produttivo",
+      "verification": "Verifica",
+      "outcome": "Risultato",
+      "specs": "Parametri chiave",
+      "related": "Capacità correlate",
+      "similar": "Richiedi un progetto simile",
+      "division": "Divisione"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contatti e richiesta preventivo",
+      "title": "Richiedi un preventivo tecnico",
+      "lead": "Ci dica cosa deve produrre e invii i disegni. Un ingegnere esamina i file e risponde con un parere di producibilità e un preventivo voce per voce."
+    },
+    "channels": {
+      "title": "Preferisce scrivere direttamente?",
+      "emailLabel": "E-mail",
+      "emailNote": "Alleghi direttamente i disegni STEP, DWG o PDF all'e-mail.",
+      "whatsappLabel": "WhatsApp",
+      "whatsappNote": "Invii una foto del particolare o uno screenshot del disegno.",
+      "responseLabel": "Tempi di risposta",
+      "responseValue": "Prima risposta tecnica entro un giorno lavorativo (lun–sab, UTC+8).",
+      "languageLabel": "Comunicazione",
+      "languageValue": "In inglese, con un ingegnere di progetto nominativo."
+    },
+    "checklist": {
+      "title": "Cosa inviare per un preventivo rapido e preciso",
+      "items": [
+        "Modello 3D (STEP / IGES / X_T) e, se disponibile, un disegno 2D con tolleranze",
+        "Preferenza di materiale o resina — oppure indichi la funzione del particolare e ne proporremo una",
+        "Quantità annua o per lotto stimata e data di consegna richiesta",
+        "Dimensioni critiche, finitura superficiale e qualsiasi norma che il particolare deve rispettare",
+        "Attrezzature o campioni esistenti, se desidera una copia o una riparazione"
+      ]
+    },
+    "nda": {
+      "title": "Riservatezza",
+      "text": "I suoi file vengono usati solo per valutare e realizzare il suo progetto e non vengono mai condivisi con terzi. Firmiamo il suo NDA su richiesta prima di qualsiasi scambio di dati — oppure forniamo il nostro."
+    },
+    "form": {
+      "title": "Richiedi un preventivo tecnico",
+      "lead": "I campi contrassegnati con * sono obbligatori. Nulla viene inviato automaticamente — dopo aver compilato il modulo sceglie lei se inviarlo via e-mail o WhatsApp.",
+      "name": "Il suo nome",
+      "namePh": "Nome e cognome",
+      "company": "Azienda",
+      "companyPh": "Azienda o organizzazione",
+      "country": "Paese / area",
+      "countryPh": "es. Italia",
+      "email": "E-mail aziendale",
+      "emailPh": "nome@azienda.com",
+      "projectType": "Tipo di progetto",
+      "projectTypes": [
+        "Stampo di iniezione di precisione",
+        "Stampo a raffreddamento conforme",
+        "Stampo di tranciatura metallo",
+        "Lavorazione CNC",
+        "Stampa 3D metallica",
+        "Non so ancora — gradirei un consiglio"
+      ],
+      "material": "Materiale o resina",
+      "materialPh": "es. P20 / S136 / PA66-GF30 / 6061-T6",
+      "quantity": "Quantità stimata",
+      "quantityPh": "es. 1 stampo / 5.000 pezzi all'anno",
+      "tolerance": "Requisito di tolleranza",
+      "tolerancePh": "es. ±0.02 mm sulle dimensioni critiche",
+      "surfaceFinish": "Finitura superficiale",
+      "surfaceFinishPh": "es. SPI B1, Ra 0.4, anodizzato",
+      "targetDate": "Consegna prevista",
+      "targetDatePh": "es. entro 10 settimane",
+      "description": "Descrizione tecnica",
+      "descriptionPh": "Funzione del particolare, caratteristiche critiche, volume annuo, attrezzature esistenti, norme da rispettare…",
+      "filesTitle": "File dei disegni",
+      "filesNote": "I file non vengono caricati su questo sito. Alleghi i file STEP, IGES, STL, DWG, DXF o PDF all'e-mail che prepariamo per lei.",
+      "submit": "Prepara la mia richiesta",
+      "required": "Obbligatorio",
+      "errorRequired": "Questo campo è obbligatorio.",
+      "errorEmail": "Inserisca un indirizzo e-mail aziendale valido.",
+      "handoffTitle": "La sua richiesta è pronta — scelga come inviarla",
+      "handoffLead": "Non è stato ancora inviato nulla. La invii via e-mail o WhatsApp; il numero di riferimento rende tracciabile il suo progetto.",
+      "referenceLabel": "Riferimento",
+      "sendEmail": "Invia via e-mail",
+      "sendWhatsapp": "Invia via WhatsApp",
+      "attachNote": "Alleghi i file 3D e 2D all'e-mail prima di inviare.",
+      "composedNote": "Il testo della richiesta è redatto in inglese affinché i nostri ingegneri possano elaborarlo senza ritardi.",
+      "edit": "Modifica i dati",
+      "copy": "Copia il testo della richiesta",
+      "copied": "Copiato"
+    }
+  },
+  "footer": {
+    "blurb": "Stampi di iniezione di precisione, raffreddamento conforme, stampi di tranciatura, lavorazione CNC e stampa 3D metallica per OEM industriali in Europa, Nord America e nel mondo.",
+    "divisionsTitle": "Capacità",
+    "companyTitle": "Azienda",
+    "contactTitle": "Contatti",
+    "languagesTitle": "Lingue",
+    "rights": "Tutti i diritti riservati.",
+    "note": "I preventivi vengono emessi per singolo progetto. I dati tecnici di questo sito sono confermati nel preventivo di ogni ordine."
+  },
+  "notFound": {
+    "eyebrow": "Errore 404",
+    "title": "Questa pagina non esiste.",
+    "lead": "La pagina potrebbe essere stata spostata o il link essere incompleto. Utilizzi la navigazione oppure ci contatti direttamente — un ingegnere le risponderà.",
+    "cta": "Vai alla pagina iniziale"
+  }
+}

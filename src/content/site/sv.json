@@ -1,0 +1,924 @@
+{
+  "meta": {
+    "pages": {
+      "home": {
+        "title": "Precisionsformverktyg för plast, stansverktyg och bearbetade detaljer | JUMOIM",
+        "description": "JUMOIM tillverkar precisionsformverktyg för plast med konform kylning, stansverktyg för plåt, CNC-bearbetade detaljer och metall-3D-utskrivna komponenter för industriella OEM-tillverkare i Europa och Nordamerika."
+      },
+      "plasticMold": {
+        "title": "Precisionsformverktyg för plast | JUMOIM",
+        "description": "Konstruktion och tillverkning av formsprutningsverktyg: flerhålsverktyg, varmkanal, 2K och verktyg med täta skarvar, med DFM-granskning, egna konforma kylinsatser, dokumenterad provkörning och dimensionsrapportering."
+      },
+      "conformalCooling": {
+        "title": "Formverktyg med konform kylning | JUMOIM",
+        "description": "Konforma kylinsatser och kärnor med utskrivna kylkanaler som följer detaljens geometri – kortare cykeltider, mindre kast och färre insjunkningar. Konstrueras, skrivs ut och färdigställs i egen regi."
+      },
+      "metalMold": {
+        "title": "Precisionsstansverktyg för metall | JUMOIM",
+        "description": "Följdverktyg, kombinationsverktyg och överföringsverktyg för plåt: klippning, formning, bockning och trimning, med bandlayout, verktygskonstruktion, provkörning och detaljkontroll."
+      },
+      "cnc": {
+        "title": "CNC-bearbetning av precisionsdetaljer i metall och plast | JUMOIM",
+        "description": "3-, 4- och 5-axlig CNC-fräsning och svarvning av hus, insatser, plattor och prototyper med snäva toleranser i aluminium, rostfritt stål, verktygsstål, kopparlegeringar och konstruktionsplaster."
+      },
+      "metal3d": {
+        "title": "Metall-3D-utskrift (LPBF) | JUMOIM",
+        "description": "Lasersmältning i pulverbädd för konforma kylinsatser i formverktyg, viktoptimerade strukturer och funktionella metalldetaljer, med spänningsglödgning, bearbetning, polering och kontroll i egen regi."
+      },
+      "capabilities": {
+        "title": "Tillverkningskapacitet | JUMOIM",
+        "description": "Så arbetar JUMOIM: CNC-fräsning, EDM, trådgnistning, slipning, metall-3D-utskrift, polering, montering och mätteknik – samt de filformat, den dokumentation och den projektgång vi använder."
+      },
+      "quality": {
+        "title": "Kvalitetsstyrning och kontroll | JUMOIM",
+        "description": "Kvalitet planeras i DFM-skedet och verifieras före leverans: mottagningskontroll av material, processkontroll, CMM- och bildmätning, validering vid provkörning och fullständig dokumentation per order."
+      },
+      "about": {
+        "title": "Om oss – partner för precisionsverktyg och tillverkning | JUMOIM",
+        "description": "JUMOIM är en Kina-baserad partner för precisionsverktyg och tillverkning till industriella OEM-tillverkare i Europa och Nordamerika, med ingenjörskommunikation på engelska från DFM till leverans."
+      },
+      "cases": {
+        "title": "Tekniska tillämpningsstudier | JUMOIM",
+        "description": "Sex tillämpningsstudier som visar hur JUMOIM angriper problem inom formverktyg, konform kylning, stansverktyg, CNC-bearbetning och metall-3D-utskrift – metod, parametrar och resultat."
+      },
+      "contact": {
+        "title": "Begär en teknisk offert | JUMOIM",
+        "description": "Skicka dina ritningar, material, antal och toleranskrav. JUMOIM svarar med en tillverkningsbarhetsgranskning och en offert – via e-post eller WhatsApp, hanterad av en ingenjör."
+      }
+    }
+  },
+  "nav": {
+    "home": "Hem",
+    "capabilities": "Kapacitet",
+    "quality": "Kvalitet",
+    "cases": "Referenser",
+    "company": "Företaget",
+    "plasticMold": "Precisionsformverktyg för plast",
+    "conformalCooling": "Verktyg med konform kylning",
+    "metalMold": "Precisionsstansverktyg",
+    "cnc": "CNC-bearbetning",
+    "metal3d": "Metall-3D-utskrift",
+    "allCapabilities": "Tillverkningskapacitet",
+    "about": "Om JUMOIM",
+    "contact": "Kontakt och förfrågan",
+    "quote": "Begär offert",
+    "menu": "Meny"
+  },
+  "common": {
+    "home": "Hem",
+    "explore": "Utforska",
+    "learnMore": "Läs mer",
+    "requestQuote": "Begär en teknisk offert",
+    "whatsapp": "WhatsApp till en ingenjör",
+    "emailUs": "E-posta teknikavdelningen",
+    "viewAllCases": "Visa alla tillämpningsstudier",
+    "readStudy": "Läs studien",
+    "breadcrumb": "Navigeringssökväg",
+    "skip": "Hoppa till huvudinnehåll",
+    "responseNote": "Första tekniska svar inom en arbetsdag (mån–lör, UTC+8).",
+    "relatedPages": "Relaterad kapacitet",
+    "openMenu": "Öppna meny",
+    "closeMenu": "Stäng meny",
+    "close": "Stäng",
+    "language": "Språk",
+    "switchLanguage": "Byt språk",
+    "confidential": "Ritningar behandlas konfidentiellt. NDA kan tecknas innan du delar filer.",
+    "formatsLabel": "Filer vi arbetar från"
+  },
+  "divisions": {
+    "plasticMold": {
+      "name": "Precisionsformverktyg för plast",
+      "summary": "Formsprutningsverktyg konstrueras, bearbetas, monteras och provkörs under samma tak – från ett enkelhålsverktyg till ett flerhålsverktyg med varmkanal för serieproduktion.",
+      "points": ["Flerhåls- och familjeverktyg", "Varmkanal och 2K-system", "Täta skarvar och kontroll av gradbildning"]
+    },
+    "conformalCooling": {
+      "name": "Verktyg med konform kylning",
+      "summary": "Utskrivna kylkanaler som följer detaljens geometri i stället för rakt borrade linjer – kärnan i vår verktygsteknik.",
+      "points": ["Utskrivna insatser och kärnor", "Analys av cykeltid och kast", "Hybridverktyg med konventionella och utskrivna delar"]
+    },
+    "metalMold": {
+      "name": "Precisionsstansverktyg",
+      "summary": "Följdverktyg, kombinationsverktyg och överföringsverktyg för plåt, från bandlayout till godkänd första detalj.",
+      "points": ["Följdverktyg och kombinationsverktyg", "Klippning, formning, bockning, trimning", "Underhåll och reservstansar"]
+    },
+    "parts": {
+      "name": "Tillverkning av precisionsdetaljer",
+      "summary": "Två kompletterande vägar för metalldetaljer: subtraktiv CNC-bearbetning och additiv metall-3D-utskrift – ofta kombinerade i en och samma komponent.",
+      "points": ["3 / 4 / 5-axlig CNC", "Metall-LPBF 3D-utskrift", "Prototyp och lågvolymproduktion"]
+    },
+    "cnc": {
+      "name": "CNC-bearbetning",
+      "summary": "Frästa och svarvade detaljer i aluminium, rostfritt stål, verktygsstål, kopparlegeringar och konstruktionsplaster, hållna inom snäva toleranser och dokumenterade.",
+      "points": ["5-axlig simultanfräsning", "Precisionssvarvning och svarvfräsning", "Samordning av ytbehandling"]
+    },
+    "metal3d": {
+      "name": "Metall-3D-utskrift",
+      "summary": "Lasersmältning i pulverbädd för konforma kylinsatser, komplexa geometrier och funktionella metalldetaljer, färdigställda i våra egna maskiner.",
+      "points": ["Konforma kylinsatser", "Topologioptimerade detaljer", "Spänningsglödgning, bearbetning och polering"]
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Precisionsverktyg och avancerad tillverkning",
+      "title": "Formverktyg, stansverktyg och precisionsdetaljer konstruerade enligt dina ritningar.",
+      "lead": "JUMOIM är en tillverkningspartner i Kina för industriella OEM-tillverkare i Europa och Nordamerika. Vi bygger precisionsformverktyg – med konform kylning som kärnteknik – stansverktyg, CNC-bearbetade detaljer och metall-3D-utskrivna komponenter, med teknikstöd på engelska från DFM till leverans.",
+      "bullets": [
+        "DFM-granskning av dina STEP- och 2D-ritningar innan vi offererar",
+        "Konforma kylinsatser skrivs ut och färdigställs i egen regi",
+        "En projektingenjör ansvarar från uppstart till leverans"
+      ],
+      "imageAlt": "Konform kylinsats till ett formsprutningsverktyg på ett bearbetningsbord"
+    },
+    "statLabels": [
+      "Precisionstolerans i kritiska passningar, bekräftad på din ritning",
+      "Målsatt första tekniskt svar på din förfrågan",
+      "Kärnområden: formverktyg för plast, stansverktyg, precisionsdetaljer",
+      "Av kritiska dimensioner mäts och rapporteras före leverans"
+    ],
+    "capabilities": {
+      "eyebrow": "01 — Kärnkapacitet",
+      "title": "Tre tillverkningsområden, ett ingenjörsteam",
+      "lead": "Varje projekt börjar med en tillverkningsbarhetsgranskning, inte med en prislista. Välj det område din detalj behöver – eller skicka ritningen så säger vi vilken väg som är mest ekonomisk."
+    },
+    "process": {
+      "eyebrow": "02 — Så arbetar vi",
+      "title": "Från ritning till leverans i sex kontrollerade steg",
+      "lead": "Du vet alltid vilket steg projektet befinner sig i, vem som arbetar med det och vilken handling som kommer härnäst.",
+      "steps": [
+        { "title": "Granskning av ritning och krav", "text": "Vi läser dina 3D- och 2D-filer, volym, material och standarder och listar varje öppen fråga skriftligt." },
+        { "title": "DFM och offert", "text": "En tillverkningsbarhetsrapport med risker och alternativ, plus en specificerad offert – inte ett enda klumpsummapris." },
+        { "title": "Verktygs- eller processteknik", "text": "Verktygskonstruktion, bandlayout, kylkoncept och bearbetningsplan, utgiven för ditt godkännande innan stål skärs." },
+        { "title": "Precisionsbearbetning", "text": "CNC-fräsning, EDM, trådgnistning, slipning och metall-3D-utskrift i egen regi, med processkontroller vid varje operation." },
+        { "title": "Kontroll och provkörning", "text": "CMM- och bildmätning, provkörning med parameterlogg, korrigeringar tills detaljen uppfyller ritningen." },
+        { "title": "Leverans och dokumentation", "text": "Verktygsritningar, materialintyg, kontrollrapport, reservdelslista och packlista – exportklara." }
+      ]
+    },
+    "advantages": {
+      "eyebrow": "03 — Varför JUMOIM",
+      "title": "Ingenjörsmässig disciplin du kan granska",
+      "lead": "Vi konkurrerar inte med slagord. Det här är de arbetsmetoder som gör en kinesisk verktygstillverkare trygg att köpa av i Europa och Nordamerika.",
+      "items": [
+        { "title": "En ingenjör, en kontaktperson", "text": "En projektingenjör äger ditt uppdrag från DFM till leverans och svarar på engelska – ingen överlämning till säljare." },
+        { "title": "Konform kylning i egen regi", "text": "Vi konstruerar, skriver ut och färdigställer insatserna själva, så tekniken används där den lönar sig – inte säljs som standard." },
+        { "title": "Beslut dokumenteras", "text": "DFM-fynd, konstruktionsändringar, provkörningsparametrar och kontrollresultat skrivs ned och delas med dig." },
+        { "title": "Byggt för export", "text": "Incoterms, emballage, märkning och dokumentation förbereds enligt EU:s och Nordamerikas tull- och fraktkrav." }
+      ]
+    },
+    "industries": {
+      "eyebrow": "04 — Branscher",
+      "title": "Där våra verktyg och detaljer används",
+      "items": [
+        { "title": "Fordon", "text": "Interiördetaljer, komponenter i motorrummet, elektronikhus, strukturella fästen – inklusive stöd till program hos Tier-1-leverantörer." },
+        { "title": "Medicin och diagnostik", "text": "Engångsartiklar, diagnostikhus, fluidikkomponenter och precisionsverktyg med dokumenterad validering." },
+        { "title": "Konsumentelektronik", "text": "Höljen, kontaktdon och hållare för precisionoptik där kosmetiska fel inte accepteras." },
+        { "title": "Industriell utrustning", "text": "Hus, kugghjul, tätningar, grenrör och automationsdetaljer tillverkade enligt ritning eller reparerade utifrån slitna verktyg." },
+        { "title": "Förpackning", "text": "Kapsyler, lock, tunnväggiga behållare och verktyg med många hålrum byggda för stabil cykeltid." },
+        { "title": "Energi och el", "text": "Isolatorer, samlingsskenedetaljer, kontaktdon och värmehanteringskomponenter i konstruktionsplaster och kopparlegeringar." }
+      ]
+    },
+    "cases": {
+      "eyebrow": "05 — Utvalda uppdrag",
+      "title": "Tekniska tillämpningsstudier",
+      "lead": "Hur vi angriper verkliga tekniska problem i respektive process: begränsningen, beslutet, verifieringen, resultatet."
+    },
+    "quality": {
+      "eyebrow": "06 — Kvalitet",
+      "title": "Mätt, dokumenterat, spårbart",
+      "lead": "Kvalitet byggs in i DFM-skedet och bevisas innan leveransen lämnar oss. Varje order får ett dokumentationspaket, oavsett om du ber om det.",
+      "points": [
+        "Mottagningskontroll av stål, insatser och standardkomponenter mot intyget",
+        "Processkontroll efter varje kritisk operation, antecknad på följesedeln",
+        "CMM-, bild- och ytmätning av varje kritisk egenskap",
+        "Validering vid provkörning / första detalj med parameterlogg och provningsrapport"
+      ],
+      "cta": "Se hur vi kontrollerar"
+    },
+    "cta": {
+      "eyebrow": "Starta ett projekt",
+      "title": "Har du en ritning? Få en teknisk granskning först.",
+      "lead": "Skicka dina filer, material, antal och toleranser. Du får en bedömning av tillverkningsbarheten och en specificerad offert – inte ett automatiskt pris."
+    }
+  },
+  "pages": {
+    "plasticMold": {
+      "hero": {
+        "eyebrow": "Precisionsformverktyg för plast",
+        "title": "Formsprutningsverktyg byggda för att producera – driftsäkert och enligt ritningen.",
+        "lead": "Från ett enkelhålsverktyg till ett flerhålsverktyg med varmkanal för serieproduktion: vi konstruerar, bearbetar, monterar, trådgnistar, provkör och dokumenterar verktyget innan det levereras."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Ett verktyg är en produktionsresurs, inte en bearbetningsorder",
+          "body": [
+            "Innan stål skärs granskar vi din detalj avseende avstrykning, väggtjocklek, krympning, ingjutningsläge, utstötning och stålsäkra toleranser – och sammanställer fynden skriftligt tillsammans med offerten.",
+            "Bearbetning, EDM, trådgnistning, slipning, montering och provkörning sker under samma tak, så ansvaret försvinner inte mellan underleverantörer. När en insats vinner på konform kylning skriver vi ut den i egen regi och färdigställer den konventionellt."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Verktygstyper vi bygger",
+          "items": [
+            { "title": "Flerhålsverktyg för serieproduktion", "text": "Balanserade fördelningssystem med kvalitetsstål för långa serier och jämn detaljkvalitet." },
+            { "title": "Varmkanal och 2K-system", "text": "System med varmmunstycken och nålförreglade ingjut, tvåkomponent- och omsprutningskonfigurationer med värmehantering planerad i konstruktionsskedet." },
+            { "title": "Precisionsdetaljer med snäva toleranser", "text": "Verktyg för medicinska, elektroniska och optiska komponenter där planhet, kavitetsprecision och gradbildning i skarven är avgörande." },
+            { "title": "Prototyp- och övergångsverktyg", "text": "Snabbt och ekonomiskt verktyg för funktionsvalidering innan du investerar i produktionsstål." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typisk kapacitet",
+          "note": "Värden bekräftas mot din ritning i offerten – vi offererar aldrig en tolerans vi inte kan mäta.",
+          "rows": [
+            { "k": "Verktygsstorlek", "v": "Planeras efter presskraft och detaljstorlek" },
+            { "k": "Antal hålrum", "v": "Från ett hålrum till flerhåls- och familjeverktyg" },
+            { "k": "Tolerans i kritiska passningar", "v": "Klass ±0.01 mm, bekräftad per ritning" },
+            { "k": "Ytfinish", "v": "Polerad, strukturerad (VDI / SPI) eller enligt specifikation" },
+            { "k": "Försystem", "v": "Kallkanal, varmkanal, nålförreglat ingjut, 2K" },
+            { "k": "Stålkvaliteter", "v": "P20 · 718H · NAK80 · S136 · H13 och motsvarande" },
+            { "k": "Provkörning", "v": "T1-prov, dimensionsrapport och parameterlogg före leverans" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Så drivs projektet",
+          "items": [
+            { "title": "Granskning av ritning och krav", "text": "Dina 3D-/2D-filer, plastmaterial, volymer och standarder kontrolleras och öppna frågor ställs skriftligt." },
+            { "title": "DFM och offert", "text": "Tillverkningsbarhetsrapport med riskpunkter, förslag på ingjut och kylning samt en specificerad offert." },
+            { "title": "Verktygskonstruktion och godkännande", "text": "Komplett 3D-konstruktion som omfattar skarv, utstötning, kylning, avluftning och stålsäkra toleranser, utgiven för ditt godkännande." },
+            { "title": "Bearbetning, EDM och montering", "text": "Kärna och kavitet bearbetas och färdigställs i egen regi; insatser skrivs ut där konform kylning lönar sig." },
+            { "title": "Provkörning och intrimning", "text": "T1-prov, mätning av prover och parameterintrimning tills detaljen uppfyller ritningen." },
+            { "title": "Dokumentation och leverans", "text": "Verktygsritningar, provkörningsrapport, dimensionsrapport, reservdelslista och packlista." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Plastmaterial vi formar",
+          "items": [
+            { "title": "Konstruktionsplaster", "items": ["ABS / PC-ABS", "PA6 och PA66 (glasfiberförstärkta)", "POM", "PBT / PET", "PP / PE"] },
+            { "title": "Högpresterande plaster", "items": ["PEEK / PEI", "PPS", "LCP", "TPU / TPE", "PA med flamskyddsmedel"] },
+            { "title": "Flera material", "items": ["Hård-mjuk 2K-kombinationer", "Insatsgjutning", "Omsprutning av metall med plast"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Kontroll före leverans",
+          "items": [
+            "Intyg för stål och värmebehandling från stålverk eller bearbetare",
+            "Fullständig dimensionsrapport från CMM- och bildmätning av kritiska egenskaper",
+            "T1-provomgång med parameterlogg och provfotografier",
+            "Tryck- och läckagetest av kylkanaler",
+            "Funktionskontroll av låsning, utstötning och säkerhetsbrytare"
+          ],
+          "note": "Dokumentation för kvalitetsstyrning utfärdas per order. Om ditt program kräver en specifik certifiering, ange den i förfrågan så bekräftar vi omfattningen i offerten."
+        },
+        {
+          "type": "checklist",
+          "title": "Typiska tillämpningar",
+          "items": [
+            "Interiör- och motorrumskomponenter i fordon",
+            "Medicinska engångsartiklar och diagnostikhus",
+            "Höljen och kontaktdon för konsumentelektronik",
+            "Kapsyler, lock och tunnväggiga behållare för förpackning",
+            "Industriventiler, tätningar och pumpkomponenter"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Vanliga frågor",
+          "items": [
+            { "q": "Konstruerar ni verktyget eller bygger ni efter vår verktygskonstruktion?", "a": "Båda. Vi kan utgå från din färdiga 3D-detalj och konstruera verktyget runt den, eller tillverka enligt din kompletta verktygskonstruktion – och i båda fallen lämnar vi en tillverkningsbarhetsgranskning." },
+            { "q": "Hur skyddas våra ritningar?", "a": "Projektfiler förvaras i åtkomststyrda mappar, används endast för ditt projekt och delas aldrig med tredje part. Vi tecknar NDA på begäran innan vi tar emot data." },
+            { "q": "Kan ni stötta verktyget när det är i Europa?", "a": "Ja. Verktyget levereras med reservdelslista och underhållsanvisning, och vi stöttar felsökning på distans via video eller e-post; stöd på plats avtalas per projekt." }
+          ]
+        }
+      ]
+    },
+    "conformalCooling": {
+      "hero": {
+        "eyebrow": "Kärnteknik",
+        "title": "Konform kylning: låt kanalen följa värmen.",
+        "lead": "Borrade kylkanaler går bara rakt. Utskrivna kanaler går dit värmen finns – runt kärnor, under heta punkter och in i djupa ribbor – så att detaljen kyls jämnt och cykeltiden blir kortare."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Varför det förändrar ekonomin i ett formverktyg",
+          "body": [
+            "Konventionell kylning begränsas av rak borrning: varje kanal håller sitt avstånd till kavitetens yta, heta punkter kyls sist och detaljen stöts ut medan den fortfarande krymper. Resultatet blir längre cykler, kast, insjunkningar och restspänningar.",
+            "En konform kanal håller nästan konstant avstånd till kavitetens vägg. Verktyget kyls jämnt, cykeln blir ofta betydligt kortare och detaljens dimensionsstabilitet förbättras. I många program betalar merkostnaden för den utskrivna insatsen sig genom cykeltiden redan under första produktionsomgången."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Tre sätt vi använder det på",
+          "items": [
+            { "title": "Utskrivna konforma insatser", "text": "Kärnan eller kavitetsinsatsen byggs i metall genom lasersmältning i pulverbädd med kylkretsen integrerad – det starkaste alternativet för heta kärnor och djupa geometrier." },
+            { "title": "Hybridverktyg", "text": "Utskrivna insatser kombinerade med konventionellt bearbetad verktygsram och standardkomponenter: konform kylning där det lönar sig, beprövade standarddelar överallt annars." },
+            { "title": "Omkonstruerad konventionell kylning", "text": "När utskrift inte är motiverad optimerar vi skvalpkanaler, kylrör, konforma hylsor och värmeledare och visar dig den termiska jämförelsen innan du beslutar." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Så drivs ett projekt med konform kylning",
+          "items": [
+            { "title": "Termisk granskning", "text": "Vi analyserar väggtjocklek, heta punkter och de kylrelaterade fel du rapporterar och uppskattar cykeltidsvinsten." },
+            { "title": "Kylkonstruktion", "text": "Kanalerna följer kavitetens yta med ett definierat avstånd och minsta väggtjocklek mellan kretsarna och kontrolleras för utskriftbarhet." },
+            { "title": "Utskrift", "text": "Insatsen skrivs ut i lämpligt verktygsstål, spänningsglödgas och kontrolleras avseende inre kanalintegritet och flöde." },
+            { "title": "Slutbearbetning", "text": "Den utskrivna insatsen bearbetas, slipas, monteras och poleras till samma standard som en konventionell insats." },
+            { "title": "Provkörning och validering", "text": "Kylflöde och tryck testas, därefter jämförs T1-prover och cykeltidsdata mot den målbild som satts tillsammans med dig." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Konstruktionsregler vi arbetar efter",
+          "note": "Slutliga värden fastställs i kylkonstruktionens granskning för varje projekt.",
+          "rows": [
+            { "k": "Kanalposition", "v": "Följer kavitetens yta på jämnt avstånd där geometrin tillåter" },
+            { "k": "Minsta vägg mellan kanaler", "v": "Definieras per material och tryck, kontrolleras före utskrift" },
+            { "k": "Kanalsektion", "v": "Rund eller fri sektion vald för flöde och utskriftbarhet" },
+            { "k": "Kretslayout", "v": "Serie, parallell eller konform skvalpkonstruktion, balanserad för jämnt flöde" },
+            { "k": "Material", "v": "Verktygsstål lämpade för pulverbäddsmältning, matchade mot plast, tryck och volym" },
+            { "k": "Verifiering", "v": "Flödes- och tryckprov, mätning av detaljen, cykeljämförelse mot konventionell kylning" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Vad du får",
+          "items": [
+            "Jämförelse av kylkoncept: konventionellt mot konformt, med förväntad effekt",
+            "Ritning över kanalernas placering och kontroll av utskriftbarhet",
+            "Protokoll från utskrift och efterbearbetning av insatsen",
+            "Protokoll från flödes- och tryckprov",
+            "Provkörningsrapport med cykeltid och mätresultat för detaljen"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Där konform kylning lönar sig mest",
+          "items": [
+            "Tjockväggiga detaljer med insjunkningar och inre hålrum",
+            "Djupa kärnor, höga ribbor och smala kärnor som är svåra att kyla",
+            "Detaljer med snäva krav på planhet och kast",
+            "Stora serier där några sekunders cykeltid spelar roll",
+            "Konstruktionsplaster som kräver jämn verktygstemperatur för stabila egenskaper"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Vanliga frågor",
+          "items": [
+            { "q": "När är konform kylning inte lönsam?", "a": "När detaljen är tunnväggig och enkel, när verktyget saknar heta punkter eller när volymen är mycket låg. Vi säger det då och föreslår den billigare konventionella lösningen i stället." },
+            { "q": "Är utskrivna insatser mindre hållbara än bearbetade?", "a": "En utskriven insats spänningsglödgas, bearbetas och poleras som vilken annan insats som helst. I krävande tillämpningar kan livslängden bli kortare än för smitt stål, så vi rekommenderar den där kylvinsten överväger och väljer material därefter." },
+            { "q": "Kan ni eftermontera konform kylning i ett befintligt verktyg?", "a": "Ofta ja. Om verktygskonstruktionen tillåter en utskriven insats i stället för den konventionella kärnan bedömer vi det befintliga verktyget först och offererar en ombyggnad." }
+          ]
+        }
+      ]
+    },
+    "metalMold": {
+      "hero": {
+        "eyebrow": "Precisionsstansverktyg",
+        "title": "Stansverktyg som håller toleransen genom hela serien.",
+        "lead": "Följdverktyg, kombinationsverktyg och överföringsverktyg för plåt: vi börjar med bandlayouten och slutar med en första detalj som klarar din dimensionsrapport."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Verktygsteknik före verktygstillverkning",
+          "body": [
+            "Ett stansproblem avgörs oftast i bandlayouten: materialutnyttjande, matningssteg, stationsföljd och krafterna som når pressen. Vi tar fram layouten och kontrollerar formbarheten först och bygger sedan verktyget runt den.",
+            "Insatser, stansar, skärplattor och komponenter bearbetas, härdas, trådgnistas och monteras i egen regi, så det verktyg vi levererar är det verktyg vi provkört."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Verktygstyper vi bygger",
+          "items": [
+            { "title": "Följdverktyg", "text": "Flerstationsverktyg för klippning, hålslagning, formning, bockning och trimning med definierat matningssteg och utformad bandbärare." },
+            { "title": "Kombinationsverktyg", "text": "Klippning och formning i ett slag – när planhet, koncentricitet och gradhöjd är avgörande på runda eller symmetriska detaljer." },
+            { "title": "Form- och bockverktyg", "text": "Sekventiell bockning, djupdragning och kalibrering med återfjädringskompensation planerad redan i första layouten." },
+            { "title": "Underhåll och reservdelar", "text": "Utbytesstansar, insatser, fjädrar och slitdelar till befintliga verktyg – tillverkade efter ditt slitna prov eller din ritning." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typisk kapacitet",
+          "note": "Slutliga värden fastställs per projekt efter granskning av din ritning och dina pressdata.",
+          "rows": [
+            { "k": "Material", "v": "Kallvalsad, galvaniserad och rostfri plåt, koppar- och aluminiumlegeringar" },
+            { "k": "Plåttjocklek", "v": "Från tunn plåt till grov formning, bekräftas per detalj" },
+            { "k": "Verktygsstorlek", "v": "Planeras efter presskraft och bordyta" },
+            { "k": "Stationer", "v": "Från en station till flerstations följdverktyg" },
+            { "k": "Verktygsstål", "v": "D2, SKD11, Cr12MoV, DC53 och pulvermetallurgiska kvaliteter där slitaget kräver det" },
+            { "k": "Provkörning", "v": "Första detalj med dimensionsrapport och bandfotografier före leverans" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Så drivs projektet",
+          "items": [
+            { "title": "Granskning av detalj och process", "text": "Vi läser detaljritningen och pressdata, kontrollerar genomförbarheten och föreslår en processplan." },
+            { "title": "Bandlayout och DFM", "text": "Materialutnyttjande, matningssteg, stationsföljd och kraftbalans, med riskpunkter listade." },
+            { "title": "Verktygskonstruktion och godkännande", "text": "Komplett 3D-konstruktion: stansar, avskrapare, insatser, styrning, utstötning och sensorik, utgiven för ditt godkännande." },
+            { "title": "Bearbetning och montering", "text": "CNC, EDM, trådgnistning, slipning och värmebehandling med processkontroller vid kritiska passningar." },
+            { "title": "Provkörning och godkännande av första detalj", "text": "Prov i press, mätning av första detalj, justering och godkännande före leverans." },
+            { "title": "Dokumentation och leverans", "text": "Verktygsritningar, komponentlista, provkörningsrapport, slitdelslista och packlista." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Kontroll före leverans",
+          "items": [
+            "Dimensionsrapport för första detalj mot ritningen",
+            "Gradhöjd, planhet och bockvinkel kontrollerade på kritiska egenskaper",
+            "Intyg för verktygsstål och värmebehandling",
+            "Funktionskontroll av avskrapare, utstötare, sensorer och säkerhetskomponenter",
+            "Slitdelslista med rekommenderade reservdelar"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Typiska tillämpningar",
+          "items": [
+            "Fästen, klämmor och strukturella plåtdetaljer för fordon",
+            "Elektriska kontakter, samlingsskenor och skärmar för kontaktdon",
+            "Höljen, kåpor och chassidetaljer",
+            "Plåtdetaljer för medicintekniska produkter",
+            "Delar för vitvaror och HVAC"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Vanliga frågor",
+          "items": [
+            { "q": "Behöver ni våra pressdata?", "a": "Ja, helst: presskraft, bordyta, slag, slutlägeshöjd och matningsriktning. Med dem kan vi konstruera verktyget för din press i stället för att be din press anpassa sig efter vårt verktyg." },
+            { "q": "Kan ni kopiera ett befintligt verktyg?", "a": "Ja – utifrån ritningar, fotografier och mätningar av verktyget eller utifrån slitna prover. Slitdelar och reservstansar är en rutinorder för oss." },
+            { "q": "Hur hanteras provkörningen när vi är utomlands?", "a": "Vi provkör hos oss, skickar första detaljer, mätvärden, bandfotografier och video från körningen, och du godkänner innan leverans." }
+          ]
+        }
+      ]
+    },
+    "cnc": {
+      "hero": {
+        "eyebrow": "Tillverkning av precisionsdetaljer",
+        "title": "CNC-bearbetning för detaljer som ska passa vid första monteringen.",
+        "lead": "3-, 4- och 5-axlig fräsning och precisionssvarvning av hus, insatser, plattor, grenrör och prototyper – i metall och konstruktionsplast, med en mätrapport i stället för ett löfte."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Bearbetning som planeras, inte improviseras",
+          "body": [
+            "Varje uppdrag börjar med en processplan: hur detaljen spänns upp, vilka egenskaper som bearbetas i vilken operation, var datumen ligger och vilken tolerans som faktiskt kräver insatsen. Den planeringen håller kostnaden nere utan att äventyra funktionen.",
+            "Vi bearbetar verktygsinsatser och stansverktyg i samma verkstad, så samma fixturer, verktyg och kontrollrutiner gäller för kunddetaljer som för våra egna verktyg."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Processer",
+          "items": [
+            { "title": "3 / 4 / 5-axlig fräsning", "text": "Prismatiska detaljer, fickor, konturytor och egenskaper på flera sidor, med simultan 5-axlig kapacitet för komplex geometri." },
+            { "title": "Precisionssvarvning och svarvfräsning", "text": "Axlar, bussningar, kopplingar och gängade komponenter, med fräsning och borrning i samma uppspänning när det gynnar noggrannheten." },
+            { "title": "EDM och trådgnistning", "text": "Djupa ribbor, skarpa inre hörn och härdade insatser – operationer som fräsning inte når." },
+            { "title": "Ytbehandling", "text": "Slipning, läppning, polering, anodisering, plätering och passivering samordnat med kvalificerade ytbehandlingspartner." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typisk kapacitet",
+          "note": "Värden bekräftas per ritning och material i offerten.",
+          "rows": [
+            { "k": "Tolerans", "v": "Klass ±0.01 mm på kritiska egenskaper, bekräftad per ritning" },
+            { "k": "Ytfinhet", "v": "Ned till spegelpolerade ytor på begäran" },
+            { "k": "Minsta sats", "v": "En detalj – prototyper är rutinarbete hos oss" },
+            { "k": "Största detaljstorlek", "v": "Planeras efter maskinens arbetsområde och detaljens geometri" },
+            { "k": "Material", "v": "Aluminium, rostfritt stål, verktygs- och legeringsstål, koppar och mässing, titan, POM, PEEK, PTFE, PPS" },
+            { "k": "Kontroll", "v": "CMM-, bild- och ytmätning med dimensionsrapport" }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Material vi bearbetar",
+          "items": [
+            { "title": "Aluminium", "items": ["6061-T6", "7075-T6", "5083", "2024"] },
+            { "title": "Stål", "items": ["1045 / C45", "4140", "P20", "718H", "S136", "H13", "17-4PH", "316L rostfritt"] },
+            { "title": "Kopparlegeringar", "items": ["C11000 koppar", "C36000 mässing", "Berylliumkoppar på begäran"] },
+            { "title": "Konstruktionsplaster", "items": ["POM", "PA6 / PA66", "PEEK", "PTFE", "PPS", "PEI (Ultem)"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Dokumentation med varje sats",
+          "items": [
+            "Dimensionsrapport för de kritiska egenskaper som anges på din ritning",
+            "Materialintyg från stålverk eller materialleverantör",
+            "Protokoll för ytbehandling och hårdhet där det är tillämpligt",
+            "Fotografier av färdiga detaljer och emballage",
+            "Spårbarhet per ordernummer"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Typiska tillämpningar",
+          "items": [
+            "Bearbetade hus, kåpor och fästen",
+            "Verktygsinsatser, kärnor och komponenter till stansverktyg",
+            "Grenrör, block och fluidikkomponenter",
+            "Axlar, bussningar och precisionskopplingar",
+            "Funktionella prototyper före verktygsbygge"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Vanliga frågor",
+          "items": [
+            { "q": "Kan ni bearbeta enbart efter en 3D-modell?", "a": "Ja. Skicka STEP eller IGES plus en notering om vilka egenskaper som är kritiska; saknas tolerans tillämpar vi allmänna toleransstandarder och talar om vilka vi utgått från." },
+            { "q": "Hanterar ni små serier och prototyper?", "a": "Ja, enstyck och små serier är rutin. För större volymer föreslår vi om bearbetning, utskrift eller ett formverktyg är rätt väg." },
+            { "q": "Kan ni reverse-engineera en sliten eller trasig detalj?", "a": "Ja. Skicka detaljen eller ett punktmoln/en skanning så bygger vi upp modellen, stämmer av ritningen med dig och bearbetar ersättningsdetaljen." }
+          ]
+        }
+      ]
+    },
+    "metal3d": {
+      "hero": {
+        "eyebrow": "Tillverkning av precisionsdetaljer",
+        "title": "Metall-3D-utskrift för geometri som bearbetning inte når.",
+        "lead": "Lasersmältning i pulverbädd av verktygsstål, rostfritt stål och speciallegeringar – främst använt för konforma kylinsatser, men även för lätta strukturer och funktionella detaljer som är svåra att tillverka."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Utskrift är en process, inte en knapp",
+          "body": [
+            "En utskriven detalj är bara så bra som sin byggförberedelse och efterbearbetning. Orientering, stödstrategi, krympningskompensation och spänningsglödgning beslutas före bygget; bearbetning, slipning och polering planeras tillsammans med utskriften.",
+            "Vi skriver ut i egen regi, vilket innebär att kylkonstruktionen för din verktygsinsats och sättet den tillverkas på beslutas av samma ingenjörsteam."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Vad vi skriver ut",
+          "items": [
+            { "title": "Konforma kylinsatser och kärnor", "text": "Tillämpningen som lönar sig snabbast: kylkretsar integrerade i insatsen, utskrivna i verktygsstål och färdigställda konventionellt." },
+            { "title": "Lätta och topologioptimerade detaljer", "text": "Gitter- och ihåliga strukturer som minskar massa och tröghet med bibehållen styvhet där lastvägen kräver det." },
+            { "title": "Integrerade enheter", "text": "Flera bearbetade detaljer sammanförda till en utskriven detalj – färre skarvar, färre fästelement, färre felkällor." },
+            { "title": "Utgångna och svåranskaffade detaljer", "text": "Reservdelar där ritningar och verktyg inte längre finns, uppbyggda från det slitna provet." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typisk kapacitet",
+          "note": "Legering, byggvolym och uppnåelig tolerans bekräftas per projekt.",
+          "rows": [
+            { "k": "Process", "v": "Lasersmältning i pulverbädd (LPBF / DMLS)" },
+            { "k": "Material", "v": "Verktygsstål 1.2709 / MS1, rostfritt 316L och 17-4PH, AlSi10Mg, Ti6Al4V, CoCr och andra på begäran" },
+            { "k": "Typisk noggrannhet", "v": "Utskriftsnära egenskaper bearbetas till ritningstolerans där det krävs" },
+            { "k": "Efterbearbetning", "v": "Spänningsglödgning, sågning, CNC-bearbetning, slipning, polering, ytbehandling" },
+            { "k": "Kvalitetskontroll", "v": "Dimensionskontroll, kontroll av densitet och hårdhet, flödes- och tryckprov för kylinsatser" },
+            { "k": "Satsstorlek", "v": "Från enstaka insatser till små produktionsserier" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Från modell till färdig detalj",
+          "items": [
+            { "title": "Konstruktion och byggförberedelse", "text": "Geometrigranskning för utskriftbarhet, orientering, stöd, krympningskompensation och placering på byggplattan." },
+            { "title": "Utskrift", "text": "Produktion i LPBF-maskiner med övervakade parametrar och spårbart pulver." },
+            { "title": "Spänningsglödgning och separation", "text": "Värmebehandling för att ta bort restspänningar, därefter separation från byggplattan och borttagning av stöd." },
+            { "title": "Slutbearbetning", "text": "Kritiska ytor bearbetas, slipas eller trådgnistas till ritningstolerans; funktionsytor poleras." },
+            { "title": "Kontroll och dokumentation", "text": "Dimensionskontroll, densitet och hårdhet där det krävs, flödesprov av kanaler för kylinsatser." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Bra att veta innan du specificerar",
+          "items": [
+            "Utskrivna ytor är ruggiga; varje tätningsyta eller passning bearbetas i efterhand",
+            "Tunna väggar, stora överhäng och instängt pulver kräver omsorg i konstruktionen – vi flaggar det i DFM",
+            "Utskrivet verktygsstål kan värmebehandlas till den hårdhet din tillämpning kräver",
+            "För kylinsatser provar vi kanalflöde och tryck innan insatsen går in i verktyget"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Typiska tillämpningar",
+          "items": [
+            "Konforma kylinsatser och kärnor",
+            "Komplexa grenrör och fluidkanaler",
+            "Lätta fästen och komponenter för robotarmar",
+            "Reparation av formverktyg och stansverktyg med utskrivna utbytesinsatser",
+            "Funktionsdetaljer i metall i små volymer"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Vanliga frågor",
+          "items": [
+            { "q": "Är en utskriven detalj lika stark som en bearbetad?", "a": "För verktyg och funktionsdetaljer i rätt legering och värmebehandling, ja i praktiken; skiktens orientering spelar roll, så vi väljer byggriktning utifrån lastens riktning." },
+            { "q": "Vad kostar en utskriven kylinsats jämfört med en bearbetad?", "a": "Insatsen kostar mer än en konventionell insats men normalt långt mindre än besparingen från en kortare cykel. Vi offererar båda alternativen med förväntad cykeleffekt så att du kan besluta." },
+            { "q": "Kan ni färdigställa utskrivna detaljer till spegelpolerad yta?", "a": "Ja. Utskrivna insatser bearbetas och poleras konventionellt efter värmebehandling, och inre kanaler flödesprovas före montering." }
+          ]
+        }
+      ]
+    },
+    "capabilities": {
+      "hero": {
+        "eyebrow": "Tillverkningskapacitet",
+        "title": "En verkstad, en följesedel, ett team med ansvar.",
+        "lead": "Processer, filformat och dokumentation du kan förvänta dig när JUMOIM tillverkar ett formverktyg, ett stansverktyg eller en sats detaljer åt dig."
+      },
+      "blocks": [
+        {
+          "type": "groups",
+          "title": "Processer i egen regi",
+          "items": [
+            { "title": "Bearbetning", "items": ["3-axlig CNC-fräsning", "4 / 5-axlig CNC-fräsning", "Precisions-CNC-svarvning", "Planslipning"] },
+            { "title": "Elektroerosion", "items": ["Sänk-EDM", "Trådgnistning", "Mikrohålsborrning"] },
+            { "title": "Additiv tillverkning", "items": ["Metall-LPBF-utskrift", "Spänningsglödgning", "Stödborttagning och färdigställande"] },
+            { "title": "Montering och färdigställande", "items": ["Montering och inpassning av formverktyg", "Polering och strukturering", "Montering och shimming av stansverktyg", "Samordning av ytbehandling"] },
+            { "title": "Mätteknik", "items": ["CMM-mätning", "Bildmätning", "Kontroll av ytjämnhet", "Hårdhetskontroll"] }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Filformat och projektdata",
+          "rows": [
+            { "k": "3D-modeller", "v": "STEP, IGES, X_T, SolidWorks, STL" },
+            { "k": "2D-ritningar", "v": "DWG, DXF, PDF" },
+            { "k": "Önskemål", "v": "STEP eller X_T med en PDF-ritning som visar kritiska mått och toleranser" },
+            { "k": "Vad vi lämnar tillbaka", "v": "DFM-rapport, konstruktion för godkännande, kontrollrapport, provkörningsrapport, leveransdokument" },
+            { "k": "Språk", "v": "Teknisk kommunikation på engelska; förfrågan kan skickas på något av våra 11 språk på webbplatsen" }
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Att arbeta med en leverantör 8,000 km bort",
+          "items": [
+            { "title": "Fast kommunikationsrytm", "text": "Veckovis status med fotografier, lista över öppna punkter och nästa milstolpe – ingen tystnad mellan uppstart och leverans." },
+            { "title": "Godkännandepunkter", "text": "DFM, konstruktion, första detalj och leveransfotografier kräver din bekräftelse innan nästa steg." },
+            { "title": "Tidszon som fungerar", "text": "Vi lägger samtal i överlappningen med morgonen i Europa och Nordamerika och svarar per e-post inom en arbetsdag." },
+            { "title": "Exportlogistik", "text": "Emballage, märkning, Incoterms och dokumentation förberedda enligt EU:s och Nordamerikas importkrav." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Dokumentationspaket per order",
+          "items": [
+            "DFM- och konstruktionsdokument som utgivna",
+            "Intyg för material och värmebehandling",
+            "Kontrollrapport för kritiska egenskaper",
+            "Provkörnings- eller förstadetaljsrapport med fotografier",
+            "Packlista och fraktdokument"
+          ],
+          "note": "Behöver du ett specifikt intyg, en standard eller ett rapportformat för ditt kvalitetssystem? Ange det i förfrågan så bekräftar vi om vi kan leverera det."
+        },
+        {
+          "type": "faq",
+          "title": "Vanliga frågor",
+          "items": [
+            { "q": "Vad händer efter att jag skickat en förfrågan?", "a": "En ingenjör granskar dina filer, återkommer med öppna frågor eller en tillverkningsbarhetsnotering och därefter får du en specificerad offert. Granskningen görs av den som kommer att driva projektet." },
+            { "q": "Vilka är era kommersiella villkor?", "a": "Offerter utfärdas med Incoterms, ledtid, betalningsvillkor och giltighet tydligt angivna. Villkor och betalningsplan avtalas per projekt i offerskedet." },
+            { "q": "Levererar ni till Europa och Nordamerika?", "a": "Ja – merparten av vårt arbete exporteras. Vi skickar med flyg eller sjö och med den dokumentation din speditör eller tullagent kräver." }
+          ]
+        }
+      ]
+    },
+    "quality": {
+      "hero": {
+        "eyebrow": "Kvalitetsstyrning och kontroll",
+        "title": "Kvalitet planeras i DFM och bevisas före leverans.",
+        "lead": "Inget formverktyg, stansverktyg eller ingen sats lämnar vår verkstad utan mätdata. Den här sidan visar vad vi kontrollerar, hur, och vilka dokument du får med varje order."
+      },
+      "blocks": [
+        {
+          "type": "cards",
+          "title": "Våra kvalitetsprinciper",
+          "items": [
+            { "title": "Förebyggande före kontroll", "text": "De flesta fel avgörs i konstruktion och uppställning. DFM-fynd, stålsäkra toleranser och processkontroller förebygger kassation i stället för att sortera den." },
+            { "title": "Kritiska egenskaper utpekade tidigt", "text": "Vi kommer överens med dig om vilka mått och ytor som är kritiska, och det är dessa som mäts och rapporteras fullt ut." },
+            { "title": "Data, inte adjektiv", "text": "Rapporterna innehåller mätvärden mot ritningens nominella värde och tolerans – inte formuleringar som \"inom tolerans\"." },
+            { "title": "Påståenden vi kan belägga", "text": "Vi publicerar bara den kapacitet och de certifieringar vi kan styrka med dokument. Certifieringens omfattning bekräftas i varje offert." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Kontrollflöde",
+          "items": [
+            { "title": "Mottagningskontroll", "text": "Stål, insatser, standardkomponenter och plastmaterial kontrolleras mot ordern och stålverkets intyg före användning." },
+            { "title": "Processkontroll", "text": "Kritiska operationer mäts och antecknas på följesedeln – efter grovbearbetning, värmebehandling, finbearbetning och trådgnistning." },
+            { "title": "Slutlig dimensionskontroll", "text": "CMM-, bild- och ytmätning av alla kritiska egenskaper mot den utgivna ritningen." },
+            { "title": "Validering vid provkörning / första detalj", "text": "T1-prover eller första stansdetaljer mäts, jämförs med ritningen och dokumenteras med parameterloggar." },
+            { "title": "Granskning före leverans", "text": "Dokumentationspaket, reservdelar, märkning och emballage kontrolleras mot checklistan innan lådan stängs." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Kontrollmetoder",
+          "rows": [
+            { "k": "Koordinatmätning", "v": "CMM för prismatisk och konturerad geometri, hålpositioner och profil" },
+            { "k": "Optisk mätning", "v": "Bildmätning och profilprojektion för små egenskaper och 2D-konturer" },
+            { "k": "Yta", "v": "Jämnhetsmätning på funktions- och synytor" },
+            { "k": "Hårdhet", "v": "Hårdhetskontroller på värmebehandlade insatser och stansar" },
+            { "k": "Funktionella prov", "v": "Tryck- och läckagetest av kylkanaler, flödesprov av konforma kretsar, kontroll av utstötning och säkerhetslåsning" },
+            { "k": "Dokumentation", "v": "Dimensionsrapport med nominella värden, mätvärden och avvikelser; intyg bifogade" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Dokument du får",
+          "items": [
+            "Dimensionskontrollrapport för de kritiska egenskaperna",
+            "Intyg för material och värmebehandling",
+            "Provkörnings- eller förstadetaljsrapport med parameterlogg och fotografier",
+            "Ritningar för formverktyg eller stansverktyg samt reservdelslista",
+            "Packlista och fraktdokument"
+          ],
+          "note": "Om ditt kvalitetssystem kräver ett specifikt intyg, ett visst kontrollformat eller en förstaartikelrapport, säg till i förfrågan. Vi bekräftar vad vi kan leverera innan vi offererar."
+        },
+        {
+          "type": "faq",
+          "title": "Vanliga frågor",
+          "items": [
+            { "q": "Är ni certifierade enligt ISO 9001?", "a": "Vårt kvalitetssystem följer dokumenterade rutiner för mottagningskontroll, processkontroll och slutkontroll. Certifieringsstatus anges i varje offert, och dokumentation för din leverantörskvalificering lämnas på begäran." },
+            { "q": "Kan ni kontrollera enligt våra ritningsstandarder?", "a": "Ja – skicka din ritning med GD&T och kontrollkravet, så rapporterar vi mätvärden mot dina datumar och toleranser." },
+            { "q": "Vad händer om den första detaljen inte godkänns?", "a": "Vi korrigerar verktyget och provkör igen på vår bekostnad före leverans. Du godkänner provet innan verktyget eller detaljerna frigörs." }
+          ]
+        }
+      ]
+    },
+    "about": {
+      "hero": {
+        "eyebrow": "Om JUMOIM",
+        "title": "En kinesisk verktygsverkstad som arbetar som europeiska köpare förväntar sig.",
+        "lead": "JUMOIM är en partner för precisionsverktyg och tillverkning till industriella OEM-tillverkare. Vi kombinerar egen verktygstillverkning, CNC-bearbetning och metall-3D-utskrift med tydlig, dokumenterad projektkommunikation på engelska."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Vilka vi är",
+          "body": [
+            "JUMOIM tillverkar precisionsformverktyg för plast – inklusive konforma kylinsatser – precisionsstansverktyg, CNC-bearbetade komponenter och metall-3D-utskrivna detaljer. Våra kunder är industriella OEM-tillverkare och Tier-1-leverantörer i Europa, Nordamerika och andra exportmarknader som behöver verktyg och detaljer byggda enligt sina ritningar, i tid och med dokumentation de kan arkivera.",
+            "Vi är baserade i Kina och kommunicerar på engelska. Varje projekt har en ansvarig ingenjör, skriftliga godkännandepunkter och ett dokumentationspaket vid leverans – eftersom det är det som gör en leverantör på andra sidan jorden användbar i stället för riskabel."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Så arbetar vi",
+          "items": [
+            { "title": "Tillverkningsbarhet först", "text": "Vi säger hellre att en konstruktion är dyr att bygga än att upptäcka det vid provkörningen. DFM-fynd skrivs ned och skickas före offerten." },
+            { "title": "Godkännandepunkter", "text": "DFM, konstruktion, första detalj och leveransfotografier godkänns av dig innan projektet går vidare." },
+            { "title": "Dokumenterade beslut", "text": "Ändringar, parametrar och kontrollresultat registreras och delas, så att ditt kvalitetsteam kan granska uppdraget." },
+            { "title": "Ärlig omfattning", "text": "Om en process görs bättre någon annanstans, eller en tolerans ligger utanför vår kapacitet, säger vi det i offerten." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Vem gör vad i ditt projekt",
+          "items": [
+            { "title": "Projektingenjör", "text": "Din enda kontakt: DFM, offert, konstruktionsgodkännande, tidplan och statusrapporter." },
+            { "title": "Verktygskonstruktörer och CAM-programmerare", "text": "Verktygskonstruktion, kylkoncept, bearbetningsstrategi, fixturer och skärdata." },
+            { "title": "Verktygsmakare och maskinoperatörer", "text": "CNC, EDM, trådgnistning, slipning, inpassning, montering och utskrift – de som bygger verktyget." },
+            { "title": "Kvalitetsingenjör", "text": "Kontrollplanering, mätning, provkörningsdokumentation och slutlig frigivningsgranskning." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Våra åtaganden mot exportkunder",
+          "items": [
+            "Första tekniska svar på en förfrågan inom en arbetsdag (målsättning)",
+            "Skriftliga DFM-fynd före offerten",
+            "Kommunikation på engelska med en namngiven projektingenjör",
+            "Exportdokumentation, emballage och Incoterms förberedda per order",
+            "Sekretess: NDA tecknas före datautbyte på begäran"
+          ]
+        }
+      ]
+    }
+  },
+  "cases": {
+    "hero": {
+      "eyebrow": "Referenser",
+      "title": "Tekniska tillämpningsstudier",
+      "lead": "Varje studie visar begränsningen, det tekniska beslutet, hur vi verifierade det och vad som förändrades. De beskriver vår metod för typiska problem i respektive process."
+    },
+    "note": {
+      "title": "Om dessa studier",
+      "text": "Detta är kapacitetsillustrationer, inte kunddokumentation. Kundnamn, ritningar och projektdata förblir konfidentiella. Projektspecifika underlag och referenser delas med kvalificerade köpare under NDA."
+    },
+    "filters": {
+      "all": "Alla",
+      "plasticMold": "Formverktyg för plast",
+      "conformalCooling": "Konform kylning",
+      "metalMold": "Stansverktyg",
+      "cnc": "CNC-bearbetning",
+      "metal3d": "Metall-3D-utskrift",
+      "integrated": "Integrerat program"
+    },
+    "labels": {
+      "scope": "Omfattning",
+      "challenge": "Teknisk utmaning",
+      "approach": "Tillverkningsmetod",
+      "verification": "Verifiering",
+      "outcome": "Resultat",
+      "specs": "Nyckelparametrar",
+      "related": "Relaterad kapacitet",
+      "similar": "Begär ett liknande projekt",
+      "division": "Område"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Kontakt och förfrågan",
+      "title": "Begär en teknisk offert",
+      "lead": "Berätta vad du behöver tillverkat och skicka dina ritningar. En ingenjör granskar filerna och svarar med en bedömning av tillverkningsbarheten och en specificerad offert."
+    },
+    "channels": {
+      "title": "Föredrar du att skriva direkt?",
+      "emailLabel": "E-post",
+      "emailNote": "Bifoga STEP-, DWG- eller PDF-ritningar direkt i e-postmeddelandet.",
+      "whatsappLabel": "WhatsApp",
+      "whatsappNote": "Skicka ett fotografi av detaljen eller en skärmbild av ritningen.",
+      "responseLabel": "Svarstid",
+      "responseValue": "Första tekniska svar inom en arbetsdag (mån–lör, UTC+8).",
+      "languageLabel": "Kommunikation",
+      "languageValue": "Engelska med en namngiven projektingenjör."
+    },
+    "checklist": {
+      "title": "Vad du bör skicka för en snabb och korrekt offert",
+      "items": [
+        "3D-modell (STEP / IGES / X_T) och, om tillgänglig, en 2D-ritning med toleranser",
+        "Önskat material eller plastmaterial – eller beskriv detaljens funktion så föreslår vi ett",
+        "Uppskattad årsvolym eller satsstorlek och önskat leveransdatum",
+        "Kritiska mått, ytfinish och eventuella standarder detaljen ska uppfylla",
+        "Befintliga verktyg eller prover, om du vill att vi kopierar eller reparerar dem"
+      ]
+    },
+    "nda": {
+      "title": "Sekretess",
+      "text": "Dina filer används endast för att utvärdera och tillverka ditt projekt och delas aldrig med tredje part. Vi tecknar din NDA på begäran innan något datautbyte – eller tillhandahåller vår egen."
+    },
+    "form": {
+      "title": "Begär en teknisk offert",
+      "lead": "Fält markerade med * är obligatoriska. Inget skickas automatiskt – när du fyllt i formuläret väljer du att skicka det via e-post eller WhatsApp.",
+      "name": "Ditt namn",
+      "namePh": "För- och efternamn",
+      "company": "Företag",
+      "companyPh": "Företag eller organisation",
+      "country": "Land / region",
+      "countryPh": "t.ex. Tyskland",
+      "email": "E-post i tjänsten",
+      "emailPh": "you@company.com",
+      "projectType": "Projekttyp",
+      "projectTypes": [
+        "Precisionsformverktyg för plast",
+        "Verktyg med konform kylning",
+        "Stansverktyg för metall",
+        "CNC-bearbetning",
+        "Metall-3D-utskrift",
+        "Osäker ännu – ge förslag"
+      ],
+      "material": "Material eller plast",
+      "materialPh": "t.ex. P20 / S136 / PA66-GF30 / 6061-T6",
+      "quantity": "Uppskattad kvantitet",
+      "quantityPh": "t.ex. 1 formverktyg / 5,000 st per år",
+      "tolerance": "Toleranskrav",
+      "tolerancePh": "t.ex. ±0.02 mm på kritiska mått",
+      "surfaceFinish": "Ytfinish",
+      "surfaceFinishPh": "t.ex. SPI B1, Ra 0.4, anodiserad",
+      "targetDate": "Önskad leverans",
+      "targetDatePh": "t.ex. inom 10 veckor",
+      "description": "Teknisk beskrivning",
+      "descriptionPh": "Detaljens funktion, kritiska egenskaper, årsvolym, befintliga verktyg, standarder att uppfylla…",
+      "filesTitle": "Ritningsfiler",
+      "filesNote": "Filerna laddas inte upp till denna webbplats. Bifoga STEP-, IGES-, STL-, DWG-, DXF- eller PDF-filer i det e-postmeddelande vi förbereder åt dig.",
+      "submit": "Förbered min förfrågan",
+      "required": "Obligatoriskt",
+      "errorRequired": "Detta fält är obligatoriskt.",
+      "errorEmail": "Ange en giltig e-postadress i tjänsten.",
+      "handoffTitle": "Din förfrågan är klar – välj hur du skickar den",
+      "handoffLead": "Inget har skickats ännu. Skicka den via e-post eller WhatsApp; referensnumret gör ditt projekt spårbart.",
+      "referenceLabel": "Referens",
+      "sendEmail": "Skicka via e-post",
+      "sendWhatsapp": "Skicka via WhatsApp",
+      "attachNote": "Bifoga dina 3D- och 2D-filer i e-postmeddelandet innan du skickar.",
+      "composedNote": "Förfrågetexten skrivs på engelska så att våra ingenjörer kan hantera den utan dröjsmål.",
+      "edit": "Redigera uppgifter",
+      "copy": "Kopiera förfrågetexten",
+      "copied": "Kopierad"
+    }
+  },
+  "footer": {
+    "blurb": "Precisionsformverktyg, konform kylning, stansverktyg, CNC-bearbetning och metall-3D-utskrift för industriella OEM-tillverkare i Europa, Nordamerika och övriga världen.",
+    "divisionsTitle": "Kapacitet",
+    "companyTitle": "Företaget",
+    "contactTitle": "Kontakt",
+    "languagesTitle": "Språk",
+    "rights": "Alla rättigheter förbehållna.",
+    "note": "Offerter utfärdas per projekt. Tekniska uppgifter på denna webbplats bekräftas i offerten för varje order."
+  },
+  "notFound": {
+    "eyebrow": "Fel 404",
+    "title": "Sidan finns inte.",
+    "lead": "Sidan kan ha flyttats eller länken är ofullständig. Använd navigeringen eller fråga oss direkt – en ingenjör svarar.",
+    "cta": "Gå till startsidan"
+  }
+}

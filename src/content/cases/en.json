@@ -1,0 +1,94 @@
+{
+  "items": {
+    "conformal-cooling-insert": {
+      "title": "Conformal cooling insert for a thick-wall automotive connector housing",
+      "sector": "Automotive — connector housing",
+      "summary": "A thick-walled PA66-GF30 housing cooled by two straight drilled circuits: 38 s cycle, visible sink marks on the outer face and warpage on the 92 mm flange.",
+      "scope": "Replace the conventional core insert with a printed conformal insert while keeping the existing mold base and standard components.",
+      "challenge": "Heat was concentrated in three bosses and the core tip. Drilled channels had to stay far enough from the bosses to keep enough steel wall, so those areas cooled last. The part was ejected while its core was still hot, and warpage was measured 24 h after molding.",
+      "approach": "A thermal review confirmed the three bosses and the core tip as hot spots. The core insert was redesigned with a conformal circuit that follows each boss at a constant distance and loops around the core tip. The insert was printed in tool steel, stress relieved, finish-machined and fitted into the unchanged mold base.",
+      "verification": "Flow and pressure test of the new circuit, CMM verification of the insert, tryout with mold-temperature and cycle recording, and part measurement 24 h after molding.",
+      "outcome": "Cycle time was reduced by roughly a fifth at equal part temperature at ejection. Sink marks on the outer face disappeared and the flange warpage measured inside the drawing tolerance on the samples inspected.",
+      "specs": [
+        "Mold base and standard components: unchanged",
+        "Printed tool steel insert, stress-relieved and finished conventionally",
+        "Effect class: cycle time −20 %, warpage inside drawing tolerance"
+      ]
+    },
+    "multi-cavity-injection-mold": {
+      "title": "Eight-cavity hot-runner mold for a diagnostic housing",
+      "sector": "Medical & diagnostics — consumable housing",
+      "summary": "An eight-cavity valve-gated mold for a diagnostic housing with a sealing face that had to stay flat, and a parting line that had to stay flash-free.",
+      "scope": "New eight-cavity hot-runner mold, valve gated, with a documented process window and dimensional report for every cavity.",
+      "challenge": "The sealing face carried a flatness requirement of 0.05 mm with a no-flash condition on the parting line. The available press limited the mold footprint, and the gate positions had to keep gate vestige away from a visible surface.",
+      "approach": "DFM flagged three points: a draft deficit on one internal wall, a weld line crossing the sealing area and a gate position that would leave vestige on a cosmetic face. Part and gate layout were adjusted with the customer. The mold was built with hardened hot-work steel cavity inserts, wire-cut parting geometry, fine venting and sequential valve gates.",
+      "verification": "Two trial rounds with a process-window study on melt temperature, mold temperature and hold pressure. Twelve critical features were measured on five parts per cavity; flatness and flash were checked on every cavity.",
+      "outcome": "The process window was documented and the part was released after the second trial. The mold ships with a setup sheet and inspection report that reference the same cavity numbering used by the customer's press.",
+      "specs": [
+        "8 cavities, sequential valve gating, hot runner",
+        "Hardened hot-work steel cavity inserts, wire-cut parting",
+        "12 critical features reported for each of the 8 cavities"
+      ]
+    },
+    "progressive-stamping-die": {
+      "title": "Progressive stamping die for a 0.4 mm stainless connector shield",
+      "sector": "Electrical — connector shield",
+      "summary": "A four-bend stainless shield on an 8 mm strip: burr height, bend angle and an unmarked visible face had to be held from the first stroke.",
+      "scope": "New progressive die, strip layout to first-off approval, with a wear-part list for maintenance in the customer's own press.",
+      "challenge": "0.4 mm stainless strip with four bends, two of them on a tight radius, a burr limit and a cosmetic face that could not show feed or carrier marks. Spring-back had to be compensated in the stations rather than corrected by trial and error.",
+      "approach": "The strip was laid out in eight stations with a carrier concept that keeps the feed on the non-visible side. Bending was split into staged stations with spring-back compensation; punches and inserts were made in powder-metallurgy high-speed steel, and the die set was built around the customer's press data.",
+      "verification": "First-off part measured against the drawing, burr height checked on ten parts, bend angles measured on both critical bends, and a 2,000-stroke trial run with strip photographs.",
+      "outcome": "One station adjustment was needed after the first strokes; the die then ran the full 2,000-stroke trial without re-sharpening and shipped with first-off parts and a wear-part list.",
+      "specs": [
+        "0.4 mm stainless strip, 8 stations, carrier on the non-visible side",
+        "Burr height and bend angle reported on first-off parts",
+        "PM high-speed steel punches and inserts"
+      ]
+    },
+    "five-axis-cnc-housing": {
+      "title": "Five-axis machined manifold housing with fourteen cross-drilled channels",
+      "sector": "Industrial equipment — fluidics",
+      "summary": "A 6061-T6 manifold housing with intersecting internal channels, a true-position requirement on the port pattern and a sealing face that had to hold pressure.",
+      "scope": "Machining of 1 to 25 parts from billet, with a CMM report and a leak test on every part.",
+      "challenge": "Deep pockets with a 5:1 depth-to-width ratio, fourteen intersecting channels that needed deburring, a true-position requirement on the port pattern and a sealing face with 0.02 mm flatness. The batch size did not justify dedicated fixtures.",
+      "approach": "The process plan used two setups on a five-axis machine: a dovetail fixture giving access to five faces, then an inside operation for the sealing features. Intersecting channels were deburred with long-reach tooling and checked with a borescope before the second operation.",
+      "verification": "CMM report on the port pattern, pocket depths and sealing faces; surface roughness checked on the sealing face; leak test at 6 bar for three minutes on every part.",
+      "outcome": "The first article was approved after one correction of the deburring routine. The two-setup plan removed a third setup, and the batch shipped with a per-part CMM report and material certificate.",
+      "specs": [
+        "6061-T6 billet, two setups on five-axis machining",
+        "Port pattern and sealing face reported by CMM",
+        "Leak test 6 bar / 3 min on every part"
+      ]
+    },
+    "metal-printed-insert": {
+      "title": "Metal-printed core insert for a narrow core between deep ribs",
+      "sector": "Consumer electronics — structural frame",
+      "summary": "A 3.2 mm wide core between four deep ribs could not be cooled by drilling. Printing the insert allowed channels to run close to the cavity surface and follow the ribs.",
+      "scope": "Printed core insert in a hybrid mold: printed cooling geometry, conventional mold base and standard components.",
+      "challenge": "The core was 3.2 mm wide and 28 mm tall with ribs on both sides. A conventional baffle left the rib roots too hot, causing sticking at ejection, while drilling closer to the surface would have left too little steel in the core.",
+      "approach": "Two parallel conformal channels were routed along the rib height, held at a constant distance from the cavity surface with a defined wall between them. The insert was printed in 1.2709 tool steel, stress relieved and finish-machined to fit the existing mold base.",
+      "verification": "Pressure test of both circuits, section check of the first insert to document wall thickness, CMM verification of the insert geometry and a tryout comparison against the previous cycle.",
+      "outcome": "The rib-root sticking was resolved and the cycle class improved by about a quarter. The section report documented the wall thickness achieved between channel and cavity, which the customer filed with the tool documentation.",
+      "specs": [
+        "Core 3.2 mm wide, 28 mm tall, ribs on both sides",
+        "Two parallel conformal channels following the rib height",
+        "1.2709 tool steel, stress-relieved, conventionally finished"
+      ]
+    },
+    "integrated-tooling-program": {
+      "title": "Integrated tooling programme: mold, printed insert, spare inserts and trial fixture",
+      "sector": "Automotive & industrial — multi-part programme",
+      "summary": "One programme combining a four-cavity mold, a printed cooling insert, machined spare inserts and a trial fixture — all needed in the same week inside a fixed press window.",
+      "scope": "Coordinated production of tooling and components under a single job number and a single document set.",
+      "challenge": "The customer's press window was fixed and could not move. Tooling, printed insert, spare inserts and the trial fixture had to arrive together, and the customer's validation team required documentation in their own format.",
+      "approach": "One route card for the whole programme. Printed inserts were scheduled before the mold base so they would not sit on the critical path; spare inserts were machined on the same datum scheme; the fixture was modelled from the same 3D data. Weekly status reports with photographs kept the customer's engineers informed.",
+      "verification": "Per-part inspection reports, a tryout for each cavity, and approval gates agreed in advance: DFM, design, first-off part and shipment photographs.",
+      "outcome": "All items reached tryout in the same week and the press window was met. The customer received one documentation pack referencing a single job number.",
+      "specs": [
+        "4-cavity mold, printed cooling insert, 2 machined spare inserts, 1 trial fixture",
+        "Common datum scheme across all components",
+        "One job number, one document set, weekly status reports"
+      ]
+    }
+  }
+}

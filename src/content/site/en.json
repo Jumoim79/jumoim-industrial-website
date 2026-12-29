@@ -1,0 +1,924 @@
+{
+  "meta": {
+    "pages": {
+      "home": {
+        "title": "JUMOIM | Precision Injection Molds, Stamping Dies & Machined Parts",
+        "description": "JUMOIM builds precision plastic injection molds with conformal cooling, metal stamping dies, CNC-machined parts and metal 3D printed components for industrial OEMs in Europe and North America."
+      },
+      "plasticMold": {
+        "title": "Precision Plastic Injection Molds | JUMOIM",
+        "description": "Injection mold design and manufacturing: multi-cavity, hot runner, 2K and tight-parting molds with DFM review, in-house conformal cooling inserts, documented tryout and dimensional reporting."
+      },
+      "conformalCooling": {
+        "title": "Conformal Cooling Molds | JUMOIM",
+        "description": "Conformal cooling inserts and cores with printed cooling channels that follow the part geometry — shorter cycles, lower warpage and fewer sink marks. Designed, printed and finished in-house."
+      },
+      "metalMold": {
+        "title": "Precision Metal Stamping Dies | JUMOIM",
+        "description": "Progressive, compound and transfer stamping dies for sheet metal: blanking, forming, bending and trimming, with strip layout, die design, tryout and part inspection."
+      },
+      "cnc": {
+        "title": "CNC Machining of Precision Metal & Plastic Parts | JUMOIM",
+        "description": "3, 4 and 5-axis CNC milling and turning for tight-tolerance housings, inserts, plates and prototypes in aluminium, stainless, tool steel, copper alloys and engineering plastics."
+      },
+      "metal3d": {
+        "title": "Metal 3D Printing (LPBF) | JUMOIM",
+        "description": "Laser powder bed fusion for conformal cooling mold inserts, light-weighted structures and functional metal parts, with stress relief, machining, polishing and inspection in-house."
+      },
+      "capabilities": {
+        "title": "Manufacturing Capabilities | JUMOIM",
+        "description": "How JUMOIM works: CNC milling, EDM, wire EDM, grinding, metal 3D printing, polishing, assembly and metrology — plus the file formats, documentation and project workflow we use."
+      },
+      "quality": {
+        "title": "Quality Control & Inspection | JUMOIM",
+        "description": "Quality is planned at DFM stage and verified before shipment: incoming material checks, in-process inspection, CMM and vision measurement, tryout validation and full documentation per order."
+      },
+      "about": {
+        "title": "About JUMOIM | Precision Tooling & Manufacturing Partner",
+        "description": "JUMOIM is a China-based precision tooling and manufacturing partner for industrial OEMs in Europe and North America, with English-speaking engineering communication from DFM to delivery."
+      },
+      "cases": {
+        "title": "Engineering Application Studies | JUMOIM",
+        "description": "Six application studies showing how JUMOIM approaches injection molds, conformal cooling, stamping dies, CNC machining and metal 3D printing problems — method, parameters and outcome."
+      },
+      "contact": {
+        "title": "Request an Engineering Quote | JUMOIM",
+        "description": "Send your drawings, material, quantity and tolerance requirements. JUMOIM replies with a manufacturability review and quotation — by email or WhatsApp, handled by an engineer."
+      }
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "capabilities": "Capabilities",
+    "quality": "Quality",
+    "cases": "Case Studies",
+    "company": "Company",
+    "plasticMold": "Precision Plastic Mold",
+    "conformalCooling": "Conformal Cooling Mold",
+    "metalMold": "Precision Metal Mold",
+    "cnc": "CNC Machining",
+    "metal3d": "Metal 3D Printing",
+    "allCapabilities": "Manufacturing Capabilities",
+    "about": "About JUMOIM",
+    "contact": "Contact & RFQ",
+    "quote": "Request a Quote",
+    "menu": "Menu"
+  },
+  "common": {
+    "home": "Home",
+    "explore": "Explore",
+    "learnMore": "Learn more",
+    "requestQuote": "Request an Engineering Quote",
+    "whatsapp": "WhatsApp an engineer",
+    "emailUs": "Email engineering",
+    "viewAllCases": "View all application studies",
+    "readStudy": "Read the study",
+    "breadcrumb": "Breadcrumb",
+    "skip": "Skip to main content",
+    "responseNote": "First engineering response within one business day (Mon–Sat, UTC+8).",
+    "relatedPages": "Related capabilities",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "close": "Close",
+    "language": "Language",
+    "switchLanguage": "Switch language",
+    "confidential": "Drawings stay confidential. NDA available before you share files.",
+    "formatsLabel": "Files we work from"
+  },
+  "divisions": {
+    "plasticMold": {
+      "name": "Precision Plastic Mold",
+      "summary": "Injection molds designed, machined, fitted and trialled under one roof — from a single-cavity bridge tool to a multi-cavity hot-runner production mold.",
+      "points": ["Multi-cavity & family molds", "Hot runner & 2K systems", "Tight parting-line and burr control"]
+    },
+    "conformalCooling": {
+      "name": "Conformal Cooling Mold",
+      "summary": "Printed cooling channels that follow the part geometry instead of straight drilled lines — the core of our tooling technology.",
+      "points": ["Printed inserts and cores", "Cycle time and warpage analysis", "Hybrid conventional / printed tooling"]
+    },
+    "metalMold": {
+      "name": "Precision Metal Mold",
+      "summary": "Progressive, compound and transfer stamping dies for sheet metal, from strip layout to first-off part approval.",
+      "points": ["Progressive & compound dies", "Blanking, forming, bending, trimming", "Die maintenance and spare punches"]
+    },
+    "parts": {
+      "name": "Precision Parts Manufacturing",
+      "summary": "Two complementary routes for metal parts: subtractive CNC machining and additive metal 3D printing — often combined in one component.",
+      "points": ["3 / 4 / 5-axis CNC", "Metal LPBF 3D printing", "Prototype and low-volume production"]
+    },
+    "cnc": {
+      "name": "CNC Machining",
+      "summary": "Milled and turned parts in aluminium, stainless, tool steel, copper alloys and engineering plastics, held to tight tolerances and documented.",
+      "points": ["5-axis simultaneous milling", "Precision turning & mill-turn", "Surface finishing coordination"]
+    },
+    "metal3d": {
+      "name": "Metal 3D Printing",
+      "summary": "Laser powder bed fusion for conformal cooling inserts, complex geometries and functional metal parts, finished on our own machines.",
+      "points": ["Conformal cooling inserts", "Topology-optimised parts", "Stress relief, machining & polishing"]
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Precision tooling & advanced manufacturing",
+      "title": "Molds, dies and precision parts, engineered to your drawings.",
+      "lead": "JUMOIM is a China-based manufacturing partner for industrial OEMs in Europe and North America. We build precision injection molds — with conformal cooling as our core technology — stamping dies, CNC-machined parts and metal 3D printed components, with English-speaking engineering support from DFM to shipment.",
+      "bullets": [
+        "DFM review on your STEP and 2D drawings before we quote",
+        "Conformal cooling inserts printed and finished in-house",
+        "One project engineer accountable from kick-off to delivery"
+      ],
+      "imageAlt": "Precision injection mold insert on a machining table"
+    },
+    "statLabels": [
+      "Precision tolerance on critical fits, confirmed on your drawing",
+      "Target first engineering response to your RFQ",
+      "Core divisions: plastic molds, metal dies, precision parts",
+      "Of critical dimensions measured and reported before shipment"
+    ],
+    "capabilities": {
+      "eyebrow": "01 — Core capabilities",
+      "title": "Three manufacturing divisions, one engineering team",
+      "lead": "Every project starts with a manufacturability review, not a price list. Choose the division your part needs — or send the drawing and we will tell you which route is most economical."
+    },
+    "process": {
+      "eyebrow": "02 — How we work",
+      "title": "From drawing to delivery, in six controlled steps",
+      "lead": "You always know which step your project is at, who is working on it and what document comes next.",
+      "steps": [
+        { "title": "Drawing & requirement review", "text": "We read your 3D and 2D files, volume, material and standards, then list every open point in writing." },
+        { "title": "DFM & quotation", "text": "A manufacturability report with risks and alternatives, plus a line-item quotation — not a single lump price." },
+        { "title": "Tooling or process design", "text": "Mold or die design, strip layout, cooling concept and machining plan, issued for your approval before steel is cut." },
+        { "title": "Precision manufacturing", "text": "CNC milling, EDM, wire EDM, grinding and metal 3D printing in-house, with in-process checks at each operation." },
+        { "title": "Inspection & tryout", "text": "CMM and vision measurement, tryout with parameter log, corrections until the part meets the drawing." },
+        { "title": "Delivery & documentation", "text": "Tool drawings, material certificates, inspection report, spare-part list and packing list — export-ready." }
+      ]
+    },
+    "advantages": {
+      "eyebrow": "03 — Why JUMOIM",
+      "title": "Engineering discipline you can audit",
+      "lead": "We do not compete on slogans. These are the working practices that make a Chinese toolmaker safe to buy from in Europe and North America.",
+      "items": [
+        { "title": "One engineer, one point of contact", "text": "A single project engineer owns your job from DFM to shipment and answers in English — no sales hand-off." },
+        { "title": "Conformal cooling in-house", "text": "We design, print and finish printed inserts ourselves, so the technology is applied where it pays off — not sold by default." },
+        { "title": "Decisions documented", "text": "DFM findings, design changes, tryout parameters and inspection results are written down and shared with you." },
+        { "title": "Built for export", "text": "Incoterms, packing, labelling and documentation are prepared for EU and North American customs and carrier requirements." }
+      ]
+    },
+    "industries": {
+      "eyebrow": "04 — Industries",
+      "title": "Where our molds and parts run",
+      "items": [
+        { "title": "Automotive", "text": "Interior trim, under-hood components, electronic housings, structural brackets — including Tier-1 programme support." },
+        { "title": "Medical & diagnostics", "text": "Disposables, diagnostic housings, fluidic parts and precision tooling with documented validation." },
+        { "title": "Consumer electronics", "text": "Enclosures, connectors and precision optics holders where cosmetic defects are not acceptable." },
+        { "title": "Industrial equipment", "text": "Housings, gears, seals, manifolds and automation parts produced to the drawing or repaired from worn tooling." },
+        { "title": "Packaging", "text": "Caps, closures, thin-wall containers and high-cavitation tools built for cycle stability." },
+        { "title": "Energy & electrical", "text": "Insulators, busbar parts, connectors and heat-management components in engineering plastics and copper alloys." }
+      ]
+    },
+    "cases": {
+      "eyebrow": "05 — Selected work",
+      "title": "Engineering application studies",
+      "lead": "How we approach real engineering problems in each process: the constraint, the decision, the verification, the result."
+    },
+    "quality": {
+      "eyebrow": "06 — Quality",
+      "title": "Measured, documented, traceable",
+      "lead": "Quality is designed into the DFM stage and proven before the shipment leaves. Every order gets a documentation package, whether or not you ask for it.",
+      "points": [
+        "Incoming check of steel, inserts and standards against the certificate",
+        "In-process inspection after each critical operation, recorded on the route card",
+        "CMM, vision and surface measurement of every critical feature",
+        "Tryout / first-off validation with parameter log and sample report"
+      ],
+      "cta": "See how we inspect"
+    },
+    "cta": {
+      "eyebrow": "Start a project",
+      "title": "Have a drawing? Get an engineering review first.",
+      "lead": "Send your files, material, quantity and tolerance. You get a manufacturability opinion and a line-item quotation — not an automated price."
+    }
+  },
+  "pages": {
+    "plasticMold": {
+      "hero": {
+        "eyebrow": "Precision plastic mold",
+        "title": "Injection molds built to run — reliably, and to the drawing.",
+        "lead": "From a single-cavity bridge tool to a multi-cavity hot-runner production mold: we design, machine, fit, wire, trial and document the tool before it ships."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "A mold is a production asset, not a machining order",
+          "body": [
+            "Before steel is cut we review your part for draft, wall thickness, shrinkage, gate position, ejection and steel-safe tolerances — and put the findings in writing together with the quotation.",
+            "Machining, EDM, wire EDM, grinding, fitting and tryout run under one roof, so accountability does not disappear between subcontractors. When an insert benefits from conformal cooling, we print it in-house and finish it conventionally."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Mold types we build",
+          "items": [
+            { "title": "Multi-cavity production molds", "text": "Balanced runner layouts with engineered steels for long production runs and stable part quality." },
+            { "title": "Hot runner & 2K systems", "text": "Hot-tip and valve-gate systems, two-component and overmolding configurations with heat management planned at design stage." },
+            { "title": "Tight-tolerance precision parts", "text": "Molds for medical, electronic and optical components where flatness, cavity accuracy and parting-line burr are critical." },
+            { "title": "Prototype & bridge tooling", "text": "Fast, economical tool for functional validation before you commit to production steel." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typical capability envelope",
+          "note": "Values are confirmed against your drawing in the quotation — we never quote a tolerance we cannot measure.",
+          "rows": [
+            { "k": "Mold size", "v": "Planned per press tonnage and part size" },
+            { "k": "Cavitation", "v": "Single cavity to multi-cavity and family molds" },
+            { "k": "Tolerance on critical fits", "v": "±0.01 mm class, confirmed per drawing" },
+            { "k": "Surface finish", "v": "Polished, textured (VDI / SPI) or as specified" },
+            { "k": "Runner systems", "v": "Cold runner, hot runner, valve gate, 2K" },
+            { "k": "Steel grades", "v": "P20 · 718H · NAK80 · S136 · H13 and equivalents" },
+            { "k": "Tryout", "v": "T1 sample, dimensional report and parameter log before shipment" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "How the project runs",
+          "items": [
+            { "title": "Drawing & requirement review", "text": "Your 3D/2D files, resin, volumes and standards are checked and open questions raised in writing." },
+            { "title": "DFM & quotation", "text": "Manufacturability report with risk points, gate and cooling proposal and a line-item quotation." },
+            { "title": "Mold design & approval", "text": "Full 3D mold design covering parting, ejection, cooling, venting and steel-safe tolerances, issued for your approval." },
+            { "title": "Machining, EDM & fitting", "text": "Core and cavity machined and finished in-house; inserts printed where conformal cooling pays off." },
+            { "title": "Tryout & tuning", "text": "T1 trial, sample measurement and parameter tuning until the part meets the drawing." },
+            { "title": "Documentation & shipment", "text": "Tool drawings, tryout report, dimensional report, spare-part list and packing list." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Resins and materials we mold",
+          "items": [
+            { "title": "Engineering resins", "items": ["ABS / PC-ABS", "PA6 and PA66 (GF-filled)", "POM", "PBT / PET", "PP / PE"] },
+            { "title": "High-performance resins", "items": ["PEEK / PEI", "PPS", "LCP", "TPU / TPE", "PA with flame retardants"] },
+            { "title": "Multi-material", "items": ["Hard-soft 2K combinations", "Insert molding", "Metal-to-plastic overmolding"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Verification before shipment",
+          "items": [
+            "Steel and heat-treatment certificates from the mill or processor",
+            "Full dimensional report from CMM and vision measurement on critical features",
+            "T1 sample run with parameter log and sample photographs",
+            "Water-line pressure and leak test",
+            "Clamping, ejection and interlock function check"
+          ],
+          "note": "Quality management documentation is issued per order. If your programme requires a specific certification, name it in the RFQ and we will confirm the scope in the quotation."
+        },
+        {
+          "type": "checklist",
+          "title": "Typical applications",
+          "items": [
+            "Automotive interior and under-hood components",
+            "Medical disposables and diagnostic housings",
+            "Consumer electronic enclosures and connectors",
+            "Packaging caps, closures and thin-wall containers",
+            "Industrial valves, seals and pump components"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Frequently asked questions",
+          "items": [
+            { "q": "Do you design the mold, or build from our mold design?", "a": "Both. We can take your released 3D part and design the mold around it, or manufacture to your complete mold design — and in both cases we return a manufacturability review." },
+            { "q": "How are our drawings protected?", "a": "Project files are kept in access-controlled folders, used only for your project, and never shared with third parties. We sign an NDA on request before receiving data." },
+            { "q": "Can you support the mold once it is in Europe?", "a": "Yes. The tool ships with a spare-part list and maintenance guidance, and we support troubleshooting remotely by video or email; on-site support is agreed per project." }
+          ]
+        }
+      ]
+    },
+    "conformalCooling": {
+      "hero": {
+        "eyebrow": "Core technology",
+        "title": "Conformal cooling: let the channel follow the heat.",
+        "lead": "Drilled water lines only go straight. Printed channels go where the heat is — around cores, under hot spots and into deep ribs — so the part cools evenly and the cycle gets shorter."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Why it changes the economics of a mold",
+          "body": [
+            "Conventional cooling is limited by straight drilling: every channel keeps its distance from the cavity surface, hot spots cool last and the part is ejected while it is still shrinking. The results are longer cycles, warpage, sink marks and residual stress.",
+            "A conformal channel keeps an almost constant distance to the cavity wall. The mold cools uniformly, the cycle is often significantly shorter, and dimensional stability of the part improves. In many programmes the extra cost of the printed insert is repaid by cycle time within the first production run."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Three ways we apply it",
+          "items": [
+            { "title": "Printed conformal inserts", "text": "The core or cavity insert is built in metal by laser powder bed fusion with the cooling circuit integrated — the strongest option for hot cores and deep features." },
+            { "title": "Hybrid tooling", "text": "Printed inserts combined with conventional machined mold base and standard components: conformal cooling where it pays, proven standard parts everywhere else." },
+            { "title": "Redesigned conventional cooling", "text": "When printing is not justified, we optimise baffles, bubblers, conformal sleeves and heat pipes and show you the thermal comparison before you decide." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "How a conformal cooling project runs",
+          "items": [
+            { "title": "Thermal review", "text": "We examine wall thickness, hot spots and the cooling-related defects you report, and estimate the cycle-time benefit." },
+            { "title": "Cooling design", "text": "Channel layout follows the cavity surface with a defined distance and minimum wall thickness between circuits, checked for printability." },
+            { "title": "Printing", "text": "The insert is printed in the appropriate tool steel, stress-relieved and checked for internal channel integrity and flow." },
+            { "title": "Finish machining", "text": "Printed insert is machined, ground, fitted and polished to the same standard as a conventional insert." },
+            { "title": "Tryout & validation", "text": "Cooling flow and pressure are tested, then T1 samples and cycle data are compared against the target set with you." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Design rules we work to",
+          "note": "Final values are fixed in the cooling design review for each project.",
+          "rows": [
+            { "k": "Channel position", "v": "Follows the cavity surface at an even distance wherever geometry allows" },
+            { "k": "Minimum wall between channels", "v": "Defined per material and pressure, checked before printing" },
+            { "k": "Channel section", "v": "Round or free-form section chosen for flow and printability" },
+            { "k": "Circuit layout", "v": "Series, parallel or conformal baffle concept, balanced for uniform flow" },
+            { "k": "Materials", "v": "Tool steels suited to powder bed fusion, matched to resin, pressure and volume" },
+            { "k": "Verification", "v": "Flow and pressure test, part measurement, cycle comparison against conventional cooling" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "What you receive",
+          "items": [
+            "Cooling concept comparison: conventional versus conformal, with the expected effect",
+            "Channel layout drawing and printability check",
+            "Print and post-process records for the insert",
+            "Flow and pressure test record",
+            "Tryout report with cycle time and part measurement results"
+          ]
+        },
+        {
+          "type": "list" ,
+          "title": "Where conformal cooling pays off most",
+          "items": [
+            "Thick-walled parts with sink marks and internal voids",
+            "Deep cores, tall ribs and narrow cores that are hard to cool",
+            "Parts with tight flatness and warpage requirements",
+            "High-volume programmes where a few seconds of cycle time matter",
+            "Engineering resins that need uniform mold temperature for consistent properties"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Frequently asked questions",
+          "items": [
+            { "q": "When is conformal cooling not worth it?", "a": "When the part is thin-walled and simple, when the tool has no hot spots, or when volume is very low. We will tell you so and propose the cheaper conventional solution instead." },
+            { "q": "Are printed inserts less durable than machined ones?", "a": "A printed insert is stress-relieved, machined and polished like any other insert. For demanding applications it can show shorter life than forged steel, so we recommend it where cooling benefit outweighs that, and specify the material accordingly." },
+            { "q": "Can you retrofit conformal cooling into an existing mold?", "a": "Often yes. If the mold construction allows a printed insert in place of the conventional core, we assess the existing tool first and quote a retrofit." }
+          ]
+        }
+      ]
+    },
+    "metalMold": {
+      "hero": {
+        "eyebrow": "Precision metal mold",
+        "title": "Stamping dies that hold tolerance over the whole campaign.",
+        "lead": "Progressive, compound and transfer dies for sheet metal: we start from the strip layout and end with a first-off part that passes your dimensional report."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Die engineering before die making",
+          "body": [
+            "A stamping problem is usually decided in the strip layout: material utilisation, progression, station sequence and the forces that reach the press. We develop the layout and check forming feasibility first, then build the die around it.",
+            "Inserts, punches, die plates and components are machined, hardened, wire-cut and fitted in-house, so the die we ship is the die we trialled."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Die types we build",
+          "items": [
+            { "title": "Progressive dies", "text": "Multi-station dies for blanking, piercing, forming, bending and trimming with a defined progression and strip carrier design." },
+            { "title": "Compound dies", "text": "Blank and form in one stroke — when flatness, concentricity and burr height matter on round or symmetric parts." },
+            { "title": "Forming & bending dies", "text": "Sequential bending, deep drawing and restrike operations with spring-back compensation planned from the first layout." },
+            { "title": "Die maintenance & spares", "text": "Replacement punches, inserts, springs and wear parts for existing dies — manufactured from your worn-part sample or drawing." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typical capability envelope",
+          "note": "Final values are fixed per project after reviewing your drawing and press data.",
+          "rows": [
+            { "k": "Material", "v": "Cold-rolled, galvanised and stainless sheet, copper and aluminium alloys" },
+            { "k": "Sheet thickness", "v": "Thin sheet up to heavy-gauge forming, confirmed per part" },
+            { "k": "Die size", "v": "Planned per press tonnage and bed size" },
+            { "k": "Stations", "v": "Single station to multi-station progressive layouts" },
+            { "k": "Die steels", "v": "D2, SKD11, Cr12MoV, DC53 and powder-metallurgy grades where wear demands it" },
+            { "k": "Tryout", "v": "First-off part with dimensional report and strip photos before shipment" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "How the project runs",
+          "items": [
+            { "title": "Part & process review", "text": "We read the part drawing and press data, check feasibility and propose a process plan." },
+            { "title": "Strip layout & DFM", "text": "Material utilisation, progression, station sequence and force balance, with risk points listed." },
+            { "title": "Die design & approval", "text": "Full 3D die design: punches, strippers, inserts, guidance, ejection and sensing, issued for your approval." },
+            { "title": "Machining & assembly", "text": "CNC, EDM, wire EDM, grinding and heat treatment with in-process checks on critical fits." },
+            { "title": "Tryout & first-off approval", "text": "Trial in a press, first-off part measurement, adjustment and sign-off before shipment." },
+            { "title": "Documentation & delivery", "text": "Die drawings, component list, tryout report, wear-part list and packing list." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Verification before shipment",
+          "items": [
+            "First-off part dimensional report against the drawing",
+            "Burr height, flatness and bend angle checked on critical features",
+            "Die steel and heat-treatment certificates",
+            "Function check of stripper, ejector, sensor and safety components",
+            "Wear-part list with recommended spares"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Typical applications",
+          "items": [
+            "Automotive brackets, clamps and structural sheet parts",
+            "Electrical contacts, busbars and connector shields",
+            "Enclosures, covers and chassis parts",
+            "Medical device sheet components",
+            "Household appliance and HVAC parts"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Frequently asked questions",
+          "items": [
+            { "q": "Do you need our press data?", "a": "Yes, ideally: tonnage, bed size, stroke, shut height and feed direction. With that we can design the die to your press instead of asking your press to fit our die." },
+            { "q": "Can you copy an existing die?", "a": "Yes — from drawings, from photographs and measurements of the die, or from worn samples. Wear parts and spare punches are a routine order for us." },
+            { "q": "How is tryout handled when we are overseas?", "a": "We trial in-house, send you first-off parts, measurements, strip photographs and video of the run, and you approve before shipment." }
+          ]
+        }
+      ]
+    },
+    "cnc": {
+      "hero": {
+        "eyebrow": "Precision parts manufacturing",
+        "title": "CNC machining for parts that have to fit the first time.",
+        "lead": "3, 4 and 5-axis milling and precision turning for housings, inserts, plates, manifolds and prototypes — in metal and engineering plastics, with a measured report, not a promise."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Machining that is planned, not improvised",
+          "body": [
+            "Every job starts with a process plan: how the part is held, which features are machined in which operation, where the datum is, and which tolerance actually needs the effort. That planning is what keeps cost down without risking function.",
+            "We machine mold inserts and dies in the same shop, so the same fixtures, tooling and inspection habits apply to customer parts as to our own tooling."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Processes",
+          "items": [
+            { "title": "3 / 4 / 5-axis milling", "text": "Prismatic parts, pockets, contoured surfaces and multi-face features with simultaneous 5-axis capability for complex geometry." },
+            { "title": "Precision turning & mill-turn", "text": "Shafts, bushings, fittings and threaded components, with milling and drilling on the same setup where it helps accuracy." },
+            { "title": "EDM & wire EDM", "text": "Deep ribs, sharp internal corners and hardened inserts — the operations milling cannot reach." },
+            { "title": "Surface finishing", "text": "Grinding, lapping, polishing, anodising, plating and passivation coordinated with qualified finishing partners." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typical capability envelope",
+          "note": "Values are confirmed per drawing and material in the quotation.",
+          "rows": [
+            { "k": "Tolerance", "v": "±0.01 mm class on critical features, confirmed per drawing" },
+            { "k": "Surface roughness", "v": "Down to mirror-polished surfaces on request" },
+            { "k": "Minimum batch", "v": "One part — prototypes are routine work for us" },
+            { "k": "Max part size", "v": "Planned per machine envelope and part geometry" },
+            { "k": "Materials", "v": "Aluminium, stainless, tool and alloy steels, copper and brass, titanium, POM, PEEK, PTFE, PPS" },
+            { "k": "Inspection", "v": "CMM, vision and surface measurement with a dimensional report" }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Materials we machine",
+          "items": [
+            { "title": "Aluminium", "items": ["6061-T6", "7075-T6", "5083", "2024"] },
+            { "title": "Steel", "items": ["1045 / C45", "4140", "P20", "718H", "S136", "H13", "17-4PH", "316L stainless"] },
+            { "title": "Copper alloys", "items": ["C11000 copper", "C36000 brass", "Beryllium-copper on request"] },
+            { "title": "Engineering plastics", "items": ["POM", "PA6 / PA66", "PEEK", "PTFE", "PPS", "PEI (Ultem)"] }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Documentation with every batch",
+          "items": [
+            "Dimensional report for the critical features listed on your drawing",
+            "Material certificate from the mill or stock supplier",
+            "Surface treatment and hardness records where applicable",
+            "Photographs of the finished parts and packing",
+            "Batch traceability by job number"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Typical applications",
+          "items": [
+            "Machined housings, covers and brackets",
+            "Mold inserts, cores and die components",
+            "Manifolds, blocks and fluidic parts",
+            "Shafts, bushings and precision fittings",
+            "Functional prototypes ahead of tooling"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Frequently asked questions",
+          "items": [
+            { "q": "Can you machine to a 3D model only?", "a": "Yes. Send STEP or IGES plus a note on which features are critical; if a tolerance is not specified we apply general tolerance standards and tell you which ones we assume." },
+            { "q": "Do you handle small batches and prototypes?", "a": "Yes, single parts and small batches are routine. For larger volumes we will suggest whether machining, printing or a mold is the better route." },
+            { "q": "Can you reverse-engineer a worn or broken part?", "a": "Yes. Send the part or a point cloud/scan and we will rebuild the model, agree the drawing with you and machine the replacement." }
+          ]
+        }
+      ]
+    },
+    "metal3d": {
+      "hero": {
+        "eyebrow": "Precision parts manufacturing",
+        "title": "Metal 3D printing for geometry that machining cannot reach.",
+        "lead": "Laser powder bed fusion of tool steels, stainless and specialty alloys — used mainly for conformal cooling inserts, but also for lightweight structures and hard-to-make functional parts."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Printing is a process, not a button",
+          "body": [
+            "A printed part is only as good as its build preparation and post-processing. Orientation, support strategy, shrinkage compensation and stress relief are decided before the build; machining, grinding and polishing are planned with the print.",
+            "We print in-house, which means the cooling design of your mold insert and the way it is manufactured are decided by the same engineering team."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "What we print",
+          "items": [
+            { "title": "Conformal cooling inserts & cores", "text": "The application that pays off fastest: cooling circuits integrated into the insert, printed in tool steel and finished conventionally." },
+            { "title": "Lightweight & topology-optimised parts", "text": "Lattice and hollow structures that reduce mass and inertia while keeping stiffness where the load path needs it." },
+            { "title": "Consolidated assemblies", "text": "Several machined parts merged into one printed part — fewer joints, fewer fasteners, fewer failure points." },
+            { "title": "Obsolete & hard-to-source parts", "text": "Replacement parts where drawings and tooling no longer exist, rebuilt from the worn sample." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Typical capability envelope",
+          "note": "Alloy choice, build envelope and achievable tolerance are confirmed per project.",
+          "rows": [
+            { "k": "Process", "v": "Laser powder bed fusion (LPBF / DMLS)" },
+            { "k": "Materials", "v": "1.2709 / MS1 tool steel, 316L and 17-4PH stainless, AlSi10Mg, Ti6Al4V, CoCr and others on request" },
+            { "k": "Typical accuracy", "v": "Print-accurate features machined to drawing tolerance where required" },
+            { "k": "Post-processing", "v": "Stress relief, sawing, CNC machining, grinding, polishing, surface treatment" },
+            { "k": "Quality control", "v": "Dimensional inspection, density and hardness checks, flow and pressure test for cooling inserts" },
+            { "k": "Batch size", "v": "Single inserts to small production series" }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "From model to finished part",
+          "items": [
+            { "title": "Design & build preparation", "text": "Geometry review for printability, orientation, supports, shrinkage compensation and build plate layout." },
+            { "title": "Printing", "text": "Production on LPBF machines with monitored parameters and powder traceability." },
+            { "title": "Stress relief & separation", "text": "Heat treatment to remove residual stress, then build plate separation and support removal." },
+            { "title": "Finish machining", "text": "Critical faces machined, ground or wire-cut to drawing tolerance; functional surfaces polished." },
+            { "title": "Inspection & documentation", "text": "Dimensional check, density and hardness where required, channel flow test for cooling inserts." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Good to know before you specify",
+          "items": [
+            "As-built surfaces are rough; any sealing face or fit will be machined afterwards",
+            "Thin walls, large overhangs and trapped powder need design attention — we flag it in the DFM",
+            "Printed tool steel can be heat treated to the hardness your application needs",
+            "For cooling inserts, we test channel flow and pressure before the insert goes into the mold"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Typical applications",
+          "items": [
+            "Conformal cooling inserts and cores",
+            "Complex manifolds and fluid channels",
+            "Lightweight brackets and robot-arm components",
+            "Mold and die repairs with printed replacement inserts",
+            "Low-volume functional metal parts"
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Frequently asked questions",
+          "items": [
+            { "q": "Is a printed part as strong as a machined one?", "a": "For tooling and functional parts in the right alloy and heat treatment, yes in practice; layer orientation matters, so we specify build orientation based on load direction." },
+            { "q": "What does a printed cooling insert cost compared with a machined one?", "a": "The insert costs more than a conventional insert but normally far less than the savings from a shorter cycle. We quote both options with the expected cycle effect so you can decide." },
+            { "q": "Can you finish printed parts to a mirror polish?", "a": "Yes. Printed inserts are conventionally machined and polished after heat treatment, and internal channels are flow-tested before assembly." }
+          ]
+        }
+      ]
+    },
+    "capabilities": {
+      "hero": {
+        "eyebrow": "Manufacturing capabilities",
+        "title": "One shop, one route card, one accountable team.",
+        "lead": "Processes, file formats and documentation you can expect when JUMOIM produces a mold, a die or a batch of parts for you."
+      },
+      "blocks": [
+        {
+          "type": "groups",
+          "title": "Processes in-house",
+          "items": [
+            { "title": "Machining", "items": ["3-axis CNC milling", "4 / 5-axis CNC milling", "Precision CNC turning", "Surface grinding"] },
+            { "title": "Electrical discharge", "items": ["Die-sinking EDM", "Wire EDM", "Micro-hole drilling"] },
+            { "title": "Additive", "items": ["Metal LPBF printing", "Stress relief heat treatment", "Support removal and finishing"] },
+            { "title": "Assembly & finishing", "items": ["Mold assembly and fitting", "Polishing and texturing", "Die assembly and shimming", "Surface treatment coordination"] },
+            { "title": "Metrology", "items": ["CMM measurement", "Vision measurement", "Surface roughness check", "Hardness check"] }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "File formats and project data",
+          "rows": [
+            { "k": "3D models", "v": "STEP, IGES, X_T, SolidWorks, STL" },
+            { "k": "2D drawings", "v": "DWG, DXF, PDF" },
+            { "k": "Preference", "v": "STEP or X_T with a PDF drawing showing critical dimensions and tolerances" },
+            { "k": "What we return", "v": "DFM report, design for approval, inspection report, tryout report, delivery documents" },
+            { "k": "Language", "v": "English engineering communication; RFQ can be submitted in any of our 11 site languages" }
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Working with a supplier 8,000 km away",
+          "items": [
+            { "title": "Fixed communication rhythm", "text": "Weekly status with photographs, open-point list and next milestones — no silence between kick-off and shipment." },
+            { "title": "Approval gates", "text": "DFM, design, first-off part and shipment photos each need your confirmation before the next step." },
+            { "title": "Time zone that works", "text": "We schedule calls in the overlap with European and North American mornings and answer by email within one business day." },
+            { "title": "Export logistics", "text": "Packing, marking, Incoterms and documentation prepared for EU and North American import requirements." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Documentation package per order",
+          "items": [
+            "DFM and design documents as released",
+            "Material and heat-treatment certificates",
+            "Inspection report for critical features",
+            "Tryout or first-off report with photographs",
+            "Packing list and shipping documents"
+          ],
+          "note": "Need a specific certificate, standard or report format for your quality system? State it in the RFQ and we will confirm whether we can deliver it."
+        },
+        {
+          "type": "faq",
+          "title": "Frequently asked questions",
+          "items": [
+            { "q": "What happens after I send an RFQ?", "a": "An engineer reviews your files, comes back with open questions or a manufacturability note, and then you receive a line-item quotation. The review is done by the person who will run the project." },
+            { "q": "What are your commercial terms?", "a": "Quotations are issued with Incoterms, lead time, payment terms and validity clearly stated. Typical terms and payment schedule are agreed per project at quotation stage." },
+            { "q": "Do you ship to Europe and North America?", "a": "Yes — the majority of our work is exported. We ship by air or sea with the documentation your forwarder or customs broker requires." }
+          ]
+        }
+      ]
+    },
+    "quality": {
+      "hero": {
+        "eyebrow": "Quality control & inspection",
+        "title": "Quality is planned in the DFM, then proven before shipment.",
+        "lead": "No mold, die or batch leaves our shop without measurement data. This page shows what we check, how, and which documents you receive with every order."
+      },
+      "blocks": [
+        {
+          "type": "cards",
+          "title": "Our quality principles",
+          "items": [
+            { "title": "Prevention before inspection", "text": "Most defects are decided in design and setup. DFM findings, steel-safe tolerances and in-process checks prevent scrap instead of sorting it." },
+            { "title": "Critical features named early", "text": "We agree with you which dimensions and surfaces are critical, and those are the ones measured and reported in full." },
+            { "title": "Data, not adjectives", "text": "Reports contain measured values against drawing nominal and tolerance — not statements like \"within tolerance\"." },
+            { "title": "Claims we can document", "text": "We publish only the capabilities and certifications we can support with documents. Certification scope is confirmed in each quotation." }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Inspection workflow",
+          "items": [
+            { "title": "Incoming material check", "text": "Steel, inserts, standard components and resins are checked against the order and the mill certificate before use." },
+            { "title": "In-process inspection", "text": "Critical operations are measured on the route card — after roughing, heat treatment, finishing and wire EDM." },
+            { "title": "Final dimensional inspection", "text": "CMM, vision and surface measurement of all critical features against the released drawing." },
+            { "title": "Tryout / first-off validation", "text": "T1 samples or first-off stampings are measured, compared with the drawing and documented with parameter logs." },
+            { "title": "Pre-shipment review", "text": "Documentation package, spare parts, marking and packing are checked against the checklist before the crate is closed." }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Inspection methods",
+          "rows": [
+            { "k": "Coordinate measurement", "v": "CMM for prismatic and contoured geometry, hole positions and profile" },
+            { "k": "Optical measurement", "v": "Vision measurement and profile projection for small features and 2D contours" },
+            { "k": "Surface", "v": "Roughness measurement on functional and cosmetic surfaces" },
+            { "k": "Hardness", "v": "Hardness checks on heat-treated inserts and punches" },
+            { "k": "Functional tests", "v": "Water-line pressure and leak test, flow test for conformal circuits, ejection and interlock checks" },
+            { "k": "Documentation", "v": "Dimensional report with nominal, measured and deviation values; certificates attached" }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Documents you receive",
+          "items": [
+            "Dimensional inspection report for the critical features",
+            "Material and heat-treatment certificates",
+            "Tryout / first-off report with parameter log and photographs",
+            "Mold or die drawings and spare-part list",
+            "Packing list and shipping documents"
+          ],
+          "note": "If your quality system requires a specific certificate, inspection format or first-article report, tell us in the RFQ. We confirm what we can provide before quoting."
+        },
+        {
+          "type": "faq",
+          "title": "Frequently asked questions",
+          "items": [
+            { "q": "Are you ISO 9001 certified?", "a": "Our quality system follows documented procedures for incoming inspection, in-process control and final inspection. Certification status is stated in each quotation, and documentation for your supplier qualification is provided on request." },
+            { "q": "Can you inspect to our drawing standards?", "a": "Yes — send your drawing with GD&T and the inspection requirement, and we report measured values against your datums and tolerances." },
+            { "q": "What if the first-off part does not pass?", "a": "We correct the tool and re-trial at our cost before shipment. You approve the sample before the tool or parts are released." }
+          ]
+        }
+      ]
+    },
+    "about": {
+      "hero": {
+        "eyebrow": "About JUMOIM",
+        "title": "A Chinese toolroom that works the way European buyers expect.",
+        "lead": "JUMOIM is a precision tooling and manufacturing partner for industrial OEMs. We combine in-house mold and die making, CNC machining and metal 3D printing with clear, documented, English-language project communication."
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Who we are",
+          "body": [
+            "JUMOIM produces precision plastic injection molds — including conformal cooling inserts — precision metal stamping dies, CNC-machined components and metal 3D printed parts. Our customers are industrial OEMs and Tier-1 suppliers in Europe, North America and other export markets who need tooling and parts built to their drawings, on time, with documentation they can file.",
+            "We are based in China and communicate in English. Every project has one responsible engineer, written approval gates and a documentation package at delivery — because that is what makes a supplier across the world usable rather than risky."
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "How we work",
+          "items": [
+            { "title": "Manufacturability first", "text": "We would rather tell you a design is expensive to build than find out during tryout. DFM findings are written and sent before the quotation." },
+            { "title": "Approval gates", "text": "DFM, design, first-off part and shipment photos are approved by you before the project moves on." },
+            { "title": "Documented decisions", "text": "Changes, parameters and inspection results are recorded and shared, so your quality team can audit the job." },
+            { "title": "Honest scope", "text": "If a process is better done elsewhere, or a tolerance is beyond our capability, we say so in the quotation." }
+          ]
+        },
+        {
+          "type": "groups",
+          "title": "Who does what on your project",
+          "items": [
+            { "title": "Project engineer", "text": "Your single contact: DFM, quotation, design approval, scheduling and status reports." },
+            { "title": "Tool designers & CAM programmers", "text": "Mold and die design, cooling concept, machining strategy, fixtures and cutting data." },
+            { "title": "Toolmakers & machinists", "text": "CNC, EDM, wire EDM, grinding, fitting, assembly and printing — the people who make the tool." },
+            { "title": "Quality engineer", "text": "Inspection planning, measurement, tryout documentation and the final release review." }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "Our commitments to export customers",
+          "items": [
+            "First engineering response to an RFQ within one business day (target)",
+            "Written DFM findings before the quotation",
+            "English communication with a named project engineer",
+            "Export documentation, packing and Incoterms prepared per order",
+            "Confidentiality: NDA signed before data exchange on request"
+          ]
+        }
+      ]
+    }
+  },
+  "cases": {
+    "hero": {
+      "eyebrow": "Case studies",
+      "title": "Engineering application studies",
+      "lead": "Each study shows the constraint, the engineering decision, how we verified it and what changed. They describe our method for typical problems in each process."
+    },
+    "note": {
+      "title": "About these studies",
+      "text": "These are capability illustrations, not customer records. Customer names, drawings and project data stay confidential. Project-specific records and references are shared with qualified buyers under NDA."
+    },
+    "filters": {
+      "all": "All",
+      "plasticMold": "Plastic mold",
+      "conformalCooling": "Conformal cooling",
+      "metalMold": "Metal mold",
+      "cnc": "CNC machining",
+      "metal3d": "Metal 3D printing",
+      "integrated": "Integrated programme"
+    },
+    "labels": {
+      "scope": "Scope",
+      "challenge": "Engineering challenge",
+      "approach": "Manufacturing approach",
+      "verification": "Verification",
+      "outcome": "Outcome",
+      "specs": "Key parameters",
+      "related": "Related capabilities",
+      "similar": "Request a similar project",
+      "division": "Division"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contact & RFQ",
+      "title": "Request an Engineering Quote",
+      "lead": "Tell us what you need built and send your drawings. An engineer reviews the files and replies with a manufacturability opinion and a line-item quotation."
+    },
+    "channels": {
+      "title": "Prefer to write directly?",
+      "emailLabel": "Email",
+      "emailNote": "Attach STEP, DWG or PDF drawings directly to the email.",
+      "whatsappLabel": "WhatsApp",
+      "whatsappNote": "Send a photo of the part or a screenshot of the drawing.",
+      "responseLabel": "Response time",
+      "responseValue": "First engineering response within one business day (Mon–Sat, UTC+8).",
+      "languageLabel": "Communication",
+      "languageValue": "English with a named project engineer."
+    },
+    "checklist": {
+      "title": "What to send for a fast, accurate quote",
+      "items": [
+        "3D model (STEP / IGES / X_T) and, if available, a 2D drawing with tolerances",
+        "Material or resin preference — or tell us the part function and we will propose one",
+        "Estimated annual or batch quantity and required delivery date",
+        "Critical dimensions, surface finish and any standard the part must meet",
+        "Existing tooling or samples, if you want us to copy or repair it"
+      ]
+    },
+    "nda": {
+      "title": "Confidentiality",
+      "text": "Your files are used only to evaluate and produce your project and never shared with third parties. We sign your NDA on request before any data exchange — or provide our own."
+    },
+    "form": {
+      "title": "Request an Engineering Quote",
+      "lead": "Fields marked * are required. Nothing is sent automatically — after you fill this in, you choose to send it by email or WhatsApp.",
+      "name": "Your name",
+      "namePh": "First and last name",
+      "company": "Company",
+      "companyPh": "Company or organisation",
+      "country": "Country / region",
+      "countryPh": "e.g. Germany",
+      "email": "Business email",
+      "emailPh": "you@company.com",
+      "projectType": "Project type",
+      "projectTypes": [
+        "Precision plastic mold",
+        "Conformal cooling mold",
+        "Metal stamping die",
+        "CNC machining",
+        "Metal 3D printing",
+        "Not sure yet — please advise"
+      ],
+      "material": "Material or resin",
+      "materialPh": "e.g. P20 / S136 / PA66-GF30 / 6061-T6",
+      "quantity": "Estimated quantity",
+      "quantityPh": "e.g. 1 mold / 5,000 pcs per year",
+      "tolerance": "Tolerance requirement",
+      "tolerancePh": "e.g. ±0.02 mm on critical dimensions",
+      "surfaceFinish": "Surface finish",
+      "surfaceFinishPh": "e.g. SPI B1, Ra 0.4, anodised",
+      "targetDate": "Target delivery",
+      "targetDatePh": "e.g. within 10 weeks",
+      "description": "Technical description",
+      "descriptionPh": "Part function, critical features, annual volume, existing tooling, standards to meet…",
+      "filesTitle": "Drawing files",
+      "filesNote": "Files are not uploaded to this website. Attach STEP, IGES, STL, DWG, DXF or PDF files to the email we prepare for you.",
+      "submit": "Prepare my enquiry",
+      "required": "Required",
+      "errorRequired": "This field is required.",
+      "errorEmail": "Enter a valid business email address.",
+      "handoffTitle": "Your enquiry is ready — choose how to send it",
+      "handoffLead": "Nothing has been sent yet. Send it by email or WhatsApp; the reference number keeps your project traceable.",
+      "referenceLabel": "Reference",
+      "sendEmail": "Send by email",
+      "sendWhatsapp": "Send by WhatsApp",
+      "attachNote": "Attach your 3D and 2D files to the email before sending.",
+      "composedNote": "The enquiry text is composed in English so our engineers can process it without delay.",
+      "edit": "Edit details",
+      "copy": "Copy enquiry text",
+      "copied": "Copied"
+    }
+  },
+  "footer": {
+    "blurb": "Precision injection molds, conformal cooling, stamping dies, CNC machining and metal 3D printing for industrial OEMs in Europe, North America and worldwide.",
+    "divisionsTitle": "Capabilities",
+    "companyTitle": "Company",
+    "contactTitle": "Contact",
+    "languagesTitle": "Languages",
+    "rights": "All rights reserved.",
+    "note": "Quotations are issued per project. Technical data on this site is confirmed in the quotation for each order."
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "This page does not exist.",
+    "lead": "The page may have been moved or the link is incomplete. Use the navigation, or ask us directly — an engineer will answer.",
+    "cta": "Go to the homepage"
+  }
+}

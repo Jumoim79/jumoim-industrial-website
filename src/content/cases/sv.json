@@ -1,0 +1,94 @@
+{
+  "items": {
+    "conformal-cooling-insert": {
+      "title": "Konform kylinsats för ett tjockväggigt kontakthus till fordon",
+      "sector": "Fordon — kontakthus",
+      "summary": "Ett tjockväggigt PA66-GF30-hus kylt av två rakt borrade kretsar: 38 s cykeltid, synliga insjunkningar på utsidan och kast i den 92 mm flänsen.",
+      "scope": "Ersätta den konventionella kärninsatsen med en utskriven konform insats och behålla befintlig verktygsram och standardkomponenter.",
+      "challenge": "Värmen koncentrerades i tre bossar och kärnspetsen. Borrade kanaler måste hålla tillräckligt avstånd till bossarna för att behålla tillräcklig stålvägg, så dessa partier kyldes sist. Detaljen stöttes ut medan kärnan fortfarande var het, och kastet mättes 24 h efter formning.",
+      "approach": "En termisk granskning bekräftade de tre bossarna och kärnspetsen som heta punkter. Kärninsatsen konstruerades om med en konform krets som följer varje boss på konstant avstånd och slingrar runt kärnspetsen. Insatsen skrevs ut i verktygsstål, spänningsglödgades, slutbearbetades och monterades i den oförändrade verktygsramen.",
+      "verification": "Flödes- och tryckprov av den nya kretsen, CMM-verifiering av insatsen, provkörning med registrering av verktygstemperatur och cykeltid, samt mätning av detaljen 24 h efter formning.",
+      "outcome": "Cykeltiden kortades med ungefär en femtedel vid samma detaljtemperatur vid utstötning. Insjunkningarna på utsidan försvann och flänsens kast mättes inom ritningens tolerans på de kontrollerade proverna.",
+      "specs": [
+        "Verktygsram och standardkomponenter: oförändrade",
+        "Utskriven insats i verktygsstål, spänningsglödgad och konventionellt färdigställd",
+        "Effektklass: cykeltid −20 %, kast inom ritningstolerans"
+      ]
+    },
+    "multi-cavity-injection-mold": {
+      "title": "Åttahålsverktyg med varmkanal för ett diagnostikhus",
+      "sector": "Medicin och diagnostik — hus för förbrukningsartikel",
+      "summary": "Ett åttahålsverktyg med nålförreglade ingjut för ett diagnostikhus, där tätningsytan måste förbli plan och skarven måste vara fri från grader.",
+      "scope": "Nytt åttahålsverktyg med varmkanal och nålförreglerade ingjut, med dokumenterat processfönster och dimensionsrapport för varje hålrum.",
+      "challenge": "Tätningsytan hade ett planhetskrav på 0.05 mm med kravet att skarven skulle vara gradfri. Den tillgängliga pressen begränsade verktygets yttermått, och ingjutningslägena måste hålla ingjutsresten borta från en synlig yta.",
+      "approach": "DFM pekade på tre punkter: avstrykningsbrist på en inre vägg, en flytlinje som korsade tätningsområdet och ett ingjutningsläge som skulle lämna rest på en synyta. Detalj och ingjutningslayout justerades tillsammans med kunden. Verktyget byggdes med härdade kavitetsinsatser i varmarbetsstål, trådgnistad skarvgeometri, fin avluftning och sekventiellt styrda nålförreglade ingjut.",
+      "verification": "Två provomgångar med en studie av processfönstret för smälttemperatur, verktygstemperatur och hålltryck. Tolv kritiska egenskaper mättes på fem detaljer per hålrum; planhet och gradbildning kontrollerades i varje hålrum.",
+      "outcome": "Processfönstret dokumenterades och detaljen frigavs efter den andra provomgången. Verktyget levereras med en uppställningsinstruktion och en kontrollrapport som refererar till samma hålrumsnumrering som kundens press använder.",
+      "specs": [
+        "8 hålrum, sekventiellt styrda nålförreglade ingjut, varmkanal",
+        "Härdade kavitetsinsatser i varmarbetsstål, trådgnistad skarv",
+        "12 kritiska egenskaper rapporterade för vart och ett av de 8 hålrummen"
+      ]
+    },
+    "progressive-stamping-die": {
+      "title": "Följdstansverktyg för en 0.4 mm skärm i rostfritt stål till ett kontaktdon",
+      "sector": "El — skärm för kontaktdon",
+      "summary": "En rostfri skärm med fyra bockar i ett 8 mm brett band: gradhöjd, bockvinkel och en synyta utan märken måste hållas från första slaget.",
+      "scope": "Nytt följdverktyg, från bandlayout till godkänd första detalj, med en slitdelslista för underhåll i kundens egen press.",
+      "challenge": "0.4 mm rostfritt band med fyra bockar, varav två i snäv radie, en gradgräns och en synyta som inte fick visa matnings- eller bärarmärken. Återfjädringen måste kompenseras i stationerna i stället för att korrigeras genom prov och misstag.",
+      "approach": "Bandet lades upp i åtta stationer med en bärarkonstruktion som håller matningen på den icke synliga sidan. Bockningen delades i stegvisa stationer med återfjädringskompensation; stansar och insatser tillverkades i pulvermetallurgiskt snabbstål och verktygsramen byggdes runt kundens pressdata.",
+      "verification": "Första detalj mätt mot ritningen, gradhöjd kontrollerad på tio detaljer, bockvinklar mätta på båda de kritiska bockarna samt en provkörning på 2,000 slag med bandfotografier.",
+      "outcome": "En stationsjustering krävdes efter de första slagen; därefter gick verktyget igenom hela provkörningen på 2,000 slag utan omslipning och levererades med första detaljer och en slitdelslista.",
+      "specs": [
+        "0.4 mm rostfritt band, 8 stationer, bärare på den icke synliga sidan",
+        "Gradhöjd och bockvinkel rapporterade på den första detaljen",
+        "Stansar och insatser i PM-snabbstål"
+      ]
+    },
+    "five-axis-cnc-housing": {
+      "title": "Femaxligt bearbetat grenrörshus med fjorton korsborrade kanaler",
+      "sector": "Industriell utrustning — fluidik",
+      "summary": "Ett grenrörshus i 6061-T6 med korsande inre kanaler, ett lägeskrav på portmönstret och en tätningsyta som måste hålla tryck.",
+      "scope": "Bearbetning av 1 till 25 detaljer från ämne, med CMM-rapport och läckagetest på varje detalj.",
+      "challenge": "Djupa fickor med djup-breddförhållande 5:1, fjorton korsande kanaler som behövde gradas, ett lägeskrav på portmönstret och en tätningsyta med 0.02 mm planhet. Satsstorleken motiverade inte dedikerade fixturer.",
+      "approach": "Processplanen använde två uppspänningar i en femaxlig maskin: en laxstjärtsfixtur som gav åtkomst till fem sidor, därefter en invändig operation för tätningsegenskaperna. Korsande kanaler gradades med långräckviddsverktyg och kontrollerades med borescope före den andra operationen.",
+      "verification": "CMM-rapport för portmönstret, fickdjup och tätningsytor; ytjämnhet kontrollerad på tätningsytan; läckagetest vid 6 bar i tre minuter på varje detalj.",
+      "outcome": "Första artikeln godkändes efter en korrigering av gradningsrutinen. Planen med två uppspänningar tog bort en tredje uppspänning, och satsen levererades med en CMM-rapport per detalj och materialintyg.",
+      "specs": [
+        "Ämne i 6061-T6, två uppspänningar i femaxlig bearbetning",
+        "Portmönster och tätningsyta rapporterade med CMM",
+        "Läckagetest 6 bar / 3 min på varje detalj"
+      ]
+    },
+    "metal-printed-insert": {
+      "title": "Metallutskriven kärninsats för en smal kärna mellan djupa ribbor",
+      "sector": "Konsumentelektronik — strukturell ram",
+      "summary": "En 3.2 mm bred kärna mellan fyra djupa ribbor gick inte att kyla genom borrning. Genom att skriva ut insatsen kunde kanalerna gå nära kavitetens yta och följa ribborna.",
+      "scope": "Utskriven kärninsats i ett hybridverktyg: utskriven kylgeometri, konventionell verktygsram och standardkomponenter.",
+      "challenge": "Kärnan var 3.2 mm bred och 28 mm hög med ribbor på båda sidor. En konventionell skvalpkanal lämnade ribbornas rötter för varma, vilket gav vidhäftning vid utstötning, medan borrning närmare ytan hade lämnat för lite stål i kärnan.",
+      "approach": "Två parallella konforma kanaler drogs längs ribbans höjd, på konstant avstånd från kavitetens yta med en definierad vägg mellan sig. Insatsen skrevs ut i verktygsstål 1.2709, spänningsglödgades och slutbearbetades för att passa den befintliga verktygsramen.",
+      "verification": "Tryckprov av båda kretsarna, snittkontroll av den första insatsen för att dokumentera väggtjockleken, CMM-verifiering av insatsens geometri och en provkörningsjämförelse med den tidigare cykeln.",
+      "outcome": "Vidhäftningen vid ribbornas rötter löstes och cykelklassen förbättrades med ungefär en fjärdedel. Snittrapporten dokumenterade den väggtjocklek som uppnåtts mellan kanal och kavitet, vilket kunden arkiverade tillsammans med verktygsdokumentationen.",
+      "specs": [
+        "Kärna 3.2 mm bred, 28 mm hög, ribbor på båda sidor",
+        "Två parallella konforma kanaler längs ribbans höjd",
+        "Verktygsstål 1.2709, spänningsglödgat, konventionellt färdigställt"
+      ]
+    },
+    "integrated-tooling-program": {
+      "title": "Integrerat verktygsprogram: formverktyg, utskriven insats, reservinsatser och provfixtur",
+      "sector": "Fordon och industri — program med flera detaljer",
+      "summary": "Ett program som kombinerade ett fyrhålsverktyg, en utskriven kylinsats, bearbetade reservinsatser och en provfixtur – allt behövdes samma vecka inom ett fast pressfönster.",
+      "scope": "Samordnad tillverkning av verktyg och komponenter under ett ordernummer och en dokumentuppsättning.",
+      "challenge": "Kundens pressfönster var fast och kunde inte flyttas. Verktyg, utskriven insats, reservinsatser och provfixtur måste anlända samtidigt, och kundens valideringsteam krävde dokumentation i sitt eget format.",
+      "approach": "En följesedel för hela programmet. Utskrivna insatser schemalades före verktygsramen så att de inte låg på den kritiska linjen; reservinsatser bearbetades enligt samma datumupplägg; fixturen modellerades från samma 3D-data. Veckovisa statusrapporter med fotografier höll kundens ingenjörer informerade.",
+      "verification": "Kontrollrapporter per detalj, en provkörning för varje hålrum och godkännandepunkter avtalade i förväg: DFM, konstruktion, första detalj och leveransfotografier.",
+      "outcome": "Alla delar nådde provkörning samma vecka och pressfönstret hölls. Kunden fick ett dokumentationspaket som refererar till ett enda ordernummer.",
+      "specs": [
+        "4-hålsverktyg, utskriven kylinsats, 2 bearbetade reservinsatser, 1 provfixtur",
+        "Gemensamt datumupplägg för alla komponenter",
+        "Ett ordernummer, en dokumentuppsättning, veckovisa statusrapporter"
+      ]
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "items": {
+    "conformal-cooling-insert": {
+      "title": "Inzetstuk met conformale koeling voor een dikwandige connectorbehuizing in de automotive sector",
+      "sector": "Automotive — connectorbehuizing",
+      "summary": "Een dikwandige behuizing in PA66-GF30, gekoeld via twee rechte geboorde circuits: 38 s cyclus, zichtbare inzakkingen op het buitenvlak en vervorming op de flens van 92 mm.",
+      "scope": "Vervanging van het conventionele kerninzetstuk door een geprint conformaal inzetstuk, met behoud van het bestaande matrijsframe en de standaardonderdelen.",
+      "challenge": "De warmte concentreerde zich in drie bussen en aan de kerntip. Geboorde kanalen moesten voldoende afstand tot de bussen houden om genoeg staalwand over te houden, waardoor die zones het laatst afkoelden. Het onderdeel werd uitgestoten terwijl de kern nog warm was, en de vervorming werd 24 h na het spuitgieten gemeten.",
+      "approach": "Een thermische analyse bevestigde de drie bussen en de kerntip als hotspots. Het kerninzetstuk werd opnieuw ontworpen met een conformaal circuit dat elke bus op constante afstand volgt en rond de kerntip cirkelt. Het inzetstuk werd geprint in gereedschapsstaal, spanningsarm gegloeid, afgewerkt en ingepast in het ongewijzigde matrijsframe.",
+      "verification": "Doorstromings- en druktest van het nieuwe circuit, CMM-controle van het inzetstuk, beproeving met registratie van matrijstemperatuur en cyclus, en meting van het onderdeel 24 h na het spuitgieten.",
+      "outcome": "De cyclustijd werd met ongeveer een vijfde verkort bij gelijke onderdeeltemperatuur bij uitstoot. Inzakkingen op het buitenvlak verdwenen en de flensvervorming lag bij de gecontroleerde monsters binnen de tekeningtolerantie.",
+      "specs": [
+        "Matrijsframe en standaardonderdelen: ongewijzigd",
+        "Geprint inzetstuk in gereedschapsstaal, spanningsarm gegloeid en conventioneel afgewerkt",
+        "Effectklasse: cyclustijd −20 %, vervorming binnen de tekeningtolerantie"
+      ]
+    },
+    "multi-cavity-injection-mold": {
+      "title": "Achtvoudige hotrunnermatrijs voor een diagnostiekbehuizing",
+      "sector": "Medisch & diagnostiek — behuizing voor verbruiksartikelen",
+      "summary": "Een achtvoudige matrijs met valve gate voor een diagnostiekbehuizing, waarbij een afdichtvlak vlak moest blijven en het scheidingsvlak braamvrij.",
+      "scope": "Nieuwe achtvoudige hotrunnermatrijs met valve gate, met gedocumenteerd procesvenster en maatrapport voor elke holte.",
+      "challenge": "Het afdichtvlak had een vlakheidseis van 0.05 mm bij een braamvrije voorwaarde op het scheidingsvlak. De beschikbare pers beperkte het matrijsoppervlak, en de aanspuitposities moesten aanspuitresten van een zichtbaar vlak weghouden.",
+      "approach": "De DFM signaleerde drie punten: een tekort aan lossingshoek op een binnenwand, een bindnaad die het afdichtgebied kruiste en een aanspuitpositie die resten op een zichtvlak zou achterlaten. Onderdeel en aanspuitlayout werden samen met de klant aangepast. De matrijs werd gebouwd met geharde holteinzetstukken van warmwerkstaal, draadvonkend bewerkte scheidingsgeometrie, fijne ontluchting en sequentiële valve gates.",
+      "verification": "Twee beproevingsronden met een procesvensterstudie naar smelttemperatuur, matrijstemperatuur en nadruk. Twaalf kritische kenmerken werden gemeten op vijf onderdelen per holte; vlakheid en braam werden op elke holte gecontroleerd.",
+      "outcome": "Het procesvenster werd gedocumenteerd en het onderdeel werd na de tweede beproeving vrijgegeven. De matrijs wordt geleverd met een instelblad en een inspectierapport die dezelfde holtenummering gebruiken als de pers van de klant.",
+      "specs": [
+        "8 holtes, sequentiële valve gates, hotrunner",
+        "Geharde holteinzetstukken van warmwerkstaal, draadvonkend bewerkt scheidingsvlak",
+        "12 kritische kenmerken gerapporteerd voor elk van de 8 holtes"
+      ]
+    },
+    "progressive-stamping-die": {
+      "title": "Volgmatrijs voor een 0.4 mm dunne afschermplaat van roestvast staal voor connectoren",
+      "sector": "Elektrotechniek — afschermplaat voor connectoren",
+      "summary": "Een afschermplaat van roestvast staal met vier buigingen op een strook van 8 mm: braamhoogte, buighoek en een ongemerkt zichtvlak moesten vanaf de eerste slag worden gehouden.",
+      "scope": "Nieuwe volgmatrijs, van strooklayout tot de vrijgave van het eerste onderdeel, met een slijtdelenlijst voor onderhoud in de pers van de klant.",
+      "challenge": "0.4 mm roestvast strook met vier buigingen, waarvan twee met een krappe radius, een braamgrens en een zichtvlak dat geen aanvoer- of dragerstrookmarkeringen mocht tonen. De terugvering moest in de stations worden gecompenseerd en niet door vallen en opstaan worden gecorrigeerd.",
+      "approach": "De strook werd in acht stations uitgelegd met een dragerconcept dat de aanvoer aan de niet-zichtbare zijde houdt. Het buigen werd gesplitst in gefaseerde stations met compensatie van terugvering; stempels en inzetstukken werden gemaakt van poedermetallurgisch snelsnijstaal, en het stempelraam werd rond de persgegevens van de klant gebouwd.",
+      "verification": "Eerste onderdeel gemeten tegen de tekening, braamhoogte gecontroleerd op tien onderdelen, buighoeken gemeten op beide kritische buigingen en een proefrun van 2.000 slagen met strookfoto's.",
+      "outcome": "Na de eerste slagen was één aanpassing van een station nodig; daarna liep de matrijs de volledige proef van 2.000 slagen zonder nastellen en werd geleverd met eerste onderdelen en een slijtdelenlijst.",
+      "specs": [
+        "0.4 mm roestvast strook, 8 stations, dragerstrook aan de niet-zichtbare zijde",
+        "Braamhoogte en buighoek gerapporteerd op het eerste onderdeel",
+        "Stempels en inzetstukken van poedermetallurgisch snelsnijstaal"
+      ]
+    },
+    "five-axis-cnc-housing": {
+      "title": "Vijfassig verspaande manifoldbehuizing met veertien elkaar kruisende boorkanalen",
+      "sector": "Industriële apparatuur — fluidica",
+      "summary": "Een manifoldbehuizing in 6061-T6 met elkaar kruisende interne kanalen, een positie-eis voor het poortenpatroon en een afdichtvlak dat druk moest houden.",
+      "scope": "Verspanen van 1 tot 25 onderdelen uit massief materiaal, met CMM-rapport en lektest op elk onderdeel.",
+      "challenge": "Diepe pockets met een diepte-breedteverhouding van 5:1, veertien elkaar kruisende kanalen die ontbraamd moesten worden, een positie-eis voor het poortenpatroon en een afdichtvlak met 0.02 mm vlakheid. De seriegrootte rechtvaardigde geen speciale spanmiddelen.",
+      "approach": "Het procesplan gebruikte twee opspanningen op een vijfassige machine: een zwaluwstaartspanmiddel met toegang tot vijf zijden, daarna een binnenbewerking voor de afdichtkenmerken. Elkaar kruisende kanalen werden ontbraamd met lang uitstekend gereedschap en vóór de tweede bewerking gecontroleerd met een endoscoop.",
+      "verification": "CMM-rapport over poortenpatroon, pocketdieptes en afdichtvlakken; oppervlakteruwheid gecontroleerd op het afdichtvlak; lektest bij 6 bar gedurende drie minuten op elk onderdeel.",
+      "outcome": "Het eerste exemplaar werd goedgekeurd na één correctie van de ontbraamroutine. Het plan met twee opspanningen maakte een derde opspanning overbodig, en de partij werd geleverd met een CMM-rapport per onderdeel en een materiaalcertificaat.",
+      "specs": [
+        "Massief materiaal 6061-T6, twee opspanningen op vijfassig verspanen",
+        "Poortenpatroon en afdichtvlak gerapporteerd via CMM",
+        "Lektest 6 bar / 3 min op elk onderdeel"
+      ]
+    },
+    "metal-printed-insert": {
+      "title": "Metaal 3D-geprint kerninzetstuk voor een smalle kern tussen diepe ribben",
+      "sector": "Consumentenelektronica — structureel frame",
+      "summary": "Een 3.2 mm brede kern tussen vier diepe ribben was niet te koelen door te boren. Printen van het inzetstuk maakte kanalen mogelijk die dicht bij het holte-oppervlak liggen en de ribben volgen.",
+      "scope": "Geprint kerninzetstuk in een hybride matrijs: geprinte koelgeometrie, conventioneel matrijsframe en standaardonderdelen.",
+      "challenge": "De kern was 3.2 mm breed en 28 mm hoog, met ribben aan beide zijden. Een conventioneel schot liet de ribvoeten te heet worden, wat bij het uitstoten vastkleven veroorzaakte, terwijl boren dichter bij het oppervlak te weinig staal in de kern zou overlaten.",
+      "approach": "Twee parallelle conformale kanalen werden langs de ribhoogte geleid, op constante afstand van het holte-oppervlak en met een gedefinieerde wand ertussen. Het inzetstuk werd geprint in gereedschapsstaal 1.2709, spanningsarm gegloeid en afgewerkt zodat het in het bestaande matrijsframe past.",
+      "verification": "Druktest van beide circuits, doorsnedecontrole van het eerste inzetstuk om de wanddikte vast te leggen, CMM-controle van de inzetstukgeometrie en een beproevingsvergelijking met de vorige cyclus.",
+      "outcome": "Het vastkleven aan de ribvoeten werd verholpen en de cyclusklasse verbeterde met ongeveer een kwart. Het doorsnederapport legde de gerealiseerde wanddikte tussen kanaal en holte vast; de klant voegde het toe aan de matrijsdocumentatie.",
+      "specs": [
+        "Kern 3.2 mm breed, 28 mm hoog, ribben aan beide zijden",
+        "Twee parallelle conformale kanalen langs de ribhoogte",
+        "Gereedschapsstaal 1.2709, spanningsarm gegloeid, conventioneel afgewerkt"
+      ]
+    },
+    "integrated-tooling-program": {
+      "title": "Geïntegreerd gereedschapsprogramma: matrijs, geprint inzetstuk, reserve-inzetstukken en beproevingsmal",
+      "sector": "Automotive & industrie — programma met meerdere onderdelen",
+      "summary": "Eén programma dat een viervoudige matrijs, een geprint koelinzetstuk, verspaande reserve-inzetstukken en een beproevingsmal combineert — allemaal nodig in dezelfde week binnen een vast persvenster.",
+      "scope": "Gecoördineerde productie van gereedschap en componenten onder één ordernummer en met één documentenset.",
+      "challenge": "Het persvenster van de klant lag vast en kon niet verschuiven. Gereedschap, geprint inzetstuk, reserve-inzetstukken en beproevingsmal moesten samen aankomen, en het validatieteam van de klant eiste documentatie in zijn eigen formaat.",
+      "approach": "Eén routekaart voor het hele programma. Geprinte inzetstukken werden vóór het matrijsframe ingepland zodat zij niet op het kritieke pad zouden liggen; reserve-inzetstukken werden volgens hetzelfde nulpuntstelsel verspaand; de mal werd gemodelleerd uit dezelfde 3D-gegevens. Wekelijkse statusrapporten met foto's hielden de engineers van de klant op de hoogte.",
+      "verification": "Inspectierapporten per onderdeel, een beproeving per holte en vooraf afgesproken goedkeuringsmomenten: DFM, ontwerp, eerste onderdeel en verzendfoto's.",
+      "outcome": "Alle onderdelen bereikten de beproeving in dezelfde week en het persvenster werd gehaald. De klant ontving één documentatiepakket dat naar één ordernummer verwijst.",
+      "specs": [
+        "4-voudige matrijs, geprint koelinzetstuk, 2 verspaande reserve-inzetstukken, 1 beproevingsmal",
+        "Gemeenschappelijk nulpuntstelsel voor alle componenten",
+        "Eén ordernummer, één documentenset, wekelijkse statusrapporten"
+      ]
+    }
+  }
+}
