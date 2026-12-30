@@ -56,3 +56,13 @@
 **缓存刷新**：所有 `/images/**.webp` 引用统一追加 `?v=4`（`src/config/pages.ts`、`src/content/cases/registry.ts`、`src/app/[locale]/page.tsx`、`contact/page.tsx`）；图标追加 `?v=2`（`layout.tsx`、`manifest.ts`）。Next/Image 会按新的 `url` 参数重新优化，浏览器也会重新下载 —— 以后替换同名图片时把版本号 +1 即可。
 
 质量区块（首页「可测量、可记录、可追溯」）在第二轮已换成 `D:\图\quality-control-home.webp`（三坐标测头检测），本次因缓存刷新才真正显示出来。
+
+## 第四轮：按业主截图反馈修正（2 张）
+
+| 站点文件 | 新图 | 说明 |
+| --- | --- | --- |
+| `services/production-main.webp`（制造能力总览页头图） | `D:\图\production-main.webp` | 注塑模具车间（绿色环氧地面 + 成排注塑机），替换原来的暗光钢厂照片 |
+| `services/quality-control-main.webp`（质量页头图） | `D:\图\quality-control.webp` | 三坐标/影像测头检测铝合金加工件（「三次元」），替换原来手拿卡尺的照片 |
+
+脚本：`scripts/fix-images4.mjs`（降饱和 0.85/0.9 + cover 裁切到 1600×1100 + 放大时锐化）。
+缓存版本同步从 `?v=4` 提升到 **`?v=5`**（`src/config/pages.ts`、`src/content/cases/registry.ts`、`src/app/[locale]/page.tsx`、`contact/page.tsx`），浏览器会重新拉取新图。
