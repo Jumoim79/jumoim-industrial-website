@@ -146,3 +146,43 @@ git push origin new-site:main
 # 校验旧仓库镜像备份
 git --git-dir="D:\JUMOIM_SYSTEM\_backups\old-github-repo\full-mirror-20261229-005522\jumoim-industrial-website.git" log --all --oneline
 ```
+
+## 10. 业主询问检查结果（2026-12-29 追加，均为只读探测）
+
+### 10.1 GitHub：仍未私有化
+
+- 匿名 GitHub API：`GET /repos/Jumoim79/jumoim-industrial-website` → HTTP 200，`visibility=public`、`private=false`、`default_branch=main`、`pushed_at=2026-12-29T03:28:48Z`（本次 push 时间）。
+- `gh auth status`：仍未登录（`You are not logged into any GitHub hosts`）。
+- 结论：**仓库仍是 Public**；`new-site` 分支（`b5d18b0`）目前公开可见。
+
+### 10.2 Vercel：未发现 any Preview（判断为未连接本仓库）
+
+| 证据 | 结果 |
+| --- | --- |
+| GitHub commit statuses（b5d18b0 / 202d588 / aa0ad53） | `total_count=0`，无 Vercel 状态 |
+| GitHub check-runs（b5d18b0） | `total_count=0` |
+| GitHub deployments | `[]`（空） |
+| `https://jumoim-production-git-new-site-jumoin-s-projects.vercel.app`（经代理） | **404 `DEPLOYMENT_NOT_FOUND`** |
+| `https://jumoim-production-b5d18b0-jumoin-s-projects.vercel.app`（经代理） | **404 `DEPLOYMENT_NOT_FOUND`** |
+| `https://api.vercel.com/v6/deployments?...`（经代理，无 token） | 403 `The request is missing an authentication token` |
+
+- 连旧 `main` 的顶端提交 `aa0ad53` 也没有任何 Vercel status/deployment，因此判断：现有 Vercel 项目 `jumoin-s-projects/jumoim-production`（`.vercel/project.json` 中 projectId `prj_2CtzNL0e1vxSwmD2E1KrpIJmcHNc`）**没有连接 `Jumoim79/jumoim-industrial-website` 仓库**（历史上应为 CLI 或无 Git 集成部署），所以本次 `new-site` 推送没有产生任何 Preview。
+- 网络限制：本机直连 `*.vercel.app` 被 DNS 污染（解析为 211.104.160.39 / 199.96.63.53 等非 Vercel 地址），但本机系统代理 `http://127.0.0.1:7899` 可用（`curl -x` 成功访问 api.vercel.com 与 www.jumoim.com）→ 一旦真的有 Preview，可用 `curl -x http://127.0.0.1:7899` 验证分支别名 `https://jumoim-production-git-new-site-jumoin-s-projects.vercel.app`。
+
+### 10.3 生产站点现状（未做任何改动）
+
+| 检查 | 结果 |
+| --- | --- |
+| `www.jumoim.com` DNS | `76.76.21.164`（Vercel） |
+| `https://www.jumoim.com/en` | 200，仍是**旧站**：`<title>JUMOIM | Precision Mold & Advanced Manufacturing Solutions | JUMOIM</title>`，`<h1>Precision ManufacturingSolutions for Global Industry</h1>`，hreflang 0 条 |
+| `https://www.jumoim.com/` | 307 → `https://www.jumoim.com/en`（旧站行为） |
+| `https://jumoim.com/` | 308 → `https://www.jumoim.com/` |
+| 是否已发布 Production | **否**（本代理未推送 `main`、未执行 `vercel --prod`、未改域名） |
+
+### 10.4 要拿到 Preview 需业主操作（不改 main、不触发 Production）
+
+1. 先把仓库改为 Private（Settings → Danger Zone → Change visibility；或 `gh auth login` 后由代理执行 `gh repo edit --visibility private`）。
+2. Vercel 项目 `jumoin-s-projects/jumoim-production` → Settings → Git → **Connect Git Repository** → 选择 `Jumoim79/jumoim-industrial-website`；Production Branch 保持 `main`；Install Command `npm ci`、Build Command `npm run build`、Output Directory 留空、Node.js 22.x、**不设置任何环境变量**。
+   - 连接时若 GitHub 授权页要求授予该私有仓库访问权限，请业主在浏览器确认。
+3. 连接完成后，`new-site` 分支推送会自动生成 Preview（若未自动触发，在 Deployments 里对 `new-site` 点 Redeploy）。届时无需业主粘贴 URL：代理可用
+   `curl -x http://127.0.0.1:7899 https://jumoim-production-git-new-site-jumoin-s-projects.vercel.app/` 探测并完成第七阶段验证。
