@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="JUMOIM">
-  <rect width="64" height="64" fill="#0a1418"/>
-  <rect x="12" y="12" width="40" height="40" fill="none" stroke="#f7f8f9" stroke-width="3"/>
-  <rect x="21" y="21" width="22" height="22" fill="none" stroke="#8b9ba3" stroke-width="2"/>
-  <path d="M32 12V21M32 43V52M12 32H21M43 32H52" stroke="#f7f8f9" stroke-width="2"/>
-  <circle cx="32" cy="32" r="4" fill="#e85c1a"/>
-</svg>

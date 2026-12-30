@@ -1,41 +1,42 @@
-# 图片来源清单（Image sources）
+# 图片来源与处理记录（Image sources & processing）
 
-本站所有图片均为本地文件（`public/images/**`），页面运行时不请求任何外部图床。
+站点所有图片都是**本地文件**（`public/images/**`，webp），运行时不请求任何外部图床。
 
-来源：**Unsplash**（https://unsplash.com ），遵循 [Unsplash License](https://unsplash.com/license) ：可免费用于商业与非商业用途，无需署名（我们仍在此处记录来源以便追溯）。
+## 第一轮：Unsplash 实拍（27 张，2026-12-29）
 
-下载方式：`https://images.unsplash.com/<photo-id>?fm=jpg&fit=crop&crop=entropy&w=<宽>&h=<高>&q=82`，随后用 sharp 转换为 webp（quality 78）写入目标路径；文件名保持不变，页面代码无需改动。
+- 来源：Unsplash（https://unsplash.com ），许可 [Unsplash License](https://unsplash.com/license)：可商用、无需署名。
+- 方式：`scripts/fetch-images.mjs` 按 `photo-id` 从 `images.unsplash.com` 裁剪下载 → sharp 转 webp（q78）。可用 `npm run images:fetch` 复现；如需代理 `$env:IMAGE_PROXY='http://127.0.0.1:7899'`。
+- 注意：搜索页里 `premium_photo-…`（Unsplash+ 付费图）不可用（CDN 返回 404），脚本/筛选已排除。
 
-复现脚本：`node scripts/fetch-images.mjs`（可加 `--only=<路径片段>` 单独重下；如需代理：`$env:IMAGE_PROXY='http://127.0.0.1:7899'`）。
+## 第二轮：按主题修正（12 张，2026-12-29）
 
-| 站点文件 | 裁剪尺寸 | 大小 | Unsplash photo id | 题材 |
+用户指出部分首轮选图主题不符（如旧档案照片、像教室的车间、白色渲染图、过暗的图）。改用本地 `D:\图` 里的原始素材（AI 生成/设计稿）11 张 + 1 张新的 Unsplash 实拍，并统一做了**色彩/清晰度处理**：
+
+- 降低饱和度（`modulate({saturation: 0.8–0.9})`），修正首轮「偏蓝/偏绿/过艳」以及渲染图颜色过饱和的问题；
+- cover 裁切到站点需要的尺寸；放大超过 1.05× 时加 `sharpen()` 提升清晰度；
+- 对比图（随形冷却 vs 传统冷却）采用**白底等比留白**（extend）而不是裁掉两侧，保证两张切面图都完整；
+- 输出统一为 webp q78，文件名不变，页面代码零改动。
+
+复现：`node scripts/fix-images2.mjs`（源图需存在于 `D:\图\`；Unsplash 项会临时下载到 `scripts/.image-tmp` 后自动清理）。
+
+| 站点文件 | 尺寸 | 处理 | 颜色 | 来源 / 说明 |
 | --- | --- | --- | --- | --- |
-| `/images/home/hero-mold.webp` | 1600×1200 | 244 KB | `photo-1787039467622-ddec5c24320c` | CNC machines and metalworking tools in a bright industrial manufacturing workshop |
-| `/images/home/plastic-mold-home.webp` | 1200×750 | 33 KB | `photo-1676646606766-f8325cac7faf` | Close-up of a steel mold / tooling block |
-| `/images/home/metal-mold-home.webp` | 1200×750 | 22 KB | `photo-1738162837340-da3e7a323a09` | Operator working at a sheet-metal machine in a factory |
-| `/images/home/production-home.webp` | 1200×750 | 109 KB | `photo-1647427060118-4911c9821b82` | Factory floor filled with machines |
-| `/images/home/conformal-cooling-home.webp` | 1200×750 | 45 KB | `photo-1769147339214-076740872485` | Two metal mechanical parts on engineering blueprints |
-| `/images/home/cnc-machining-home.webp` | 1200×750 | 67 KB | `photo-1666634157070-6fd830fb5672` | Metal rod in a lathe chuck being machined |
-| `/images/home/metal-3d-printing-home.webp` | 1200×750 | 36 KB | `photo-1642969164999-979483e21601` | Close-up of an additive manufacturing machine with blue light |
-| `/images/home/quality-control-home.webp` | 1200×750 | 55 KB | `photo-1581092160562-40aa08e78837` | Caliper measuring technical engineering drawings |
-| `/images/services/plastic-mold-main.webp` | 1600×1100 | 136 KB | `photo-1777464375799-768774f30542` | Industrial factory interior with machinery |
-| `/images/services/conformal-cooling-main.webp` | 1600×1100 | 466 KB | `photo-1606337321936-02d1b1a4d5ef` | Assorted precision metal gears and machined parts |
-| `/images/services/metal-mold-main.webp` | 1600×1100 | 128 KB | `photo-1701788607416-f1b5dd5a09ec` | Batch of stamped metal parts |
-| `/images/services/cnc-machining-main.webp` | 1600×1100 | 201 KB | `photo-1717386255773-1e3037c81788` | Large CNC machine in a manufacturing hall |
-| `/images/services/metal-3d-printing-main.webp` | 1600×1100 | 58 KB | `photo-1638959492386-f9a68d55c374` | Close-up of a metal additive manufacturing machine |
-| `/images/services/production-main.webp` | 1600×1100 | 168 KB | `photo-1496247749665-49cf5b1022e9` | Interior of a large industrial factory |
-| `/images/services/quality-control-main.webp` | 1600×1100 | 74 KB | `photo-1758873263563-5ba4aa330799` | Digital caliper measuring a machined metal part |
-| `/images/factory/factory.webp` | 1600×1000 | 171 KB | `photo-1589793463357-5fb813435467` | Workers in blue uniforms at an assembly line in a large factory |
-| `/images/cases/case-01-cover.webp` | 1200×750 | 86 KB | `photo-1730705788367-dbd288c40ee7` | Factory hall filled with machines |
-| `/images/cases/case-02-cover.webp` | 1200×750 | 83 KB | `photo-1697698532634-ea59b636ccea` | Steel coils lined up in a warehouse |
-| `/images/cases/case-03-cover.webp` | 1200×750 | 29 KB | `photo-1723632670536-e3104577a19c` | Machined metal parts on a workbench |
-| `/images/cases/automotive_conformal_cooling_mold_case_study/hero.webp` | 1200×750 | 73 KB | `photo-1740209475472-aa7d280f7452` | Machine cutting a piece of metal |
-| `/images/cases/automotive_conformal_cooling_mold_case_study/challenge.webp` | 1200×750 | 69 KB | `photo-1764037047390-b64587b70c76` | Machinist working on a lathe in a workshop |
-| `/images/cases/automotive_conformal_cooling_mold_case_study/engineering.webp` | 1200×750 | 39 KB | `photo-1581094488379-6a10d04c0f04` | Engineers discussing a technical drawing at a table |
-| `/images/cases/automotive_conformal_cooling_mold_case_study/process.webp` | 1200×750 | 84 KB | `photo-1764114235891-66ff86abaf87` | Industrial laser cutter working on metal sheet |
-| `/images/cases/automotive_conformal_cooling_mold_case_study/result.webp` | 1200×750 | 264 KB | `photo-1769971361854-9e0927a2d8dc` | Close-up of intricate metal parts and gears |
-| `/images/ai/case001_detail.webp` | 1200×750 | 44 KB | `photo-1715433675788-9e0fb059d928` | Close-up of precision metal discs |
-| `/images/ai/case001_engineering.webp` | 1200×750 | 43 KB | `photo-1764740093413-0faeb443f764` | Hands holding glasses over design blueprints |
-| `/images/ai/case001_technical.webp` | 1200×750 | 62 KB | `photo-1486262715619-67b85e0b08d3` | Detailed engine component on a dark background |
+| `/images/home/plastic-mold-home.webp` | 1200×750 | ×1.33 放大+锐化 | 饱和 ×0.82 | Two injection-mold halves with moulded parts (D:\图\plastic-mold-main.webp) |
+| `/images/home/conformal-cooling-home.webp` | 1200×750 | ×1.33 放大+锐化 | 饱和 ×0.8 | Conformal cooling channel cutaway render (D:\图\conformal-cooling-home.webp) |
+| `/images/home/metal-mold-home.webp` | 1200×750 | ×1.33 放大+锐化 | 饱和 ×0.85 | Stamping die set render (D:\图\metal-mold-home.webp) |
+| `/images/home/cnc-machining-home.webp` | 1200×750 | 原生/裁切 | 饱和 ×0.95 | CNC machining centre spindle and tool changer (D:\图\image.jpg) |
+| `/images/home/quality-control-home.webp` | 1200×750 | ×1.33 放大+锐化 | 饱和 ×0.85 | CMM touch probe inspecting a machined part (D:\图\quality-control-home.webp) |
+| `/images/home/metal-3d-printing-home.webp` | 1200×750 | ×1.33 放大+锐化 | 饱和 ×0.9 | Metal-printed lattice part (D:\图\metal-3d-printing-home.webp) |
+| `/images/services/plastic-mold-main.webp` | 1600×1100 | 原生/裁切 | 饱和 ×0.85 | Injection mold sets on the toolroom bench (D:\图\hero-mold.jpg) |
+| `/images/services/conformal-cooling-main.webp` | 1600×1100 | 原生/裁切 | 饱和 ×0.8 | Conventional vs conformal cooling cutaway comparison (D:\图\conformal-cooling.webp) |
+| `/images/services/metal-3d-printing-main.webp` | 1600×1100 | ×1.33 放大+锐化 | 饱和 ×0.85 | LPBF-printed metal lattice components (D:\图\metal-3d-printing-main-1.webp) |
+| `/images/factory/factory.webp` | 1600×1000 | 原生/裁切 | 饱和 ×0.82 | CNC machine shop aisle (D:\图\factory.jpg) |
+| `/images/cases/case-03-cover.webp` | 1200×750 | 原生/裁切 | 饱和 ×0.85 | 5-axis rotary table machining a housing (D:\图\case-03-cover.webp) |
+| `/images/cases/automotive_conformal_cooling_mold_case_study/challenge.webp` | 1200×750 | 原生/裁切 | 饱和 ×1 | Operator setting up an industrial machine (Unsplash photo-1598299803204-b73796f43289) |
 
-生成时间：2026-12-30T08:30:51.471Z
+## Logo（品牌标志）
+
+- 来源：用户提供 `聚模LOGo_1_.png`（262×245，白底、红 #c71516 六边形 + 白色字母、边缘带粉色压缩噪点）。已保存原始件至 `assets/brand/jumoim-logo-source.png`。
+- 处理脚本：`node scripts/build-logo.mjs`（`--source=<png>`）：6× Lanczos 放大 → 像素分类（红/白/透明）→ 红色统一归一为 **#c71516**、白色归一为纯白、六边形以外全透明（红像素凸包判定内部）→ 再缩小生成抗锯齿位图。
+- 产物：`public/logo-jumoim.png`（512）、`logo-jumoim-1024.png`、`favicon.ico`（16/32/48 PNG 内嵌 ICO）、`apple-touch-icon.png`（180，ink 底）、`icon-192.png`、`icon-512.png`、`icon-maskable-512.png`（后三者用于 PWA manifest）。
+- 站点强调色同步改为品牌红：`--color-accent: #c71516`（悬停 `#9e1011`）。

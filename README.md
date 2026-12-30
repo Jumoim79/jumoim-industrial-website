@@ -105,6 +105,8 @@ scripts/validate-content.mjs 多语言内容校验
 | `scripts/make-backup.ps1` | 变更前备份到项目外 `D:\JUMOIM_SYSTEM\_backups\`（排除 `.env*`、`.git`、`node_modules`、`.next`、`out`、`deploy\dist`） |
 | `scripts/prune-public.mjs [--apply]` | 找出/移走 `public/` 里未被引用的资源（移到 `_archive`，不删除） |
 | `npm run images:fetch` | 从 Unsplash 重新下载 27 张工业摄影图并转 webp 写入 `public/images`（来源见 `docs/IMAGE_SOURCES.md`） |
+| `node scripts/fix-images2.mjs` | 第二轮图片修正：取 `D:\图` 原始素材（降饱和/锐化/裁切）替换 11 张 + 1 张 Unsplash 实拍 |
+| `node scripts/build-logo.mjs [--source=<png>]` | 由提供的 Logo 位图生成清洁品牌资产（#c71516 归一、透明底、favicon.ico / apple-touch-icon / PWA 图标） |
 | `npm run seo:indexnow [-- --dry-run]` | 把 `out/sitemap.xml`（或 `--sitemap=<url>`）里的 URL 推送给 IndexNow（Bing/Yandex/Naver/Seznam） |
 | `/admin` 后台 + `/api/admin/content` | 内容后台（`ADMIN_PASSWORD`）与 AI 更新 API（`ADMIN_API_TOKEN`），详见 `docs/ADMIN_AND_AI_API.md` |
 

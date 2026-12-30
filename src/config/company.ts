@@ -11,7 +11,7 @@ export const company = {
     display: "+86 150 1677 3191",
     digits: "8615016773191",
   },
-  logoPath: "/logo-jumoim.svg",
+  logoPath: "/logo-jumoim.png",
   /** Public profile links already verified by the business owner. Keep empty when unknown. */
   social: [] as string[],
 };

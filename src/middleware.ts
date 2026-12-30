@@ -17,7 +17,7 @@ const legacyRoutes: Record<string, string> = {
   editor: "/",
 };
 
-const PUBLIC_FILE = /\.(?:png|jpe?g|webp|avif|gif|svg|ico|txt|xml|json|woff2?|ttf|css|js|map|pdf|mp4)$/i;
+const PUBLIC_FILE = /\.(?:png|jpe?g|webp|avif|gif|svg|ico|txt|xml|json|webmanifest|woff2?|ttf|css|js|map|pdf|mp4)$/i;
 
 function detectLocale(request: NextRequest): string {
   const cookie = request.cookies.get("NEXT_LOCALE")?.value;
