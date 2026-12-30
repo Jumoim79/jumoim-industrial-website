@@ -186,3 +186,44 @@ git --git-dir="D:\JUMOIM_SYSTEM\_backups\old-github-repo\full-mirror-20261229-00
    - 连接时若 GitHub 授权页要求授予该私有仓库访问权限，请业主在浏览器确认。
 3. 连接完成后，`new-site` 分支推送会自动生成 Preview（若未自动触发，在 Deployments 里对 `new-site` 点 Redeploy）。届时无需业主粘贴 URL：代理可用
    `curl -x http://127.0.0.1:7899 https://jumoim-production-git-new-site-jumoin-s-projects.vercel.app/` 探测并完成第七阶段验证。
+
+## 11. Phase 3 — new-site 分支与 Vercel Preview 状态（2026-12-29 追加）
+
+目标：建立独立 `new-site` 分支并部署 Vercel Preview（只允许 Preview，不允许 Production）。
+
+### 11.1 检查结果
+
+| 项目 | 结果 |
+| --- | --- |
+| 本地分支 / HEAD | `master` = `f1d31d6`，工作区干净；跟踪 `origin/new-site` |
+| 远程分支 | `main` = `aa0ad53`（**未改动**）、`new-site` = `f1d31d6`（已推送） |
+| GitHub 私有化 | ❌ 仍为 **Public**（匿名 API：HTTP 200 / `visibility=public` / `pushed_at=2026-12-29T11:23:34Z`） |
+| `gh` 登录态 | ❌ 未登录 |
+| Vercel Git 集成 | ❌ **未连接**：GitHub `deployments=[]`、`commits/f1d31d6/status total=0`、`check-runs total=0`；经代理访问分支别名 `jumoim-production-git-new-site-jumoin-s-projects.vercel.app` → **404 DEPLOYMENT_NOT_FOUND** |
+| Vercel CLI 凭据 | ❌ `VERCEL_TOKEN` 未设置；`%APPDATA%\com.vercel.cli\auth.json` 不存在（无登录态，不能用 CLI 触发 Preview；也禁止向聊天索要 token） |
+| Vercel 部署保护 | ⚠️ 开启：项目默认别名 `jumoim-production-jumoin-s-projects.vercel.app` 经代理访问返回 **302 → vercel.com/sso-api**（Vercel Authentication） |
+| 生产站点 | 未改动：`www.jumoim.com/en` 200（旧站，`X-Matched-Path: /[locale]`）；`jumoim.com` → 308 → `www.jumoim.com` |
+
+### 11.2 本地发布审计（Phase 3 第 5 项，全部通过）
+
+| 检查 | 结果 |
+| --- | --- |
+| `node scripts/validate-content.mjs` | exit 0，22 个内容文件（11 语种 × site/cases）全部 ✓ |
+| `npx eslint src` | exit 0，0 问题 |
+| `npm run build`（默认 / Vercel 目标） | exit 0，SSG 生成 11 语种 11 页面 + 6 案例；`.next/standalone` 不存在（Vercel 兼容） |
+| `git status --short` | 空（干净） |
+
+### 11.3 结论：Preview 被 Vercel Git 集成阻塞（未产生任何 Vercel 构建）
+
+- 本阶段**无法**生成真实 Preview URL：现有 Vercel 项目 `jumoin-s-projects/jumoim-production` 没有连接 `Jumoim79/jumoim-industrial-website`，因此推送 `new-site` 不会触发构建；本机也没有 Vercel 登录态/token，不能用 CLI 部署。
+- 未解决/待业主操作（按顺序）：
+  1. GitHub 仓库改为 **Private**（Settings → Danger Zone → Change visibility；或 `gh auth login` 后由代理执行 `gh repo edit --visibility private`）。
+  2. Vercel 项目 → Settings → Git → **Connect Git Repository** → 选择 `Jumoim79/jumoim-industrial-website`（私有仓库需在 GitHub 授权页允许 Vercel App 访问）。Production Branch 保持 `main`；Install `npm ci`、Build `npm run build`、Output Directory 留空、Node.js 22.x、**不设置任何环境变量**（尤其不要设 `NEXT_OUTPUT`）。
+  3. 连接后，Vercel 会先对 `main` 做一次 Production 构建（`main` = 旧站源码：Next 16.2.9 / React 19，https://github.com/Jumoim79/jumoim-industrial-website 的旧代码），**不会**改变线上内容（仍是旧站），但会产生一次新的生产部署记录——这是 Vercel 连接仓库的正常行为；若业主不希望立即发生，可在连接前先确认。
+  4. 连好之后由代理推一个空提交到 `new-site` 触发 Preview：
+     `git commit --allow-empty -m "chore: trigger preview for new-site" && git push origin new-site`
+     （只影响 `new-site`，不触碰 `main`、不触发生产）。
+  5. **部署保护**：项目默认别名 302 到 `vercel.com/sso-api`，Preview URL 很可能同样被 SSO 保护。为了让代理用 `curl -x http://127.0.0.1:7899` 自动验证，业主需二选一：
+     - Vercel → 项目 → Settings → Deployment Protection → 关闭（或仅对 Preview 关闭）；或
+     - 开启 **Protection Bypass for Automation**，把生成的 secret 写入本机环境变量（例如 `$env:VERCEL_BYPASS_TOKEN`）而不是聊天窗口，代理可读取使用。
+     否则只能由业主在浏览器里人工查看 Preview 并确认。
