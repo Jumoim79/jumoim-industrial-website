@@ -156,7 +156,7 @@
     "advantages": {
       "eyebrow": "03 — Porquê a JUMOIM",
       "title": "Disciplina de engenharia que pode auditar",
-      "lead": "Não competimos com slogans. Estas são as práticas de trabalho que tornam seguro comprar a um fabricante de ferramentas chinês a partir da Europa e da América do Norte.",
+      "lead": "Não competimos com slogans. Estas são as práticas de trabalho que tornam seguro comprar a um parceiro de fabrico de precisão chinês a partir da Europa e da América do Norte.",
       "items": [
         { "title": "Um engenheiro, um único interlocutor", "text": "Um único engenheiro de projeto é responsável pelo seu trabalho desde o DFM até ao envio e responde em inglês, sem transferências comerciais." },
         { "title": "Arrefecimento conforme interno", "text": "Concebemos, imprimimos e acabamos os insertos impressos nós próprios, pelo que a tecnologia é aplicada onde traz valor e não é vendida por defeito." },
@@ -748,7 +748,7 @@
     "about": {
       "hero": {
         "eyebrow": "Sobre a JUMOIM",
-        "title": "Uma oficina de ferramentas chinesa que trabalha como os compradores europeus esperam.",
+        "title": "Um parceiro de fabrico de precisão que trabalha como os compradores europeus esperam.",
         "lead": "A JUMOIM é um parceiro de ferramentas de precisão e fabrico para fabricantes OEM industriais. Combinamos o fabrico interno de moldes e estampos, a maquinação CNC e a impressão 3D em metal com uma comunicação de projeto clara, documentada e em inglês."
       },
       "blocks": [

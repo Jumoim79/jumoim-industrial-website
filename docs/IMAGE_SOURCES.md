@@ -66,3 +66,22 @@
 
 脚本：`scripts/fix-images4.mjs`（降饱和 0.85/0.9 + cover 裁切到 1600×1100 + 放大时锐化）。
 缓存版本同步从 `?v=4` 提升到 **`?v=5`**（`src/config/pages.ts`、`src/content/cases/registry.ts`、`src/app/[locale]/page.tsx`、`contact/page.tsx`），浏览器会重新拉取新图。
+
+## 第五轮：按业主截图反馈修正（4 张图片 + 定位文案）
+
+| 位置 | 新图 | 说明 |
+| --- | --- | --- |
+| `services/metal-mold-main.webp`（精密五金模具页头图） | `D:\图\metal-mold.webp` | 精密冲压模架（导柱＋模板），替换原来的粗糙冲压件堆叠照 |
+| `cases/case-01-cover.webp`（八腔热流道模具案例封面） | `D:\图\case-01-cover.webp` | 八腔模具型腔板（8 个型芯清晰可见），与案例内容对应（原为注塑机车间照） |
+| `ai/case001_technical.webp`（金属打印型芯镶件案例封面） | `D:\图\metal-3d-printing-main-1.webp` | LPBF 金属打印点阵件，与「金属 3D 打印」案例对应（原为汽车发动机皮带照） |
+| `services/metal-3d-printing-main.webp`（金属 3D 打印页头图） | Unsplash `photo-1638959492386-f9a68d55c374` | 金属增材设备近景（深色调，适合深色页头），避免与案例封面重复 |
+
+脚本：`scripts/fix-images5.mjs`。缓存版本 `?v=5` → **`?v=6`**（`src/config/pages.ts`、`src/content/cases/registry.ts`、`src/app/[locale]/page.tsx`、`contact/page.tsx`）。
+
+### 文案定位修正（「不只是模具厂，而是精密制造 / 精密件服务商」）
+
+- `pages.about.hero.title`（11 语种）：
+  - en: “A precision manufacturing partner that works the way European buyers expect.”
+  - zh: “一家按欧洲买家所期待的方式运作的精密制造服务商。”
+  - de/fr/ja/ko/es/it/nl/pt/sv 同步改为「Präzisionsfertigungspartner / partenaire de fabrication de précision / 精密製造パートナー / 정밀 제조 파트너 / socio de fabricación de precisión / partner di produzione di precisione / precisiefabricagepartner / parceiro de fabrico de precisão / precisionspartner」表述。
+- `home.advantages.lead`（11 语种）：把 “Chinese toolmaker / 中国模具厂 / 金型メーカー / 금형 제조사 / Werkzeugbauer …” 统一改为 “Chinese precision manufacturing partner / 中国精密制造服务商 / 精密製造パートナー …”。

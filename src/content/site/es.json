@@ -156,7 +156,7 @@
     "advantages": {
       "eyebrow": "03 — Por qué JUMOIM",
       "title": "Disciplina de ingeniería que usted puede auditar",
-      "lead": "No competimos con eslóganes. Estas son las prácticas de trabajo que hacen seguro comprar a un fabricante de utillaje chino desde Europa y Norteamérica.",
+      "lead": "No competimos con eslóganes. Estas son las prácticas de trabajo que hacen seguro comprar a un socio de fabricación de precisión chino desde Europa y Norteamérica.",
       "items": [
         { "title": "Un ingeniero, un único interlocutor", "text": "Un solo ingeniero de proyecto se responsabiliza de su trabajo desde el DFM hasta el envío y responde en inglés, sin traspasos comerciales." },
         { "title": "Refrigeración conforme interna", "text": "Diseñamos, imprimimos y acabamos los insertos impresos nosotros mismos, de modo que la tecnología se aplica donde aporta valor y no se vende por defecto." },
@@ -748,7 +748,7 @@
     "about": {
       "hero": {
         "eyebrow": "Sobre JUMOIM",
-        "title": "Un taller de utillaje chino que trabaja como esperan los compradores europeos.",
+        "title": "Un socio de fabricación de precisión que trabaja como esperan los compradores europeos.",
         "lead": "JUMOIM es un socio de utillaje de precisión y fabricación para fabricantes OEM industriales. Combinamos la fabricación interna de moldes y troqueles, el mecanizado CNC y la impresión 3D metálica con una comunicación de proyecto clara, documentada y en inglés."
       },
       "blocks": [

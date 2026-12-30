@@ -156,7 +156,7 @@
     "advantages": {
       "eyebrow": "03 — Why JUMOIM",
       "title": "Engineering discipline you can audit",
-      "lead": "We do not compete on slogans. These are the working practices that make a Chinese toolmaker safe to buy from in Europe and North America.",
+      "lead": "We do not compete on slogans. These are the working practices that make a Chinese precision manufacturing partner safe to buy from in Europe and North America.",
       "items": [
         { "title": "One engineer, one point of contact", "text": "A single project engineer owns your job from DFM to shipment and answers in English — no sales hand-off." },
         { "title": "Conformal cooling in-house", "text": "We design, print and finish printed inserts ourselves, so the technology is applied where it pays off — not sold by default." },
@@ -748,7 +748,7 @@
     "about": {
       "hero": {
         "eyebrow": "About JUMOIM",
-        "title": "A Chinese toolroom that works the way European buyers expect.",
+        "title": "A precision manufacturing partner that works the way European buyers expect.",
         "lead": "JUMOIM is a precision tooling and manufacturing partner for industrial OEMs. We combine in-house mold and die making, CNC machining and metal 3D printing with clear, documented, English-language project communication."
       },
       "blocks": [
