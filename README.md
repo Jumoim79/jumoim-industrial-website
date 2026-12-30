@@ -112,6 +112,8 @@ scripts/validate-content.mjs 多语言内容校验
 
 ## 10. 后台、AI 接口与 SEO 提交
 
-- 后台：/admin（登录密码来自 ADMIN_PASSWORD；本地模式直接写 src/content，线上配置 GITHUB_TOKEN 后通过 GitHub API 提交并触发 Vercel 部署）
-- AI 更新接口：GET/POST /api/admin/content（Bearer ADMIN_API_TOKEN，支持 content 整体替换或 patch 点路径修改）——详见 docs/ADMIN_AND_AI_API.md`n- SEO 提交：Google Search Console / Bing / 百度 验证码通过环境变量注入（GOOGLE_SITE_VERIFICATION 等）+ 
-pm run seo:indexnow——详见 docs/SEO_SUBMISSION_GUIDE.md`n- 图片来源与许可：docs/IMAGE_SOURCES.md（Unsplash License，可商用无需署名）
+- **内容后台 `/admin`**：登录密码来自 `ADMIN_PASSWORD`；本地模式直接写 `src/content/*.json`，线上配置 `GITHUB_TOKEN` 后通过 GitHub API 提交并触发 Vercel 重新部署。详见 `docs/ADMIN_AND_AI_API.md`。
+- **AI 更新接口**：`GET/POST /api/admin/content`（`Authorization: Bearer $ADMIN_API_TOKEN`，支持 `content` 整体替换或 `patch` 点路径修改）。详见 `docs/ADMIN_AND_AI_API.md`。
+- **搜索引擎验证**：`GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION` / `BAIDU_SITE_VERIFICATION` / `YANDEX_SITE_VERIFICATION` / `SOGOU_SITE_VERIFICATION` 环境变量注入验证 meta；提交步骤见 `docs/SEO_SUBMISSION_GUIDE.md`。
+- **IndexNow 推送**：`npm run seo:indexnow`（可加 `-- --dry-run`、`--sitemap=<url>`）。
+- **图片来源与许可**：`docs/IMAGE_SOURCES.md`（Unsplash License，可商用、无需署名）；重新下载用 `npm run images:fetch`。
