@@ -40,3 +40,19 @@
 - 处理脚本：`node scripts/build-logo.mjs`（`--source=<png>`）：6× Lanczos 放大 → 像素分类（红/白/透明）→ 红色统一归一为 **#c71516**、白色归一为纯白、六边形以外全透明（红像素凸包判定内部）→ 再缩小生成抗锯齿位图。
 - 产物：`public/logo-jumoim.png`（512）、`logo-jumoim-1024.png`、`favicon.ico`（16/32/48 PNG 内嵌 ICO）、`apple-touch-icon.png`（180，ink 底）、`icon-192.png`、`icon-512.png`、`icon-maskable-512.png`（后三者用于 PWA manifest）。
 - 站点强调色同步改为品牌红：`--color-accent: #c71516`（悬停 `#9e1011`）。
+
+## 第三轮：按业主截图反馈修正（3 张 + 缓存刷新）
+
+问题来源：业主截图里的「随形水路」与「质量」区块仍是第一轮图片 —— 浏览器对 `/_next/image?url=…` 做了缓存，URL 没变所以没刷新；另外 `case-02-cover`（钢卷）主题不符。
+
+处理（`scripts/fix-images3.mjs`）：
+
+| 站点文件 | 处理 |
+| --- | --- |
+| `home/conformal-cooling-home.webp` | 业主指定的「传统冷却 vs 随形水路」双联剖切对照图（`D:\图\conformal-cooling.webp`）：分别裁出左右两幅，等比并排合成到 1600×900 白底画布（保留红色水路颜色）；首页该区块图片框由 4:3 改为 **16:9**、去掉 `grayscale`、减淡叠加渐变，使对比图完整清晰 |
+| `services/conformal-cooling-main.webp` | 单幅剖切渲染（`D:\图\conformal-cooling-home.webp`），裁切到 1600×1100 并锐化，避免深色页头出现白底上下留白 |
+| `cases/case-02-cover.webp` | 连续冲压模三维图（`D:\图\case-02-cover.webp`），替换原来的黑白钢卷照片 |
+
+**缓存刷新**：所有 `/images/**.webp` 引用统一追加 `?v=4`（`src/config/pages.ts`、`src/content/cases/registry.ts`、`src/app/[locale]/page.tsx`、`contact/page.tsx`）；图标追加 `?v=2`（`layout.tsx`、`manifest.ts`）。Next/Image 会按新的 `url` 参数重新优化，浏览器也会重新下载 —— 以后替换同名图片时把版本号 +1 即可。
+
+质量区块（首页「可测量、可记录、可追溯」）在第二轮已换成 `D:\图\quality-control-home.webp`（三坐标测头检测），本次因缓存刷新才真正显示出来。

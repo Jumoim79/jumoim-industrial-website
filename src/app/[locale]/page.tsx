@@ -34,19 +34,19 @@ const divisionCards: {
   {
     key: "plasticMold",
     href: "/plastic-mold",
-    image: "/images/home/plastic-mold-home.webp",
+    image: "/images/home/plastic-mold-home.webp?v=4",
     extra: [{ key: "conformalCooling", href: "/conformal-cooling-mold" }],
   },
   {
     key: "metalMold",
     href: "/metal-mold",
-    image: "/images/home/metal-mold-home.webp",
+    image: "/images/home/metal-mold-home.webp?v=4",
     extra: [],
   },
   {
     key: "parts",
     href: "/capabilities",
-    image: "/images/home/production-home.webp",
+    image: "/images/home/production-home.webp?v=4",
     extra: [
       { key: "cnc", href: "/cnc-machining" },
       { key: "metal3d", href: "/metal-3d-printing" },
@@ -62,7 +62,7 @@ export function generateMetadata({ params }: Props): Metadata {
     path: "/",
     title: dict.meta.pages.home.title,
     description: dict.meta.pages.home.description,
-    image: "/images/home/hero-mold.webp",
+    image: "/images/home/hero-mold.webp?v=4",
   });
 }
 
@@ -118,7 +118,7 @@ export default function HomePage({ params }: Props) {
             <div className="relative">
               <div className="relative aspect-[4/3] w-full overflow-hidden border border-white/10">
                 <Image
-                  src="/images/home/hero-mold.webp"
+                  src="/images/home/hero-mold.webp?v=4"
                   alt={hero.imageAlt}
                   fill
                   priority
@@ -221,16 +221,16 @@ export default function HomePage({ params }: Props) {
         <div className="dark-grid absolute inset-0 opacity-60" aria-hidden="true" />
         <div className="wrap relative grid gap-10 py-16 sm:py-20 lg:grid-cols-12 lg:items-center lg:gap-14">
           <div className="order-2 lg:order-1 lg:col-span-5">
-            <div className="relative aspect-[4/3] w-full overflow-hidden border border-white/10">
+            <div className="relative aspect-[16/9] w-full overflow-hidden border border-white/10">
               <Image
-                src="/images/home/conformal-cooling-home.webp"
+                src="/images/home/conformal-cooling-home.webp?v=4"
                 alt={cc.name}
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"
-                className="object-cover grayscale"
+                className="object-cover"
               />
               <div
-                className="absolute inset-0 bg-gradient-to-tr from-ink/75 via-ink/20 to-transparent"
+                className="absolute inset-0 bg-gradient-to-tr from-ink/45 via-transparent to-transparent"
                 aria-hidden="true"
               />
             </div>
@@ -379,7 +379,7 @@ export default function HomePage({ params }: Props) {
           <div className="lg:col-span-5">
             <div className="relative aspect-[4/3] w-full overflow-hidden border border-white/10">
               <Image
-                src="/images/home/quality-control-home.webp"
+                src="/images/home/quality-control-home.webp?v=4"
                 alt={quality.title}
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"
