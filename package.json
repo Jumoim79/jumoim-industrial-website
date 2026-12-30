@@ -11,7 +11,9 @@
     "start": "next start",
     "lint": "eslint",
     "build:node": "node scripts/build-standalone.mjs",
-    "build:static": "node scripts/build-static.mjs"
+    "build:static": "node scripts/build-static.mjs",
+    "seo:indexnow": "node scripts/indexnow-submit.mjs",
+    "images:fetch": "node scripts/fetch-images.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",

@@ -7,7 +7,7 @@ import { company } from "@/config/company";
 import { isLocale, localeMeta, locales, type Locale } from "@/i18n/config";
 import { getSite } from "@/lib/i18n";
 import { SITE_URL } from "@/lib/seo";
-import { organizationJsonLd } from "@/lib/seo";
+import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -48,6 +48,16 @@ export async function generateMetadata({
       },
     },
     formatDetection: { telephone: false },
+    // Search-engine ownership verification (set the env vars in Vercel when you add the property there)
+    verification: {
+      google: process.env.GOOGLE_SITE_VERIFICATION || undefined,
+      yandex: process.env.YANDEX_SITE_VERIFICATION || undefined,
+      other: {
+        ...(process.env.BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION } : {}),
+        ...(process.env.BAIDU_SITE_VERIFICATION ? { "baidu-site-verification": process.env.BAIDU_SITE_VERIFICATION } : {}),
+        ...(process.env.SOGOU_SITE_VERIFICATION ? { "sogou_site_verification": process.env.SOGOU_SITE_VERIFICATION } : {}),
+      },
+    },
   };
 }
 
@@ -74,6 +84,10 @@ export default function LocaleLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd()) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd(locale)) }}
         />
         <a
           href="#main"

@@ -104,5 +104,14 @@ scripts/validate-content.mjs 多语言内容校验
 | `scripts/make-zips.ps1` | 把 `out/` 与 `deploy/dist/node-build/` 打成 `deploy/dist/jumoim-static.zip` / `jumoim-node.zip` |
 | `scripts/make-backup.ps1` | 变更前备份到项目外 `D:\JUMOIM_SYSTEM\_backups\`（排除 `.env*`、`.git`、`node_modules`、`.next`、`out`、`deploy\dist`） |
 | `scripts/prune-public.mjs [--apply]` | 找出/移走 `public/` 里未被引用的资源（移到 `_archive`，不删除） |
+| `npm run images:fetch` | 从 Unsplash 重新下载 27 张工业摄影图并转 webp 写入 `public/images`（来源见 `docs/IMAGE_SOURCES.md`） |
+| `npm run seo:indexnow [-- --dry-run]` | 把 `out/sitemap.xml`（或 `--sitemap=<url>`）里的 URL 推送给 IndexNow（Bing/Yandex/Naver/Seznam） |
+| `/admin` 后台 + `/api/admin/content` | 内容后台（`ADMIN_PASSWORD`）与 AI 更新 API（`ADMIN_API_TOKEN`），详见 `docs/ADMIN_AND_AI_API.md` |
 
 发布审计与 GitHub / Vercel 对接步骤见 `docs/RELEASE_AUDIT.md`。
+
+## 10. 后台、AI 接口与 SEO 提交
+
+- 后台：/admin（登录密码来自 ADMIN_PASSWORD；本地模式直接写 src/content，线上配置 GITHUB_TOKEN 后通过 GitHub API 提交并触发 Vercel 部署）
+- AI 更新接口：GET/POST /api/admin/content（Bearer ADMIN_API_TOKEN，支持 content 整体替换或 patch 点路径修改）——详见 docs/ADMIN_AND_AI_API.md`n- SEO 提交：Google Search Console / Bing / 百度 验证码通过环境变量注入（GOOGLE_SITE_VERIFICATION 等）+ 
+pm run seo:indexnow——详见 docs/SEO_SUBMISSION_GUIDE.md`n- 图片来源与许可：docs/IMAGE_SOURCES.md（Unsplash License，可商用无需署名）

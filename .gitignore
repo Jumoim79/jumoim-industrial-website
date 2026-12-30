@@ -64,3 +64,6 @@ next-env.d.ts
 *.log
 *.tmp
 Thumbs.db
+
+# image download scratch space
+scripts/.image-tmp/

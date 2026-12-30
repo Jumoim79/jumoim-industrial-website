@@ -42,7 +42,12 @@ function detectLocale(request: NextRequest): string {
 export function middleware(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
 
-  if (PUBLIC_FILE.test(pathname) || pathname.startsWith("/_next")) {
+  if (
+    PUBLIC_FILE.test(pathname) ||
+    pathname.startsWith("/_next") ||
+    pathname.startsWith("/admin") ||
+    pathname.startsWith("/api")
+  ) {
     return NextResponse.next();
   }
 

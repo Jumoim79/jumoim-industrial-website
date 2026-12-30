@@ -93,6 +93,7 @@ export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": `${SITE_URL}/#organization`,
     name: company.brand,
     legalName: company.legalName,
     url: SITE_URL,
@@ -152,5 +153,26 @@ export function faqJsonLd(items: { q: string; a: string }[]) {
       name: item.q,
       acceptedAnswer: { "@type": "Answer", text: item.a },
     })),
+  };
+}
+
+/** WebSite node (helps search engines associate the 11 language trees with one site). */
+export function websiteJsonLd(locale: Locale) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE_URL}/#website`,
+    name: company.brand,
+    url: SITE_URL,
+    inLanguage: localeMeta[locale].htmlLang,
+    publisher: { "@id": `${SITE_URL}/#organization` },
+  };
+}
+
+export function imageObjectJsonLd(input: { url: string; caption: string }) {
+  return {
+    "@type": "ImageObject",
+    url: absoluteUrl(input.url),
+    caption: input.caption,
   };
 }
