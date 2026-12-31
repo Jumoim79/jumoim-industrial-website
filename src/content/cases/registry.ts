@@ -22,12 +22,12 @@ export const caseRegistry: CaseRegistryItem[] = [
   {
     slug: "conformal-cooling-insert",
     division: "conformalCooling",
-    cover: "/images/cases/automotive_conformal_cooling_mold_case_study/hero.webp?v=7",
+    cover: "/images/cases/automotive_conformal_cooling_mold_case_study/hero.webp?v=8",
     gallery: [
-      "/images/cases/automotive_conformal_cooling_mold_case_study/engineering.webp?v=7",
-      "/images/cases/automotive_conformal_cooling_mold_case_study/process.webp?v=7",
-      "/images/cases/automotive_conformal_cooling_mold_case_study/result.webp?v=7",
-      "/images/cases/automotive_conformal_cooling_mold_case_study/challenge.webp?v=7",
+      "/images/cases/automotive_conformal_cooling_mold_case_study/engineering.webp?v=8",
+      "/images/cases/automotive_conformal_cooling_mold_case_study/process.webp?v=8",
+      "/images/cases/automotive_conformal_cooling_mold_case_study/result.webp?v=8",
+      "/images/cases/automotive_conformal_cooling_mold_case_study/challenge.webp?v=8",
     ],
     related: ["conformalCooling", "plasticMold"],
     featured: true,
@@ -36,7 +36,7 @@ export const caseRegistry: CaseRegistryItem[] = [
   {
     slug: "multi-cavity-injection-mold",
     division: "plasticMold",
-    cover: "/images/cases/case-01-cover.webp?v=7",
+    cover: "/images/cases/case-01-cover.webp?v=8",
     gallery: [],
     related: ["plasticMold", "quality"],
     featured: true,
@@ -45,7 +45,7 @@ export const caseRegistry: CaseRegistryItem[] = [
   {
     slug: "progressive-stamping-die",
     division: "metalMold",
-    cover: "/images/cases/case-02-cover.webp?v=7",
+    cover: "/images/cases/case-02-cover.webp?v=8",
     gallery: [],
     related: ["metalMold", "cnc"],
     featured: true,
@@ -54,7 +54,7 @@ export const caseRegistry: CaseRegistryItem[] = [
   {
     slug: "five-axis-cnc-housing",
     division: "cnc",
-    cover: "/images/cases/case-03-cover.webp?v=7",
+    cover: "/images/cases/case-03-cover.webp?v=8",
     gallery: [],
     related: ["cnc", "quality"],
     featured: false,
@@ -63,8 +63,8 @@ export const caseRegistry: CaseRegistryItem[] = [
   {
     slug: "metal-printed-insert",
     division: "metal3d",
-    cover: "/images/ai/case001_technical.webp?v=7",
-    gallery: ["/images/ai/case001_detail.webp?v=7", "/images/ai/case001_engineering.webp?v=7"],
+    cover: "/images/ai/case001_technical.webp?v=8",
+    gallery: ["/images/ai/case001_detail.webp?v=8", "/images/ai/case001_engineering.webp?v=8"],
     related: ["metal3d", "conformalCooling"],
     featured: false,
     order: 5,
@@ -72,8 +72,8 @@ export const caseRegistry: CaseRegistryItem[] = [
   {
     slug: "integrated-tooling-program",
     division: "integrated",
-    cover: "/images/services/production-main.webp?v=7",
-    gallery: ["/images/factory/factory.webp?v=7"],
+    cover: "/images/services/production-main.webp?v=8",
+    gallery: ["/images/factory/factory.webp?v=8"],
     related: ["capabilities", "plasticMold", "metalMold"],
     featured: false,
     order: 6,

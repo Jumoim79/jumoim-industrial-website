@@ -96,3 +96,11 @@
 
 脚本：`scripts/fix-images6.mjs`（降饱和 0.92–0.95、cover 到 1600×1100、放大时按比例锐化——`image.jpg` ×1.40、另外两张 ×1.78）。
 缓存版本 `?v=6` → **`?v=7`**（`src/config/pages.ts`、`src/content/cases/registry.ts`、`src/app/[locale]/page.tsx`、`contact/page.tsx`）。
+
+## 第七轮：CNC 加工页头图换成业主指定照片
+
+| 站点文件 | 新图 | 说明 |
+| --- | --- | --- |
+| `services/cnc-machining-main.webp`（CNC 加工页头图） | `D:\图\case-03-home.webp` | 与业主附件同场景的本地原图：深色机床内腔、主轴＋冷却喷嘴正在精铣铝合金型腔块（附件本身未落到本机磁盘，`D:\图` 里有 800×600 的同一张）。按 16:11 cover 到 1600×1100，2.0× Lanczos 放大并锐化（sigma≈1.3），饱和 0.95、webp q80。 |
+
+脚本：`scripts/fix-images7.mjs`。缓存版本 `?v=7` → **`?v=8`**（`src/config/pages.ts`、`src/content/cases/registry.ts`、`src/app/[locale]/page.tsx`、`contact/page.tsx`）。
