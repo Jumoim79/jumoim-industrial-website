@@ -85,3 +85,14 @@
   - zh: “一家按欧洲买家所期待的方式运作的精密制造服务商。”
   - de/fr/ja/ko/es/it/nl/pt/sv 同步改为「Präzisionsfertigungspartner / partenaire de fabrication de précision / 精密製造パートナー / 정밀 제조 파트너 / socio de fabricación de precisión / partner di produzione di precisione / precisiefabricagepartner / parceiro de fabrico de precisão / precisionspartner」表述。
 - `home.advantages.lead`（11 语种）：把 “Chinese toolmaker / 中国模具厂 / 金型メーカー / 금형 제조사 / Werkzeugbauer …” 统一改为 “Chinese precision manufacturing partner / 中国精密制造服务商 / 精密製造パートナー …”。
+
+## 第六轮：三个业务页头图按业主指示替换（3 张）
+
+| 站点文件 | 新图 | 说明 |
+| --- | --- | --- |
+| `services/cnc-machining-main.webp`（CNC 加工页头图） | `D:\图\image.jpg` | CNC 加工中心主轴＋刀库，替换原来的生产线照片 |
+| `services/metal-3d-printing-main.webp`（金属 3D 打印页头图） | `D:\图\metal-3d-printing-home.webp` | LPBF 金属打印点阵件（业主指定的那张图），替换 3D 打印机喷头照 |
+| `services/conformal-cooling-main.webp`（随形水路页头图） | `D:\图\conformal-cooling-home-2.webp` | 带蓝色随形水路的模仁图（业主参考的是透明模＋蓝水路＋金属镶件实拍，该实拍带“南俊然3D打印”第三方水印、本机无原始文件；选用本地同主题蓝水路模仁图，无水印问题；若把原图放进 `D:\图` 可再替换并裁掉水印） |
+
+脚本：`scripts/fix-images6.mjs`（降饱和 0.92–0.95、cover 到 1600×1100、放大时按比例锐化——`image.jpg` ×1.40、另外两张 ×1.78）。
+缓存版本 `?v=6` → **`?v=7`**（`src/config/pages.ts`、`src/content/cases/registry.ts`、`src/app/[locale]/page.tsx`、`contact/page.tsx`）。

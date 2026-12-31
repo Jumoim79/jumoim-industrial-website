@@ -34,19 +34,19 @@ const divisionCards: {
   {
     key: "plasticMold",
     href: "/plastic-mold",
-    image: "/images/home/plastic-mold-home.webp?v=6",
+    image: "/images/home/plastic-mold-home.webp?v=7",
     extra: [{ key: "conformalCooling", href: "/conformal-cooling-mold" }],
   },
   {
     key: "metalMold",
     href: "/metal-mold",
-    image: "/images/home/metal-mold-home.webp?v=6",
+    image: "/images/home/metal-mold-home.webp?v=7",
     extra: [],
   },
   {
     key: "parts",
     href: "/capabilities",
-    image: "/images/home/production-home.webp?v=6",
+    image: "/images/home/production-home.webp?v=7",
     extra: [
       { key: "cnc", href: "/cnc-machining" },
       { key: "metal3d", href: "/metal-3d-printing" },
@@ -62,7 +62,7 @@ export function generateMetadata({ params }: Props): Metadata {
     path: "/",
     title: dict.meta.pages.home.title,
     description: dict.meta.pages.home.description,
-    image: "/images/home/hero-mold.webp?v=6",
+    image: "/images/home/hero-mold.webp?v=7",
   });
 }
 
@@ -118,7 +118,7 @@ export default function HomePage({ params }: Props) {
             <div className="relative">
               <div className="relative aspect-[4/3] w-full overflow-hidden border border-white/10">
                 <Image
-                  src="/images/home/hero-mold.webp?v=6"
+                  src="/images/home/hero-mold.webp?v=7"
                   alt={hero.imageAlt}
                   fill
                   priority
@@ -223,7 +223,7 @@ export default function HomePage({ params }: Props) {
           <div className="order-2 lg:order-1 lg:col-span-5">
             <div className="relative aspect-[16/9] w-full overflow-hidden border border-white/10">
               <Image
-                src="/images/home/conformal-cooling-home.webp?v=6"
+                src="/images/home/conformal-cooling-home.webp?v=7"
                 alt={cc.name}
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"
@@ -379,7 +379,7 @@ export default function HomePage({ params }: Props) {
           <div className="lg:col-span-5">
             <div className="relative aspect-[4/3] w-full overflow-hidden border border-white/10">
               <Image
-                src="/images/home/quality-control-home.webp?v=6"
+                src="/images/home/quality-control-home.webp?v=7"
                 alt={quality.title}
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"

@@ -19,7 +19,7 @@ export function generateMetadata({ params }: Props): Metadata {
     path: "/contact",
     title: dict.meta.pages.contact.title,
     description: dict.meta.pages.contact.description,
-    image: "/images/services/production-main.webp?v=6",
+    image: "/images/services/production-main.webp?v=7",
   });
 }
 
