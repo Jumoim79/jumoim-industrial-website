@@ -121,3 +121,5 @@
 - 旧案例图片已移出站点：`public/images/cases/case-01..03-cover.webp`、`public/images/cases/automotive_conformal_cooling_mold_case_study/`、`public/images/ai/` → `_archive/removed-case-images-2026-12/`（保留可回滚）。
 - `src/content/cases/registry.ts` 重写为 5 个新 slug（封面地址带 `?v=9`）；`src/content/cases/{11 语种}.json` 全部替换为新 5 个案例（英文为源，其余 10 语种由翻译任务生成并用 `scripts/validate-content.mjs` 校验）。
 - 首页「Selected work」展示前 3 个（随形水路镶件、铝合金 3D 打印支架、CNC 铝合金壳体）；业务页关联案例随 `related` 自动更新。
+
+> 同轮补充：随形水路业务页头图 services/conformal-cooling-main.webp 也换成业主那张实拍（透明示范镶件＋金属打印镶件，ssets/cases-src/conformal-cooling-hero-source.jpeg，640×480 → cover 1600×1100，2.5× 放大＋锐化，脚本 scripts/fix-images8.mjs）；全部图片缓存版本升至 ?v=9。
