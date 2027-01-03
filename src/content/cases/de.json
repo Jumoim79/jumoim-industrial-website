@@ -1,93 +1,78 @@
 {
   "items": {
-    "conformal-cooling-insert": {
-      "title": "Einsatz mit konturnaher Kühlung für ein dickwandiges Steckverbindergehäuse im Automobil",
-      "sector": "Automobil — Steckverbindergehäuse",
-      "summary": "Ein dickwandiges Gehäuse aus PA66-GF30, gekühlt über zwei gerade gebohrte Kreisläufe: 38 s Zyklus, sichtbare Einfallstellen auf der Außenfläche und Verzug am 92 mm messenden Flansch.",
-      "scope": "Ersatz des konventionellen Kerneinsatzes durch einen gedruckten konturnahen Einsatz, bei unverändertem Formrahmen und unveränderten Normteilen.",
-      "challenge": "Die Wärme konzentrierte sich in drei Domen und an der Kernspitze. Gebohrte Kanäle mussten ausreichend Abstand zu den Domen halten, damit genügend Stahlwand verbleibt, sodass diese Bereiche zuletzt abkühlten. Das Bauteil wurde entformt, während sein Kern noch heiß war, und der Verzug wurde 24 h nach dem Spritzgießen gemessen.",
-      "approach": "Eine thermische Analyse bestätigte die drei Dome und die Kernspitze als Hot Spots. Der Kerneinsatz wurde mit einem konturnahen Kreislauf neu ausgelegt, der jedem Dom in konstantem Abstand folgt und die Kernspitze umläuft. Der Einsatz wurde in Werkzeugstahl gedruckt, spannungsarm geglüht, fertigbearbeitet und in den unveränderten Formrahmen eingepasst.",
-      "verification": "Durchfluss- und Drucktest des neuen Kreislaufs, CMM-Prüfung des Einsatzes, Musterung mit Aufzeichnung von Formtemperatur und Zyklus sowie Bauteilvermessung 24 h nach dem Spritzgießen.",
-      "outcome": "Die Zykluszeit wurde um etwa ein Fünftel reduziert, bei gleicher Bauteiltemperatur zum Zeitpunkt der Entformung. Einfallstellen auf der Außenfläche verschwanden, und der Verzug am Flansch lag bei den geprüften Mustern innerhalb der Zeichnungstoleranz.",
+    "printed-conformal-cooling-insert": {
+      "title": "3D-gedruckter Formeinsatz mit konturnahen Kühlkanälen",
+      "sector": "Spritzguss — Formeinsatz mit konturnaher Kühlung",
+      "summary": "Ein Kerneinsatz, dessen Kühlkanäle nicht in geraden Linien gebohrt werden konnten. Der gedruckte Einsatz folgt der Bauteilgeometrie, und ein transparenter Validierungsblock zeigt den Kühlkreis, bevor der Stahl zerspant wird.",
+      "scope": "Gedruckter Kerneinsatz aus Werkzeugstahl, entwickelt von der Kühlstudie bis zum fertigen Einsatz; transparenter Validierungsblock zur Kontrolle von Durchfluss und Passung.",
+      "challenge": "Der Kern trug einen hohen, schmalen Dom und zwei Seitenrippen. Gerade gebohrte Kanäle mussten zu weit von der Oberfläche entfernt bleiben, daher blieb der Dom zu heiß, der Zyklus war lang und an den Rippenfüßen zeigten sich Einfallstellen.",
+      "approach": "Wir haben das Thermomodell um die Hot Spots herum aufgebaut und den Kanal als mäanderförmige konturnahe Bahn um den Dom und unter den Rippen hindurchgeführt, in gleichmäßigem Wandabstand. Der Kühlkreis wurde zunächst in einem transparenten Block gedruckt, um Durchfluss und Freigängigkeit zu bestätigen; anschließend wurde der Einsatz selbst in Werkzeugstahl gedruckt, spannungsarmgeglüht und fertigbearbeitet.",
+      "verification": "Durchfluss- und Druckprüfung des gedruckten Kühlkreises, CMM-Prüfung von Einsatzgeometrie und Wandstärke sowie ein T1-Versuch mit Aufzeichnung von Werkzeugtemperatur und Zyklus.",
+      "outcome": "Dom und Rippenfüße kühlen im selben Zyklus ab wie das übrige Bauteil; die Einfallstellen an den Rippenfüßen sind verschwunden, und die Zyklusklasse verbesserte sich um rund ein Fünftel.",
       "specs": [
-        "Formrahmen und Normteile: unverändert",
-        "Gedruckter Einsatz aus Werkzeugstahl, spannungsarm geglüht und konventionell fertigbearbeitet",
-        "Wirkungsklasse: Zykluszeit −20 %, Verzug innerhalb der Zeichnungstoleranz"
+        "Transparenter Validierungsblock plus gedruckter Einsatz aus Werkzeugstahl",
+        "Kanäle folgen den Dom- und Rippenflächen bei konstantem Wandabstand",
+        "Verifikation: Durchfluss- und Druckprüfung, CMM, T1-Versuchsbericht"
       ]
     },
-    "multi-cavity-injection-mold": {
-      "title": "Achtfach-Heißkanalform für ein Diagnostikgehäuse",
-      "sector": "Medizin & Diagnostik — Gehäuse für Verbrauchsmaterial",
-      "summary": "Eine Achtfachform mit Nadelverschluss für ein Diagnostikgehäuse, bei dem eine Dichtfläche eben bleiben und die Trennebene gratfrei sein musste.",
-      "scope": "Neue Achtfach-Heißkanalform mit Nadelverschluss, mit dokumentiertem Prozessfenster und Maßbericht für jede Kavität.",
-      "challenge": "Die Dichtfläche hatte eine Ebenheitsanforderung von 0.05 mm bei gratfreier Trennebene. Die verfügbare Presse begrenzte die Aufspannfläche der Form, und die Anschnittpositionen mussten Angussrest von einer Sichtfläche fernhalten.",
-      "approach": "Die DFM-Prüfung zeigte drei Punkte: ein Defizit bei der Entformungsschräge an einer Innenwand, eine Bindenah, die den Dichtbereich kreuzte, und eine Anschnittlage, die Angussrest auf einer Sichtfläche hinterlassen hätte. Bauteil und Anschnittlayout wurden mit dem Kunden angepasst. Die Form wurde mit gehärteten Formnesteinsätzen aus Warmarbeitsstahl, draht erodierter Trennebenengeometrie, feiner Entlüftung und sequenzieller Nadelverschlusssteuerung gebaut.",
-      "verification": "Zwei Musterungsrunden mit Prozessfensterstudie zu Massetemperatur, Formtemperatur und Nachdruck. Zwölf kritische Merkmale wurden an fünf Teilen je Kavität gemessen; Ebenheit und Grat wurden an jeder Kavität geprüft.",
-      "outcome": "Das Prozessfenster wurde dokumentiert und das Bauteil nach der zweiten Musterung freigegeben. Die Form wird mit Rüstblatt und Prüfbericht geliefert, die dieselbe Kavitätennummerierung verwenden wie die Presse des Kunden.",
+    "aluminium-3d-printed-bracket": {
+      "title": "LPBF-gedruckter Halter aus Aluminium mit topologieoptimierten Rippen",
+      "sector": "Industrieanlagen — Halter in Leichtbauweise",
+      "summary": "Ein Halter, der aus drei gefrästen Teilen und zwölf Verbindungselementen bestand, wurde zu einem gedruckten Aluminiumbauteil mit organischen Rippen und integrierten Gitterstrukturen.",
+      "scope": "Bauteilkonsolidierung an einem Aluminiumbauteil aus dem Pulverbettverfahren: Bauvorbereitung, Druck, Spannungsarmglühen, Bearbeitung der Schnittstellen und Prüfung.",
+      "challenge": "Der ursprüngliche Halter war zu schwer und benötigte zwölf Verbindungselemente. Mit konventioneller Zerspanung ließen sich die gekrümmten Rippenverläufe nicht herstellen, und die Montageflächen mussten dennoch enge Ebenheits- und Bohrungstoleranzen einhalten.",
+      "approach": "Wir haben das Rippenlayout an den Lastpfaden ausgerichtet und die drei Teile zu einer Geometrie zusammengeführt. Das Bauteil wurde in AlSi10Mg mit einer Stützstrategie gedruckt, die Dicht- und Montageflächen bearbeitbar beließ. Nach dem Druck wurden die Flächen gefräst, die Bohrungen gerieben und das Bauteil spannungsarmgeglüht.",
+      "verification": "Maßprüfung der bearbeiteten Montageschnittstellen, Dichte- und Härteprüfungen, Sichtprüfung der Gitter- und Rippenübergänge sowie eine Passungsprüfung an der Baugruppe.",
+      "outcome": "In der Baugruppe ging die Teilezahl von drei Teilen und zwölf Verbindungselementen auf ein Teil und vier Verbindungselemente zurück. Die bearbeiteten Schnittstellen halten die Zeichnungstoleranz, und das Rippenlayout sichert die Steifigkeit dort, wo der Lastpfad sie benötigt.",
       "specs": [
-        "8 Kavitäten, sequenzieller Nadelverschluss, Heißkanal",
-        "Gehärtete Formnesteinsätze aus Warmarbeitsstahl, draht erodierte Trennebene",
-        "12 kritische Merkmale für jede der 8 Kavitäten berichtet"
+        "AlSi10Mg-Pulverbettverfahren, ein konsolidierter Halter",
+        "Montageflächen gefräst und Bohrungen gerieben nach dem Druck",
+        "Prüfung: CMM-Bericht, Dichte- und Härteprotokolle"
       ]
     },
-    "progressive-stamping-die": {
-      "title": "Folgeverbundwerkzeug für ein 0.4 mm dünnes Abschirmblech aus Edelstahl für Steckverbinder",
-      "sector": "Elektrotechnik — Abschirmblech für Steckverbinder",
-      "summary": "Ein Abschirmblech aus Edelstahl mit vier Biegungen auf einem 8 mm breiten Band: Grathöhe, Biegewinkel und eine nicht gekennzeichnete Sichtfläche mussten ab dem ersten Hub gehalten werden.",
-      "scope": "Neues Folgeverbundwerkzeug, vom Streifenlayout bis zur Erstmusterfreigabe, mit Verschleißteilliste für die Wartung in der Presse des Kunden.",
-      "challenge": "0.4 mm Edelstahlband mit vier Biegungen, davon zwei mit engem Radius, einer Gratgrenze und einer Sichtfläche, die keine Vorschub- oder Trägerstreifenmarken zeigen durfte. Die Rückfederung musste in den Stationen kompensiert werden und nicht durch Versuch und Irrtum korrigiert.",
-      "approach": "Das Band wurde in acht Stationen ausgelegt, mit einem Trägerstreifenkonzept, das den Vorschub auf der nicht sichtbaren Seite führt. Das Biegen wurde in gestaffelten Stationen mit Rückfederungskorrektur aufgeteilt; Stempel und Einsätze wurden aus pulvermetallurgischem Schnellarbeitsstahl gefertigt, und der Werkzeugaufbau wurde um die Pressendaten des Kunden herum konstruiert.",
-      "verification": "Erstmusterteil gegen die Zeichnung vermessen, Grathöhe an zehn Teilen geprüft, Biegewinkel an beiden kritischen Biegungen gemessen und ein Versuchslauf über 2.000 Hübe mit Streifenfotos.",
-      "outcome": "Nach den ersten Hüben war eine Anpassung an einer Station erforderlich; danach lief das Werkzeug den vollständigen Versuch über 2.000 Hübe ohne Nachschleifen und wurde mit Erstmusterteilen und Verschleißteilliste ausgeliefert.",
+    "cnc-machined-aluminium-housing": {
+      "title": "CNC-gefrästes Aluminiumgehäuse mit Bohrungen auf fünf Seiten",
+      "sector": "Industrieanlagen — Aluminiumgehäuse",
+      "summary": "Ein Gehäuse aus 6061-T6 mit Bohrungen auf fünf Seiten, einem dünnen Flansch und einer Dichtnut, aus dem Vollen in zwei Aufspannungen mit prozessbegleitendem Antasten gefertigt.",
+      "scope": "Zerspanung aus dem Vollen, prozessbegleitendes Antasten und Endprüfung eines hydrogeprüften Gehäuses.",
+      "challenge": "Die Bohrungen und Gewindeanschlüsse liegen auf fünf Seiten, zwei Montageflächen müssen parallel bleiben, und der dünne Flansch konnte sich beim Spannen verformen. Die Serie reichte von einem bis zwanzig Stück.",
+      "approach": "Eine Schwalbenschwanzvorrichtung ermöglichte den Zugang zu fünf Seiten in der ersten Aufspannung; die zweite Aufspannung fertigte die Hauptbohrung und die Dichtnut. Das Antasten in der Maschine legte das Bezugssystem fest und prüfte den Flansch vor den Schlichtgängen, und leichter Spanndruck hielt die dünne Wand stabil.",
+      "verification": "CMM-Bericht zu Bohrungspositionen, parallelen Flächen und der Dichtnut; Oberflächenprüfung an der Dichtfläche; Hydrotest des fertigen Bauteils.",
+      "outcome": "Das Erstmuster bestand nach einer Korrektur des Werkzeug-Offsets. Der Plan mit zwei Aufspannungen beseitigte einen dritten Handhabungsschritt, und die Serie wurde mit Prüfberichten pro Teil ausgeliefert.",
       "specs": [
-        "0.4 mm Edelstahlband, 8 Stationen, Trägerstreifen auf der nicht sichtbaren Seite",
-        "Grathöhe und Biegewinkel am Erstmusterteil berichtet",
-        "Stempel und Einsätze aus pulvermetallurgischem Schnellarbeitsstahl"
+        "6061-T6 aus dem Vollen, zwei Aufspannungen auf der Fünf-Achs-Bearbeitung",
+        "Parallele Flächen und Bohrungspositionen durch CMM dokumentiert",
+        "Hydrotest und Oberflächenprüfung an der Dichtfläche"
       ]
     },
-    "five-axis-cnc-housing": {
-      "title": "Fünfachsig bearbeitetes Verteilergehäuse mit vierzehn sich kreuzenden Bohrkanälen",
-      "sector": "Industrieanlagen — Fluidtechnik",
-      "summary": "Ein Verteilergehäuse aus 6061-T6 mit sich kreuzenden Innenkanälen, einer Lagetoleranz für das Anschlussbild und einer Dichtfläche, die Druck halten musste.",
-      "scope": "Bearbeitung von 1 bis 25 Teilen aus Vollmaterial, mit CMM-Bericht und Dichtheitsprüfung an jedem Teil.",
-      "challenge": "Tiefe Taschen mit einem Tiefen-Breiten-Verhältnis von 5:1, vierzehn sich kreuzende Kanäle, die entgratet werden mussten, eine Lagetoleranz für das Anschlussbild und eine Dichtfläche mit 0.02 mm Ebenheit. Die Losgröße rechtfertigte keine eigenen Vorrichtungen.",
-      "approach": "Der Prozessplan sah zwei Aufspannungen auf einer Fünfachsbearbeitungsmaschine vor: eine Schwalbenschwanzvorrichtung mit Zugang zu fünf Seiten, danach eine Innenbearbeitung für die Dichtmerkmale. Sich kreuzende Kanäle wurden mit lang auskragenden Werkzeugen entgratet und vor dem zweiten Arbeitsgang mit einem Endoskop geprüft.",
-      "verification": "CMM-Bericht zu Anschlussbild, Taschentiefen und Dichtflächen; Oberflächenrauheit an der Dichtfläche geprüft; Dichtheitsprüfung mit 6 bar über drei Minuten an jedem Teil.",
-      "outcome": "Das Erstmuster wurde nach einer Korrektur des Entgratprozesses freigegeben. Der Plan mit zwei Aufspannungen machte eine dritte Aufspannung überflüssig, und die Charge wurde mit CMM-Bericht je Teil und Werkstoffzeugnis ausgeliefert.",
+    "stamping-die-set": {
+      "title": "Präzisions-Stanzwerkzeug für ein gestanztes Blechformteil",
+      "sector": "Elektrotechnik — gestanztes Blechformteil",
+      "summary": "Ein Stanzwerkzeug mit gehärteten Einsätzen, vier Führungssäulen und austauschbaren Stempeln: vom Streifenlayout bis zur Erstmusterfreigabe, mit gemessener Gratenhöhe an der Schnittkante.",
+      "scope": "Neues Stanzwerkzeug auf Basis des Streifenlayouts, der Pressendaten und der Teilezeichnung des Kunden: Werkzeugkonstruktion, Zerspanung, Wärmebehandlung, Montage und Erprobung.",
+      "challenge": "Das Teil war ein dünner Halter mit einer Reihe eng benachbarter Bohrungen und einer abgebogenen Lasche. Gratenhöhe, Bohrungsposition und eine sichtbare Oberfläche mussten über lange Läufe gehalten werden, und das Werkzeug musste in das vorhandene Pressenfenster des Kunden passen.",
+      "approach": "Wir haben zuerst Streifenlayout und Stationenfolge geprüft, den empfindlichen Umformschritt in eine eigene Station ausgelagert und für die hochverschleißenden Stationen gehärtete Einsätze und austauschbare Stempel verwendet. Das Stanzwerkzeug wurde um den Pressentisch des Kunden herum aufgebaut und mit Beilagen auf ein paralleles Schneidspiel eingestellt.",
+      "verification": "Maßbericht des Erstmusterteils, an zehn Teilen gemessene Gratenhöhe, Streifenaufnahmen und ein kurzer Probelauf vor dem Versand.",
+      "outcome": "Das Erstmusterteil hielt nach einer Stationenanpassung die Bohrungspositionen und Gratgrenzen ein. Das Werkzeug wird mit einer Verschleißteilliste und nach Stationen geführten Stempeln geliefert, sodass Ersatzteile über die Nummer nachbestellt werden können.",
       "specs": [
-        "Vollmaterial aus 6061-T6, zwei Aufspannungen auf der Fünfachsbearbeitung",
-        "Anschlussbild und Dichtfläche per CMM berichtet",
-        "Dichtheitsprüfung 6 bar / 3 min an jedem Teil"
+        "Gehärtete Einsätze, austauschbare Stempel, vier Führungssäulen",
+        "Streifenlayout und Umformfolge mit dem Kunden abgestimmt",
+        "Erstmusterbericht, Gratenhöhenmessungen und Streifenaufnahmen"
       ]
     },
-    "metal-printed-insert": {
-      "title": "Metall-3D-gedruckter Kerneinsatz für einen schmalen Kern zwischen tiefen Rippen",
-      "sector": "Unterhaltungselektronik — Strukturrahmen",
-      "summary": "Ein 3.2 mm breiter Kern zwischen vier tiefen Rippen ließ sich durch Bohren nicht kühlen. Der Druck des Einsatzes erlaubte Kanäle nahe der Formnestoberfläche, die den Rippen folgen.",
-      "scope": "Gedruckter Kerneinsatz in einer Hybridform: gedruckte Kühlgeometrie, konventioneller Formrahmen und Normteile.",
-      "challenge": "Der Kern war 3.2 mm breit und 28 mm hoch, mit Rippen auf beiden Seiten. Eine konventionelle Schikane ließ die Rippenfüße zu heiß werden, was beim Entformen zum Anhaften führte, während eine Bohrung näher an der Oberfläche zu wenig Stahl im Kern gelassen hätte.",
-      "approach": "Zwei parallele konturnahe Kanäle wurden entlang der Rippenhöhe geführt, in konstantem Abstand zur Formnestoberfläche und mit definierter Wand zwischen ihnen. Der Einsatz wurde in Werkzeugstahl 1.2709 gedruckt, spannungsarm geglüht und so fertigbearbeitet, dass er in den vorhandenen Formrahmen passt.",
-      "verification": "Druckprüfung beider Kreisläufe, Schnittprüfung des ersten Einsatzes zur Dokumentation der Wandstärke, CMM-Prüfung der Einsatzgeometrie und ein Musterungsvergleich mit dem vorherigen Zyklus.",
-      "outcome": "Das Anhaften an den Rippenfüßen wurde behoben und die Zyklusklasse um etwa ein Viertel verbessert. Der Schnittbericht dokumentierte die erreichte Wandstärke zwischen Kanal und Formnest; der Kunde legte ihn zur Werkzeugdokumentation ab.",
+    "mold-core-cnc-machining": {
+      "title": "CNC-Bearbeitung eines großen Formkernblocks",
+      "sector": "Spritzguss — Bearbeitung von Formkernen",
+      "summary": "Schruppen und Schlichten eines tiefen Formkernblocks: adaptives Schruppen auf dem Rohmaterial, fünfachsiges Vorschlichten und polierte Ecken, die zur Montage bereit sind.",
+      "scope": "CNC-Programmierung und Bearbeitung des Kernblocks vom Rohmaterial bis zur montagefertigen Kontur, einschließlich Aufspannkonzept und Fertigbearbeitung der Formnestoberfläche.",
+      "challenge": "Das Formnest ist tief, mit steilen Wänden und engen Eckradien. Zu viel Schruppaufmaß für das Schlichten würde die Wand verziehen, und die polierten Dichtkanten können nach dem Härten nicht mehr nachgearbeitet werden.",
+      "approach": "Wir haben die Werkzeugwegstrategie auf Tiefe und Wandstärke ausgelegt: adaptives Schruppen mit definiertem Aufmaß, fünfachsiges Vorschlichten bei gleichmäßigem Eingriff und Schlichten mit reduziertem Vorschub nahe den Dichtkanten. Das Bezugssystem wurde vor dem ersten Schnitt an einer Referenz über fünf Flächen festgelegt.",
+      "verification": "Antasten in der Maschine zwischen Schruppen und Schlichten, CMM-Prüfung der Hauptflächen und Eckradien sowie Oberflächen- und Passungsprüfung, bevor der Block zur Montage weitergeht.",
+      "outcome": "Der Block ging mit korrigiertem und im Aufspannblatt dokumentiertem Werkzeugrundlauf in die Montage; die Schlichtaufmaßplanung hielt die dünne Wand stabil, und die Ecken entsprachen den Radien der Zeichnung.",
       "specs": [
-        "Kern 3.2 mm breit, 28 mm hoch, Rippen auf beiden Seiten",
-        "Zwei parallele konturnahe Kanäle entlang der Rippenhöhe",
-        "Werkzeugstahl 1.2709, spannungsarm geglüht, konventionell fertigbearbeitet"
-      ]
-    },
-    "integrated-tooling-program": {
-      "title": "Integriertes Werkzeugprogramm: Form, gedruckter Einsatz, Ersatzeinsätze und Musterungsvorrichtung",
-      "sector": "Automobil & Industrie — Programm mit mehreren Bauteilen",
-      "summary": "Ein Programm, das eine Viertfachform, einen gedruckten Kühleinsatz, bearbeitete Ersatzeinsätze und eine Musterungsvorrichtung verbindet — alles benötigt in derselben Woche innerhalb eines festen Pressenfensters.",
-      "scope": "Koordinierte Fertigung von Werkzeugen und Komponenten unter einer Auftragsnummer und mit einem Dokumentensatz.",
-      "challenge": "Das Pressenfenster des Kunden war fest und nicht verschiebbar. Werkzeug, gedruckter Einsatz, Ersatzeinsätze und Musterungsvorrichtung mussten gemeinsam eintreffen, und das Validierungsteam des Kunden verlangte Dokumentation in seinem eigenen Format.",
-      "approach": "Eine Laufkarte für das gesamte Programm. Gedruckte Einsätze wurden vor dem Formrahmen eingeplant, damit sie nicht auf dem kritischen Pfad liegen; Ersatzeinsätze wurden nach demselben Bezugssystem bearbeitet; die Vorrichtung wurde aus denselben 3D-Daten modelliert. Wöchentliche Statusberichte mit Fotos hielten die Ingenieure des Kunden auf dem Laufenden.",
-      "verification": "Prüfberichte je Teil, eine Musterung für jede Kavität und im Voraus vereinbarte Freigabestufen: DFM, Auslegung, Erstmusterteil und Versandfotos.",
-      "outcome": "Alle Positionen erreichten die Musterung in derselben Woche, und das Pressenfenster wurde eingehalten. Der Kunde erhielt ein Dokumentationspaket mit einer einzigen Auftragsnummer.",
-      "specs": [
-        "4-fach-Form, gedruckter Kühleinsatz, 2 bearbeitete Ersatzeinsätze, 1 Musterungsvorrichtung",
-        "Gemeinsames Bezugssystem für alle Komponenten",
-        "Eine Auftragsnummer, ein Dokumentensatz, wöchentliche Statusberichte"
+        "Schruppen, fünfachsiges Vorschlichten und Schlichten aus einer Bezugsreferenz",
+        "Antasten in der Maschine vor dem Schlichten, CMM nach der Bearbeitung",
+        "Aufspannblatt und Werkzeugliste für Folgeaufträge erstellt"
       ]
     }
   }

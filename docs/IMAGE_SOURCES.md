@@ -104,3 +104,20 @@
 | `services/cnc-machining-main.webp`（CNC 加工页头图） | `D:\图\case-03-home.webp` | 与业主附件同场景的本地原图：深色机床内腔、主轴＋冷却喷嘴正在精铣铝合金型腔块（附件本身未落到本机磁盘，`D:\图` 里有 800×600 的同一张）。按 16:11 cover 到 1600×1100，2.0× Lanczos 放大并锐化（sigma≈1.3），饱和 0.95、webp q80。 |
 
 脚本：`scripts/fix-images7.mjs`。缓存版本 `?v=7` → **`?v=8`**（`src/config/pages.ts`、`src/content/cases/registry.ts`、`src/app/[locale]/page.tsx`、`contact/page.tsx`）。
+
+## 第八轮：清除旧案例、上线 5 个新案例（2026-12）
+
+业主指令：清除原有 6 个案例，换成 5 个新案例（素材来自聊天附件，实际存于 `scratch\pasted\`，已归档到 `assets/cases-src/`）。
+
+| 新案例 slug | 封面（1200×750 webp） | 素材来源 | 说明 |
+| --- | --- | --- | --- |
+| `printed-conformal-cooling-insert` | `public/images/cases/printed-conformal-cooling-insert.webp` | 附件 `pasted-43a59d9c-…jpeg`（640×480，放大 1.88×＋锐化） | 透明示范镶件（红色随形水路）＋金属 3D 打印镶件 |
+| `aluminium-3d-printed-bracket` | `…/aluminium-3d-printed-bracket.webp` | 附件 `pasted-f8bac7d1-…jpg`（1200×800） | LPBF 铝合金拓扑优化支架（带点阵支撑） |
+| `cnc-machined-aluminium-housing` | `…/cnc-machined-aluminium-housing.webp` | 附件 `pasted-d88020c2-…jpg`（700×700，放大 1.71×＋锐化） | CNC 加工铝合金壳体 |
+| `stamping-die-set` | `…/stamping-die-set.webp` | `D:\图\metal-mold-home.webp`（900×700；附件同款但只有 500×500） | 带蓝色弹簧/导柱的冲压模架 |
+| `mold-core-cnc-machining` | `…/mold-core-cnc-machining.webp` | 附件 `pasted-5cb24f20-…webp`（1200×1080） | CNC 加工大型模具模仁腔体 |
+
+- 脚本：`scripts/case-images.mjs`（复制 5 张素材到 `assets/cases-src/`，cover 裁切 1200×750、饱和 0.96、放大时锐化）。
+- 旧案例图片已移出站点：`public/images/cases/case-01..03-cover.webp`、`public/images/cases/automotive_conformal_cooling_mold_case_study/`、`public/images/ai/` → `_archive/removed-case-images-2026-12/`（保留可回滚）。
+- `src/content/cases/registry.ts` 重写为 5 个新 slug（封面地址带 `?v=9`）；`src/content/cases/{11 语种}.json` 全部替换为新 5 个案例（英文为源，其余 10 语种由翻译任务生成并用 `scripts/validate-content.mjs` 校验）。
+- 首页「Selected work」展示前 3 个（随形水路镶件、铝合金 3D 打印支架、CNC 铝合金壳体）；业务页关联案例随 `related` 自动更新。

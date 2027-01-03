@@ -1,93 +1,78 @@
 {
   "items": {
-    "conformal-cooling-insert": {
-      "title": "Inserto a raffreddamento conforme per un contenitore di connettore automotive a parete spessa",
-      "sector": "Automotive — contenitore di connettore",
-      "summary": "Un contenitore in PA66-GF30 a parete spessa raffreddato da due circuiti forati diritti: ciclo di 38 s, ritiri visibili sulla faccia esterna e deformazione sulla flangia da 92 mm.",
-      "scope": "Sostituire l'inserto punzone convenzionale con un inserto conforme stampato, mantenendo la piastra base dello stampo e i componenti standard esistenti.",
-      "challenge": "Il calore era concentrato in tre bossoli e sulla punta del punzone. I canali forati dovevano restare abbastanza lontani dai bossoli per lasciare parete d'acciaio sufficiente, quindi quelle zone si raffreddavano per ultime. Il particolare veniva estratto con il punzone ancora caldo e la deformazione veniva misurata 24 h dopo lo stampaggio.",
-      "approach": "Un'analisi termica ha confermato i tre bossoli e la punta del punzone come punti caldi. L'inserto punzone è stato riprogettato con un circuito conforme che segue ogni bossolo a distanza costante e gira attorno alla punta. L'inserto è stato stampato in acciaio per stampi, disteso, lavorato di finitura e montato nella piastra base invariata.",
-      "verification": "Prova di portata e pressione del nuovo circuito, verifica CMM dell'inserto, collaudo con registrazione della temperatura stampo e del ciclo, e misura del particolare 24 h dopo lo stampaggio.",
-      "outcome": "Il tempo ciclo è stato ridotto di circa un quinto a parità di temperatura del particolare all'estrazione. I ritiri sulla faccia esterna sono scomparsi e la deformazione della flangia misurata sui campioni controllati rientra nella tolleranza di disegno.",
+    "printed-conformal-cooling-insert": {
+      "title": "Inserto di stampo stampato in 3D con canali di raffreddamento conformi",
+      "sector": "Stampaggio a iniezione — inserto a raffreddamento conforme",
+      "summary": "Un inserto di anima i cui canali di raffreddamento non potevano essere forati in linee rette. L'inserto stampato segue la geometria del particolare e un blocco di validazione trasparente permette di controllare il circuito prima della lavorazione dell'acciaio.",
+      "scope": "Inserto di anima stampato in acciaio per stampi, sviluppato dallo studio del raffreddamento fino all'inserto finito; blocco di validazione trasparente per il controllo del flusso e dell'accoppiamento.",
+      "challenge": "L'anima presentava un risalto alto e stretto e due nervature laterali. I canali forati diritti dovevano restare troppo lontani dalla superficie: il risalto rimaneva caldo, il ciclo era lungo e le radici delle nervature presentavano ritiri.",
+      "approach": "Abbiamo costruito il modello termico attorno ai punti caldi e disposto il canale lungo un percorso conforme sinuoso attorno al risalto e sotto le nervature, a distanza di parete regolare. Il circuito è stato prima stampato in un blocco trasparente per confermare flusso e gioco, poi l'inserto stesso è stato stampato in acciaio per stampi, distensionato e lavorato di finitura.",
+      "verification": "Prova di flusso e pressione del circuito stampato, controllo CMM della geometria dell'inserto e dello spessore di parete, e prova T1 con registrazione della temperatura dello stampo e del ciclo.",
+      "outcome": "Il risalto e le radici delle nervature si raffreddano nello stesso ciclo del resto del particolare; i ritiri alle radici delle nervature sono scomparsi e la classe di ciclo è migliorata di circa un quinto.",
       "specs": [
-        "Piastra base dello stampo e componenti standard: invariati",
-        "Inserto in acciaio per stampi stampato, disteso e finito in modo convenzionale",
-        "Classe di effetto: tempo ciclo −20 %, deformazione entro la tolleranza di disegno"
+        "Blocco di validazione trasparente e inserto stampato in acciaio per stampi",
+        "Canali che seguono le superfici del risalto e delle nervature a distanza di parete costante",
+        "Verifica: prova di flusso e pressione, CMM, rapporto della prova T1"
       ]
     },
-    "multi-cavity-injection-mold": {
-      "title": "Stampo a canali caldi a otto impronte per un contenitore per diagnostica",
-      "sector": "Medicale e diagnostica — contenitore monouso",
-      "summary": "Uno stampo a otto impronte con valvole per un contenitore per diagnostica, con faccia di tenuta da mantenere piana e piano di divisione privo di bave.",
-      "scope": "Nuovo stampo a canali caldi a otto impronte con valvole, con finestra di processo documentata e report dimensionale per ogni impronta.",
-      "challenge": "La faccia di tenuta richiedeva una planarità di 0.05 mm con assenza di bave sul piano di divisione. La pressa disponibile limitava l'ingombro dello stampo e le posizioni di iniezione dovevano tenere l'impronta del punto di iniezione lontano da una superficie visibile.",
-      "approach": "Il DFM ha evidenziato tre punti: uno spoglio mancante su una parete interna, una linea di saldatura che attraversava l'area di tenuta e una posizione di iniezione che avrebbe lasciato un segno su una faccia estetica. Particolare e disposizione delle iniezioni sono stati adeguati con il cliente. Lo stampo è stato costruito con inserti impronta in acciaio per stampi a caldo temprato, geometria del piano di divisione tagliata a filo, sfiato fine e valvole sequenziali.",
-      "verification": "Due serie di collaudi con studio della finestra di processo su temperatura di fusione, temperatura stampo e pressione di mantenimento. Dodici caratteristiche critiche misurate su cinque particolari per impronta; planarità e bave controllate su ogni impronta.",
-      "outcome": "La finestra di processo è stata documentata e il particolare è stato rilasciato dopo il secondo collaudo. Lo stampo viene fornito con una scheda di regolazione e un report di controllo che fanno riferimento alla stessa numerazione delle impronte usata sulla pressa del cliente.",
+    "aluminium-3d-printed-bracket": {
+      "title": "Staffa in alluminio stampata in LPBF con nervature ottimizzate topologicamente",
+      "sector": "Attrezzatura industriale — staffa leggera",
+      "summary": "Una staffa composta da tre particolari lavorati e dodici elementi di fissaggio è diventata un unico particolare stampato in alluminio, con nervature organiche e supporti a reticolo integrati.",
+      "scope": "Consolidamento di particolari su un componente in alluminio ottenuto per fusione su letto di polvere: preparazione della build, stampa, distensione, lavorazione delle interfacce e ispezione.",
+      "challenge": "La staffa originale era troppo pesante e richiedeva dodici elementi di fissaggio. La lavorazione convenzionale non poteva realizzare i percorsi curvi delle nervature, e le facce di montaggio richiedevano comunque tolleranze strette di planarità e foratura.",
+      "approach": "Abbiamo riprogettato la disposizione delle nervature in base ai percorsi di carico e unito i tre particolari in un'unica geometria. Il particolare è stato stampato in AlSi10Mg con una strategia di supporti che lasciava lavorabili le facce di tenuta e di montaggio. Dopo la stampa le facce sono state lavorate, i fori alesati e il particolare distensionato.",
+      "verification": "Ispezione dimensionale delle interfacce di montaggio lavorate, controlli di densità e durezza, ispezione visiva delle transizioni tra reticolo e nervature, e controllo di accoppiamento sul gruppo.",
+      "outcome": "Sul gruppo il numero di particolari è passato da tre pezzi e dodici elementi di fissaggio a un particolare e quattro elementi di fissaggio. Le interfacce lavorate rispettano la tolleranza di disegno e la disposizione delle nervature mantiene la rigidezza dove il percorso di carico lo richiede.",
       "specs": [
-        "8 impronte, valvole sequenziali, canali caldi",
-        "Inserti impronta in acciaio per stampi a caldo temprato, piano di divisione tagliato a filo",
-        "12 caratteristiche critiche riportate per ciascuna delle 8 impronte"
+        "Fusione su letto di polvere AlSi10Mg, una staffa consolidata",
+        "Facce di montaggio lavorate e fori alesati dopo la stampa",
+        "Ispezione: rapporto CMM, registrazioni di densità e durezza"
       ]
     },
-    "progressive-stamping-die": {
-      "title": "Stampo di tranciatura progressivo per uno schermo di connettore in inox da 0.4 mm",
-      "sector": "Elettrico — schermo di connettore",
-      "summary": "Uno schermo in inox con quattro pieghe su una striscia da 8 mm: altezza bava, angolo di piega e una faccia visibile non marcata dovevano essere mantenuti dalla prima corsa.",
-      "scope": "Nuovo stampo progressivo, dal layout della striscia all'approvazione del primo pezzo, con lista delle parti soggette a usura per la manutenzione sulla pressa del cliente.",
-      "challenge": "Striscia in inox da 0.4 mm con quattro pieghe, due delle quali su raggio stretto, un limite di bava e una faccia estetica che non poteva mostrare segni di avanzamento o della striscia portante. Il ritorno elastico doveva essere compensato nelle stazioni invece di essere corretto per tentativi.",
-      "approach": "La striscia è stata impostata su otto stazioni con un concept di striscia portante che mantiene l'avanzamento sul lato non visibile. La piegatura è stata suddivisa in stazioni successive con compensazione del ritorno elastico; punzoni e inserti sono stati realizzati in acciaio rapido da metallurgia delle polveri e il complesso dello stampo è stato costruito sui dati della pressa del cliente.",
-      "verification": "Primo pezzo misurato rispetto al disegno, altezza bava controllata su dieci particolari, angoli di piega misurati su entrambe le pieghe critiche e una prova di 2.000 corse con fotografie della striscia.",
-      "outcome": "È stata necessaria una regolazione di una stazione dopo le prime corse; lo stampo ha poi completato l'intera prova di 2.000 corse senza riaffilatura ed è stato spedito con i primi pezzi e la lista delle parti soggette a usura.",
+    "cnc-machined-aluminium-housing": {
+      "title": "Cassa in alluminio lavorata CNC con alesaggi su cinque facce",
+      "sector": "Attrezzatura industriale — cassa in alluminio",
+      "summary": "Una cassa in 6061-T6 con alesaggi su cinque facce, una flangia sottile e una gola di tenuta, lavorata dal pieno in due piazzamenti con tastatura in processo.",
+      "scope": "Lavorazione dal pieno, tastatura in processo e ispezione finale di una cassa sottoposta a prova idraulica.",
+      "challenge": "Gli alesaggi e le prese filettate si trovano su cinque facce, due facce di montaggio devono restare parallele e la flangia sottile poteva flettersi sotto il bloccaggio. La serie andava da un pezzo a venti.",
+      "approach": "Un'attrezzatura a coda di rondine ha dato accesso a cinque facce nel primo piazzamento; il secondo piazzamento ha finito l'alesaggio principale e la gola di tenuta. La tastatura in macchina ha stabilito il riferimento e controllato la flangia prima delle passate di finitura, e un bloccaggio leggero ha mantenuto stabile la parete sottile.",
+      "verification": "Rapporto CMM sulle posizioni degli alesaggi, sulle facce parallele e sulla gola di tenuta; controllo della finitura superficiale sulla faccia di tenuta; prova idraulica del particolare finito.",
+      "outcome": "Il primo pezzo è stato approvato dopo una correzione dell'offset dell'utensile. Il piano in due piazzamenti ha eliminato una terza movimentazione e la serie è stata spedita con rapporti di ispezione per pezzo.",
       "specs": [
-        "Striscia in inox da 0.4 mm, 8 stazioni, striscia portante sul lato non visibile",
-        "Altezza bava e angolo di piega riportati sui primi pezzi",
-        "Punzoni e inserti in acciaio rapido PM"
+        "Blocco 6061-T6, due piazzamenti su lavorazione a 5 assi",
+        "Facce parallele e posizioni degli alesaggi riportate da CMM",
+        "Prova idraulica e controllo della finitura superficiale sulla faccia di tenuta"
       ]
     },
-    "five-axis-cnc-housing": {
-      "title": "Contenitore per collettore lavorato a 5 assi con quattordici canali incrociati",
-      "sector": "Impianti industriali — fluidica",
-      "summary": "Un contenitore per collettore in 6061-T6 con canali interni che si intersecano, un requisito di posizione teorica sul passo dei fori e una faccia di tenuta a pressione.",
-      "scope": "Lavorazione da 1 a 25 particolari dal pieno, con report CMM e prova di tenuta su ogni particolare.",
-      "challenge": "Tasche profonde con rapporto profondità/larghezza 5:1, quattordici canali che si intersecano e richiedono sbavatura, un requisito di posizione teorica sul passo dei fori e una faccia di tenuta con planarità 0.02 mm. La dimensione del lotto non giustificava attrezzaggi dedicati.",
-      "approach": "Il piano di processo ha previsto due attrezzaggi su macchina a 5 assi: un attrezzaggio a coda di rondine che dà accesso a cinque facce, poi un'operazione interna per le sedi di tenuta. I canali che si intersecano sono stati sbavati con utensili a lunga portata e controllati con endoscopio prima della seconda operazione.",
-      "verification": "Report CMM sul passo dei fori, sulla profondità delle tasche e sulle facce di tenuta; rugosità controllata sulla faccia di tenuta; prova di tenuta a 6 bar per tre minuti su ogni particolare.",
-      "outcome": "Il primo articolo è stato approvato dopo una correzione della routine di sbavatura. Il piano a due attrezzaggi ha eliminato un terzo attrezzaggio e il lotto è stato spedito con report CMM per singolo particolare e certificato del materiale.",
+    "stamping-die-set": {
+      "title": "Stampo di tranciatura di precisione per un particolare in lamiera punzonata",
+      "sector": "Elettrico — particolare in lamiera punzonata",
+      "summary": "Uno stampo con inserti temprati, quattro colonne di guida e punzoni sostituibili: dallo sviluppo della striscia all'approvazione del primo pezzo, con misura dell'altezza di bava sul bordo tagliato.",
+      "scope": "Nuovo stampo di tranciatura basato sullo sviluppo della striscia, sui dati della pressa e sul disegno del particolare del cliente: progettazione dello stampo, lavorazione, trattamento termico, montaggio e messa a punto.",
+      "challenge": "Il particolare era una staffa sottile con una fila di fori ravvicinati e una linguetta piegata. L'altezza di bava, la posizione dei fori e una faccia estetica visibile dovevano essere mantenute su lunghe produzioni, e lo stampo doveva inserirsi nella finestra della pressa già esistente del cliente.",
+      "approach": "Abbiamo prima verificato lo sviluppo della striscia e la sequenza delle stazioni, separato la fase di formatura sensibile in una stazione dedicata e usato inserti temprati e punzoni sostituibili per le stazioni ad alta usura. Lo stampo è stato costruito attorno al piano della pressa del cliente e registrato a una luce di taglio parallela.",
+      "verification": "Rapporto dimensionale del primo pezzo, altezza di bava misurata su dieci pezzi, fotografie della striscia e una breve prova di produzione prima della spedizione.",
+      "outcome": "Il primo pezzo ha rispettato la posizione dei fori e i limiti di bava dopo una regolazione di stazione. Lo stampo viene fornito con un elenco dei particolari di usura e i punzoni registrati per stazione, così i particolari di manutenzione possono essere riordinati per numero.",
       "specs": [
-        "Pieno 6061-T6, due attrezzaggi in lavorazione a 5 assi",
-        "Passo dei fori e faccia di tenuta riportati da CMM",
-        "Prova di tenuta 6 bar / 3 min su ogni particolare"
+        "Inserti temprati, punzoni sostituibili, quattro colonne di guida",
+        "Sviluppo della striscia e sequenza di formatura rivisti con il cliente",
+        "Rapporto del primo pezzo, misure dell'altezza di bava e fotografie della striscia"
       ]
     },
-    "metal-printed-insert": {
-      "title": "Inserto punzone stampato in metallo per un punzone stretto tra nervature profonde",
-      "sector": "Elettronica di consumo — telaio strutturale",
-      "summary": "Un punzone largo 3.2 mm tra quattro nervature profonde non poteva essere raffreddato per foratura. Stampare l'inserto ha permesso ai canali di correre vicino alla superficie dell'impronta e di seguire le nervature.",
-      "scope": "Inserto punzone stampato in uno stampo ibrido: geometria di raffreddamento stampata, piastra base e componenti standard convenzionali.",
-      "challenge": "Il punzone era largo 3.2 mm e alto 28 mm, con nervature su entrambi i lati. Un deflettore convenzionale lasciava le radici delle nervature troppo calde, causando incollaggi in estrazione, mentre forare più vicino alla superficie avrebbe lasciato troppo poco acciaio nel punzone.",
-      "approach": "Due canali conformi paralleli sono stati tracciati lungo l'altezza delle nervature, mantenuti a distanza costante dalla superficie dell'impronta con una parete definita tra essi. L'inserto è stato stampato in acciaio per stampi 1.2709, disteso e lavorato di finitura per montare sulla piastra base esistente.",
-      "verification": "Prova in pressione di entrambi i circuiti, controllo in sezione del primo inserto per documentare lo spessore di parete, verifica CMM della geometria dell'inserto e collaudo comparativo rispetto al ciclo precedente.",
-      "outcome": "L'incollaggio alle radici delle nervature è stato risolto e la classe di ciclo è migliorata di circa un quarto. Il report di sezione ha documentato lo spessore di parete ottenuto tra canale e impronta, che il cliente ha archiviato con la documentazione dello stampo.",
+    "mold-core-cnc-machining": {
+      "title": "Lavorazione CNC di un blocco anima di stampo di grandi dimensioni",
+      "sector": "Stampaggio a iniezione — lavorazione dell'anima dello stampo",
+      "summary": "Sgrossatura e finitura di un blocco anima di stampo profondo: sgrossatura adattiva sulla materia, semifinitura a 5 assi e spigoli lucidati pronti per il montaggio.",
+      "scope": "Programmazione e lavorazione CNC del blocco anima, dal grezzo alla condizione pronta per il montaggio, compresa la progettazione degli attrezzaggi e la finitura della superficie di impronta.",
+      "challenge": "L'impronta è profonda con pareti ripide e raggi di spigolo ridotti. Troppo materiale lasciato per la finitura avrebbe deformato la parete, e i bordi di tenuta lucidati non possono essere ripresi dopo la tempra.",
+      "approach": "Abbiamo costruito la strategia di traiettoria in base alla profondità e allo spessore di parete: sgrossatura adattiva con un sovrametallo definito, semifinitura a 5 assi con impegno costante e finitura ad avanzamento ridotto vicino ai bordi di tenuta. I riferimenti sono stati stabiliti su un riferimento a cinque facce prima del primo taglio.",
+      "verification": "Tastatura in macchina tra sgrossatura e finitura, controllo CMM sulle superfici principali e sui raggi di spigolo, e ispezione di finitura e accoppiamento prima del passaggio del blocco al montaggio.",
+      "outcome": "Il blocco è arrivato al montaggio con l'errore di eccentricità dell'utensile corretto e registrato sulla scheda di attrezzaggio; il piano dei sovrametalli di finitura ha mantenuto stabile la parete sottile e gli spigoli hanno rispettato i raggi di disegno.",
       "specs": [
-        "Punzone largo 3.2 mm, alto 28 mm, nervature su entrambi i lati",
-        "Due canali conformi paralleli lungo l'altezza delle nervature",
-        "Acciaio per stampi 1.2709, disteso, finito in modo convenzionale"
-      ]
-    },
-    "integrated-tooling-program": {
-      "title": "Programma integrato di attrezzature: stampo, inserto stampato, inserti di ricambio e attrezzaggio di collaudo",
-      "sector": "Automotive e industriale — programma multi-particolare",
-      "summary": "Un programma che riunisce uno stampo a quattro impronte, un inserto di raffreddamento stampato, inserti di ricambio lavorati e un attrezzaggio di collaudo — tutti necessari nella stessa settimana, in una finestra di pressa fissa.",
-      "scope": "Produzione coordinata di attrezzature e componenti con un unico numero di commessa e un unico set di documenti.",
-      "challenge": "La finestra di pressa del cliente era fissa e non poteva essere spostata. Attrezzatura, inserto stampato, inserti di ricambio e attrezzaggio di collaudo dovevano arrivare insieme, e il team di validazione del cliente richiedeva documentazione nel proprio formato.",
-      "approach": "Una sola scheda di ciclo per l'intero programma. Gli inserti stampati sono stati pianificati prima della piastra base, per non trovarsi sul percorso critico; gli inserti di ricambio sono stati lavorati con lo stesso schema di riferimenti; l'attrezzaggio è stato modellato dagli stessi dati 3D. Report settimanali di avanzamento con fotografie hanno mantenuto informati gli ingegneri del cliente.",
-      "verification": "Report di controllo per singolo particolare, un collaudo per ogni impronta e approvazioni concordate in anticipo: DFM, progetto, primo pezzo e fotografie di spedizione.",
-      "outcome": "Tutti gli elementi hanno raggiunto il collaudo nella stessa settimana e la finestra di pressa è stata rispettata. Il cliente ha ricevuto un unico dossier documentale riferito a un solo numero di commessa.",
-      "specs": [
-        "Stampo a 4 impronte, inserto di raffreddamento stampato, 2 inserti di ricambio lavorati, 1 attrezzaggio di collaudo",
-        "Schema di riferimenti comune a tutti i componenti",
-        "Un numero di commessa, un set di documenti, report settimanali di avanzamento"
+        "Sgrossatura, semifinitura a 5 assi e finitura da un unico riferimento",
+        "Tastatura in macchina prima della finitura, CMM dopo la lavorazione",
+        "Scheda di attrezzaggio ed elenco utensili emessi per ordini ripetuti"
       ]
     }
   }

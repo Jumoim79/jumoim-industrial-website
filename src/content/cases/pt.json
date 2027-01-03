@@ -1,93 +1,78 @@
 {
   "items": {
-    "conformal-cooling-insert": {
-      "title": "Inserto de arrefecimento conforme para uma carcaça de conector automóvel de parede espessa",
-      "sector": "Automóvel — carcaça de conector",
-      "summary": "Uma carcaça de PA66-GF30 de parede espessa arrefecida por dois circuitos retos furados: ciclo de 38 s, afundamentos visíveis na face exterior e empenamento na flange de 92 mm.",
-      "scope": "Substituir o inserto de macho convencional por um inserto conforme impresso, mantendo a base de molde existente e os componentes normalizados.",
-      "challenge": "O calor concentrava-se em três bossas e na ponta do macho. Os canais furados tinham de ficar suficientemente longe das bossas para conservar parede de aço suficiente, pelo que essas zonas arrefeciam por último. A peça era extraída com o macho ainda quente e o empenamento foi medido 24 h após a moldação.",
-      "approach": "Uma análise térmica confirmou as três bossas e a ponta do macho como pontos quentes. O inserto de macho foi redesenhado com um circuito conforme que acompanha cada bossa a uma distância constante e contorna a ponta do macho. O inserto foi impresso em aço para ferramentas, aliviado de tensões, maquinado de acabamento e ajustado na base de molde inalterada.",
-      "verification": "Teste de caudal e pressão do novo circuito, verificação do inserto por CMM, ensaio com registo de temperatura de molde e de ciclo, e medição da peça 24 h após a moldação.",
-      "outcome": "O tempo de ciclo foi reduzido em cerca de um quinto com a mesma temperatura de peça na extração. Os afundamentos na face exterior desapareceram e o empenamento da flange medido ficou dentro da tolerância do desenho nas amostras inspecionadas.",
+    "printed-conformal-cooling-insert": {
+      "title": "Inserto de molde impresso em 3D com canais de arrefecimento conforme",
+      "sector": "Moldação por injeção — inserto de arrefecimento conforme",
+      "summary": "Um inserto de macho cujos canais de arrefecimento não podiam ser furados em linha reta. O inserto impresso acompanha a geometria da peça e um bloco de validação transparente mostra o circuito antes de cortar o aço.",
+      "scope": "Inserto de macho impresso em aço para ferramentas, desde o estudo de arrefecimento até ao inserto acabado; bloco de validação transparente para verificar caudal e ajuste.",
+      "challenge": "O macho apresentava uma bossa alta e estreita e duas nervuras laterais. Os canais furados em linha reta tinham de ficar demasiado longe da superfície, pelo que a bossa permanecia quente, o ciclo era longo e as raízes das nervuras mostravam afundamentos.",
+      "approach": "Construímos o modelo térmico em torno dos pontos quentes e encaminhámos o canal como um percurso conforme serpenteante em torno da bossa e por baixo das nervuras, a uma distância constante da parede. O circuito foi impresso primeiro num bloco transparente para confirmar caudal e folga; depois o inserto foi impresso em aço para ferramentas, aliviado de tensões e maquinado de acabamento.",
+      "verification": "Teste de caudal e pressão do circuito impresso, verificação por CMM da geometria do inserto e da espessura de parede, e um ensaio T1 com registo de temperatura de molde e de ciclo.",
+      "outcome": "A bossa e as raízes das nervuras arrefecem no mesmo ciclo do resto da peça; os afundamentos nas raízes das nervuras desapareceram e a classe de ciclo melhorou cerca de um quinto.",
       "specs": [
-        "Base de molde e componentes normalizados: inalterados",
-        "Inserto impresso em aço para ferramentas, aliviado de tensões e acabado de forma convencional",
-        "Classe de efeito: tempo de ciclo −20 %, empenamento dentro da tolerância do desenho"
+        "Bloco de validação transparente mais inserto impresso em aço para ferramentas",
+        "Os canais acompanham as superfícies da bossa e das nervuras a distância de parede constante",
+        "Verificação: teste de caudal e pressão, CMM, relatório do ensaio T1"
       ]
     },
-    "multi-cavity-injection-mold": {
-      "title": "Molde de câmara quente de oito cavidades para uma carcaça de diagnóstico",
-      "sector": "Médico e diagnóstico — carcaça de consumível",
-      "summary": "Um molde de oito cavidades com fecho por válvula de agulha para uma carcaça de diagnóstico, com uma face de estanquidade que tinha de permanecer plana e uma linha de separação que tinha de permanecer sem rebarba.",
-      "scope": "Novo molde de câmara quente de oito cavidades, com válvula de agulha, com uma janela de processo documentada e relatório dimensional para cada cavidade.",
-      "challenge": "A face de estanquidade tinha um requisito de planura de 0.05 mm com condição de ausência de rebarba na linha de separação. A prensa disponível limitava a área do molde e as posições dos pontos de injeção tinham de manter o vestígio afastado de uma superfície visível.",
-      "approach": "O DFM assinalou três pontos: défice de ângulo de saída numa parede interior, uma linha de soldadura a cruzar a zona de estanquidade e uma posição de ponto de injeção que deixaria vestígio numa face estética. A peça e a distribuição dos pontos de injeção foram ajustadas com o cliente. O molde foi construído com insertos de cavidade em aço temperado para trabalho a quente, geometria de separação cortada por fio, respiros finos e válvulas de agulha sequenciais.",
-      "verification": "Duas rondas de ensaio com um estudo da janela de processo sobre temperatura de fusão, temperatura do molde e pressão de manutenção. Doze características críticas foram medidas em cinco peças por cavidade; a planura e a rebarba foram verificadas em todas as cavidades.",
-      "outcome": "A janela de processo foi documentada e a peça foi aprovada após o segundo ensaio. O molde é enviado com uma folha de regulação e um relatório de inspeção que referem a mesma numeração de cavidades utilizada pela prensa do cliente.",
+    "aluminium-3d-printed-bracket": {
+      "title": "Suporte de alumínio impresso por LPBF com nervuras otimizadas topologicamente",
+      "sector": "Equipamento industrial — suporte leve",
+      "summary": "Um suporte que era constituído por três peças maquinadas e doze elementos de fixação passou a ser uma única peça impressa em alumínio, com nervuras orgânicas e treliças integradas.",
+      "scope": "Consolidação de peças numa peça de alumínio por fusão em leito de pó: preparação da construção, impressão, alívio de tensões, maquinação das interfaces e inspeção.",
+      "challenge": "O suporte original era demasiado pesado e exigia doze elementos de fixação. A maquinação convencional não conseguia produzir os percursos curvos das nervuras, e as faces de montagem continuavam a exigir tolerâncias apertadas de planura e de furos.",
+      "approach": "Redesenhámos a disposição das nervuras em função dos percursos de carga e fundimos as três peças numa única geometria. A peça foi impressa em AlSi10Mg com uma estratégia de suportes que deixava maquináveis as faces de estanquidade e de montagem. Após a impressão, as faces foram maquinadas, os furos escariados e a peça aliviada de tensões.",
+      "verification": "Inspeção dimensional das interfaces de montagem maquinadas, verificação de densidade e dureza, inspeção visual das transições de treliça e nervuras, e verificação de ajuste com o conjunto.",
+      "outcome": "No conjunto, o número de peças passou de três peças e doze elementos de fixação para uma peça e quatro elementos de fixação. As interfaces maquinadas cumprem a tolerância do desenho e a disposição das nervuras mantém a rigidez onde o percurso de carga a exige.",
       "specs": [
-        "8 cavidades, fecho sequencial por válvula de agulha, câmara quente",
-        "Insertos de cavidade em aço temperado para trabalho a quente, separação cortada por fio",
-        "12 características críticas comunicadas para cada uma das 8 cavidades"
+        "Fusão em leito de pó de AlSi10Mg, um único suporte consolidado",
+        "Faces de montagem maquinadas e furos escariados após a impressão",
+        "Inspeção: relatório CMM, registos de densidade e dureza"
       ]
     },
-    "progressive-stamping-die": {
-      "title": "Estampo progressivo para uma blindagem de conector em inox de 0.4 mm",
-      "sector": "Eletricidade — blindagem de conector",
-      "summary": "Uma blindagem em inox com quatro dobras sobre uma tira de 8 mm: a altura de rebarba, o ângulo de dobragem e uma face visível sem marcas tinham de ser mantidos desde o primeiro curso.",
-      "scope": "Novo estampo progressivo, do desenvolvimento da tira à aprovação da primeira peça, com uma lista de peças de desgaste para manutenção na prensa do próprio cliente.",
-      "challenge": "Tira de inox de 0.4 mm com quatro dobras, duas delas com raio apertado, um limite de rebarba e uma face estética que não podia mostrar marcas de avanço nem do portador. O retorno elástico tinha de ser compensado nas estações, e não corrigido por tentativa e erro.",
-      "approach": "A tira foi desenvolvida em oito estações com um conceito de portador que mantém o avanço no lado não visível. A dobragem foi dividida em estações escalonadas com compensação do retorno elástico; os punções e os insertos foram fabricados em aço rápido de metalurgia dos pós e o conjunto do estampo foi construído em torno dos dados de prensa do cliente.",
-      "verification": "Primeira peça medida face ao desenho, altura de rebarba verificada em dez peças, ângulos de dobragem medidos nas duas dobras críticas e um ensaio de 2.000 cursos com fotografias da tira.",
-      "outcome": "Foi necessária uma afinação de estação após os primeiros cursos; o estampo realizou depois os 2.000 cursos de ensaio completos sem reafiamento e foi enviado com as primeiras peças e uma lista de peças de desgaste.",
-      "specs": [
-        "Tira de inox de 0.4 mm, 8 estações, portador no lado não visível",
-        "Altura de rebarba e ângulo de dobragem comunicados nas primeiras peças",
-        "Punções e insertos em aço rápido de metalurgia dos pós (PM)"
-      ]
-    },
-    "five-axis-cnc-housing": {
-      "title": "Carcaça de coletor maquinada em cinco eixos com catorze canais furados transversalmente",
-      "sector": "Equipamento industrial — fluidos",
-      "summary": "Uma carcaça de coletor em 6061-T6 com canais internos que se cruzam, um requisito de posição verdadeira no padrão de portas e uma face de estanquidade que tinha de suportar pressão.",
-      "scope": "Maquinação de 1 a 25 peças a partir de bloco, com relatório CMM e teste de estanquidade em cada peça.",
-      "challenge": "Cavidades profundas com uma relação profundidade-largura de 5:1, catorze canais que se cruzam e que exigiam rebarbação, um requisito de posição verdadeira no padrão de portas e uma face de estanquidade com 0.02 mm de planura. A dimensão do lote não justificava dispositivos de fixação dedicados.",
-      "approach": "O plano de processo utilizou duas fixações numa máquina de cinco eixos: um dispositivo em cauda de andorinha que dá acesso a cinco faces e, depois, uma operação interior para as características de estanquidade. Os canais que se cruzam foram rebarbados com ferramentas de grande alcance e verificados com boroscópio antes da segunda operação.",
-      "verification": "Relatório CMM do padrão de portas, das profundidades das cavidades e das faces de estanquidade; rugosidade verificada na face de estanquidade; teste de estanquidade a 6 bar durante três minutos em cada peça.",
-      "outcome": "A primeira peça foi aprovada após uma correção da rotina de rebarbação. O plano de duas fixações eliminou uma terceira fixação e o lote foi enviado com um relatório CMM por peça e um certificado de material.",
+    "cnc-machined-aluminium-housing": {
+      "title": "Carcaça de alumínio maquinada por CNC com furos em cinco faces",
+      "sector": "Equipamento industrial — carcaça de alumínio",
+      "summary": "Uma carcaça de 6061-T6 com furos em cinco faces, uma flange fina e uma ranhura de estanquidade, maquinada a partir de bloco em duas fixações com apalpação em processo.",
+      "scope": "Maquinação a partir de bloco, apalpação em processo e inspeção final de uma carcaça sujeita a teste hidráulico.",
+      "challenge": "Os furos e as portas roscadas situam-se em cinco faces, duas faces de montagem têm de permanecer paralelas e a flange fina podia defletir sob a fixação. O lote foi de uma a vinte peças.",
+      "approach": "Um dispositivo em cauda de andorinha deu acesso a cinco faces na primeira fixação; a segunda fixação acabou o furo principal e a ranhura de estanquidade. A apalpação na máquina fixou o datum de referência e verificou a flange antes das passagens de acabamento, e uma fixação ligeira manteve a parede fina estável.",
+      "verification": "Relatório CMM das posições dos furos, das faces paralelas e da ranhura de estanquidade; verificação de acabamento superficial na face de estanquidade; teste hidráulico da peça acabada.",
+      "outcome": "A primeira peça foi aprovada após uma correção da compensação da ferramenta. O plano de duas fixações eliminou uma terceira manipulação e o lote foi enviado com relatórios de inspeção por peça.",
       "specs": [
         "Bloco de 6061-T6, duas fixações em maquinação de cinco eixos",
-        "Padrão de portas e face de estanquidade comunicados por CMM",
-        "Teste de estanquidade 6 bar / 3 min em cada peça"
+        "Faces paralelas e posições dos furos comunicadas por CMM",
+        "Teste hidráulico e verificação de acabamento superficial na face de estanquidade"
       ]
     },
-    "metal-printed-insert": {
-      "title": "Inserto de macho impresso em metal para um macho estreito entre nervos profundos",
-      "sector": "Eletrónica de consumo — estrutura",
-      "summary": "Um macho de 3.2 mm de largura entre quatro nervos profundos não podia ser arrefecido por furação. Imprimir o inserto permitiu que os canais passassem perto da superfície da cavidade e acompanhassem os nervos.",
-      "scope": "Inserto de macho impresso num molde híbrido: geometria de arrefecimento impressa, base de molde convencional e componentes normalizados.",
-      "challenge": "O macho tinha 3.2 mm de largura e 28 mm de altura, com nervos em ambos os lados. Um defletor convencional deixava as raízes dos nervos demasiado quentes, provocando aderência na extração, enquanto furar mais perto da superfície deixaria demasiado pouco aço no macho.",
-      "approach": "Foram traçados dois canais conformes paralelos ao longo da altura dos nervos, mantidos a uma distância constante da superfície da cavidade e com uma parede definida entre eles. O inserto foi impresso em aço para ferramentas 1.2709, aliviado de tensões e maquinado de acabamento para ajustar à base de molde existente.",
-      "verification": "Teste de pressão de ambos os circuitos, verificação por secção do primeiro inserto para documentar a espessura de parede, verificação da geometria do inserto por CMM e comparação de ensaio face ao ciclo anterior.",
-      "outcome": "A aderência nas raízes dos nervos foi resolvida e a classe de ciclo melhorou cerca de um quarto. O relatório de secção documentou a espessura de parede obtida entre canal e cavidade, que o cliente arquivou com a documentação da ferramenta.",
+    "stamping-die-set": {
+      "title": "Conjunto de estampo de precisão para uma peça de chapa punçonada",
+      "sector": "Eletricidade — peça de chapa punçonada",
+      "summary": "Um conjunto de estampo com insertos temperados, quatro colunas guia e punções substituíveis: do desenvolvimento da tira à aprovação da primeira peça, com medição da altura de rebarba no bordo de corte.",
+      "scope": "Novo estampo baseado no desenvolvimento da tira, nos dados de prensa e no desenho da peça do cliente: projeto do estampo, maquinação, tratamento térmico, montagem e ensaio.",
+      "challenge": "A peça era um suporte fino com uma fila de furos muito próximos entre si e uma aba dobrada. A altura de rebarba, a posição dos furos e uma face estética visível tinham de ser mantidas em séries longas, e o estampo tinha de caber na janela de prensa existente do cliente.",
+      "approach": "Verificámos primeiro o desenvolvimento da tira e a sequência de estações, separámos a operação de conformação sensível numa estação independente e utilizámos insertos temperados e punções substituíveis nas estações de maior desgaste. O conjunto do estampo foi construído em torno da mesa de prensa do cliente e ajustado com calços até uma folga de corte paralela.",
+      "verification": "Relatório dimensional da primeira peça, altura de rebarba medida em dez peças, fotografias da tira e um ensaio curto antes do envio.",
+      "outcome": "A primeira peça cumpriu os limites de posição dos furos e de rebarba após um ajuste de estação. O estampo é enviado com uma lista de peças de desgaste e os punções registados por estação, para que as peças de manutenção possam ser novamente encomendadas pelo número.",
       "specs": [
-        "Machos de 3.2 mm de largura, 28 mm de altura, nervos em ambos os lados",
-        "Dois canais conformes paralelos que acompanham a altura dos nervos",
-        "Aço para ferramentas 1.2709, aliviado de tensões e acabado de forma convencional"
+        "Insertos temperados, punções substituíveis, quatro colunas guia",
+        "Desenvolvimento da tira e sequência de conformação revistos com o cliente",
+        "Relatório da primeira peça, medições de altura de rebarba e fotografias da tira"
       ]
     },
-    "integrated-tooling-program": {
-      "title": "Programa integrado de ferramentas: molde, inserto impresso, insertos sobressalentes e dispositivo de ensaio",
-      "sector": "Automóvel e indústria — programa de várias peças",
-      "summary": "Um programa que combina um molde de quatro cavidades, um inserto de arrefecimento impresso, insertos sobressalentes maquinados e um dispositivo de ensaio, todos necessários na mesma semana dentro de uma janela de prensa fixa.",
-      "scope": "Produção coordenada de ferramentas e componentes sob um único número de obra e um único conjunto documental.",
-      "challenge": "A janela de prensa do cliente estava fixa e não podia mudar. As ferramentas, o inserto impresso, os insertos sobressalentes e o dispositivo de ensaio tinham de chegar juntos, e a equipa de validação do cliente exigia a documentação no seu próprio formato.",
-      "approach": "Uma única folha de percurso para todo o programa. Os insertos impressos foram planeados antes da base de molde para não ficarem no caminho crítico; os insertos sobressalentes foram maquinados com o mesmo esquema de datums; o dispositivo foi modelado a partir dos mesmos dados 3D. Relatórios de estado semanais com fotografias mantiveram os engenheiros do cliente informados.",
-      "verification": "Relatórios de inspeção por peça, um ensaio para cada cavidade e pontos de aprovação acordados previamente: DFM, projeto, primeira peça e fotografias do envio.",
-      "outcome": "Todos os elementos chegaram a ensaio na mesma semana e a janela de prensa foi cumprida. O cliente recebeu um único conjunto documental com referência a um só número de obra.",
+    "mold-core-cnc-machining": {
+      "title": "Maquinação por CNC de um bloco de macho de molde de grandes dimensões",
+      "sector": "Moldação por injeção — maquinação de macho de molde",
+      "summary": "Desbaste e acabamento de um bloco de macho de molde profundo: desbaste adaptativo sobre o material em bruto, semiacabamento em cinco eixos e cantos polidos prontos para o ajuste.",
+      "scope": "Programação CNC e maquinação do bloco de macho desde o material em bruto até à condição de pronto a ajustar, incluindo o projeto da fixação e o acabamento da superfície da cavidade.",
+      "challenge": "A cavidade é profunda, com paredes inclinadas e raios de canto apertados. Deixar demasiado sobremetal para o acabamento distorceria a parede, e os bordos de estanquidade polidos não podem ser retrabalhados após a têmpera.",
+      "approach": "Construímos a estratégia de trajetórias em função da profundidade e da espessura de parede: desbaste adaptativo com um sobremetal definido, semiacabamento em cinco eixos com um engajamento constante e acabamento com avanço reduzido junto aos bordos de estanquidade. Os datums foram estabelecidos sobre uma referência de cinco faces antes do primeiro corte.",
+      "verification": "Apalpação na máquina entre o desbaste e o acabamento, verificação por CMM das superfícies principais e dos raios de canto, e inspeção de superfície e de ajuste antes de o bloco passar à montagem.",
+      "outcome": "O bloco chegou à montagem com a excentricidade da ferramenta corrigida e registada na folha de fixação; o plano de sobremetal para o acabamento manteve a parede fina estável e os cantos cumpriram os raios do desenho.",
       "specs": [
-        "Molde de 4 cavidades, inserto de arrefecimento impresso, 2 insertos sobressalentes maquinados, 1 dispositivo de ensaio",
-        "Esquema de datums comum a todos os componentes",
-        "Um número de obra, um conjunto documental, relatórios de estado semanais"
+        "Desbaste, semiacabamento em cinco eixos e acabamento a partir de uma única referência de datum",
+        "Apalpação na máquina antes do acabamento, CMM após a maquinação",
+        "Folha de fixação e lista de ferramentas emitidas para encomendas repetidas"
       ]
     }
   }

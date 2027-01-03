@@ -1,93 +1,78 @@
 {
   "items": {
-    "conformal-cooling-insert": {
-      "title": "Insert à refroidissement conforme pour un boîtier de connecteur automobile à parois épaisses",
-      "sector": "Automobile — boîtier de connecteur",
-      "summary": "Un boîtier en PA66-GF30 à parois épaisses refroidi par deux circuits droits percés : cycle de 38 s, retassures visibles sur la face extérieure et gauchissement sur la bride de 92 mm.",
-      "scope": "Remplacer l'insert de noyau conventionnel par un insert conforme imprimé, en conservant la plaque de base du moule et les composants standard existants.",
-      "challenge": "La chaleur était concentrée dans trois bossages et à l'extrémité du noyau. Les canaux percés devaient rester suffisamment éloignés des bossages pour préserver une paroi d'acier suffisante ; ces zones refroidissaient donc en dernier. La pièce était éjectée alors que son noyau était encore chaud, et le gauchissement mesuré 24 h après le moulage.",
-      "approach": "Une analyse thermique a confirmé les trois bossages et l'extrémité du noyau comme points chauds. L'insert de noyau a été redessiné avec un circuit conforme qui suit chaque bossage à distance constante et boucle autour de l'extrémité du noyau. L'insert a été imprimé en acier à outils, détensionné, usiné de finition et ajusté dans la plaque de base inchangée.",
-      "verification": "Essai de débit et de pression du nouveau circuit, contrôle CMM de l'insert, essai avec enregistrement de la température du moule et du cycle, et mesure de la pièce 24 h après moulage.",
-      "outcome": "Le temps de cycle a été réduit d'environ un cinquième à température de pièce égale à l'éjection. Les retassures sur la face extérieure ont disparu et le gauchissement de la bride mesuré sur les échantillons contrôlés reste dans la tolérance du plan.",
+    "printed-conformal-cooling-insert": {
+      "title": "Insert de moule imprimé en 3D avec canaux de refroidissement conformes",
+      "sector": "Moulage par injection — insert à refroidissement conforme",
+      "summary": "Un insert de noyau dont les canaux de refroidissement ne pouvaient pas être percés en lignes droites. L'insert imprimé suit la géométrie de la pièce, et un bloc de validation transparent permet de contrôler le circuit avant l'usinage de l'acier.",
+      "scope": "Insert de noyau imprimé en acier à outil, développé de l'étude de refroidissement jusqu'à l'insert fini ; bloc de validation transparent pour le contrôle de l'écoulement et de l'ajustement.",
+      "challenge": "Le noyau comportait un bossage haut et étroit ainsi que deux nervures latérales. Les canaux percés droits devaient rester trop loin de la surface : le bossage restait chaud, le cycle était long et les pieds de nervures présentaient des retassures.",
+      "approach": "Nous avons construit le modèle thermique autour des points chauds et fait passer le canal par un trajet conforme sinueux autour du bossage et sous les nervures, à une distance de paroi régulière. Le circuit a d'abord été imprimé dans un bloc transparent pour confirmer l'écoulement et le jeu, puis l'insert lui-même a été imprimé en acier à outil, détensionné et usiné de finition.",
+      "verification": "Essai d'écoulement et de pression du circuit imprimé, contrôle MMT de la géométrie de l'insert et de l'épaisseur de paroi, et essai T1 avec enregistrement de la température du moule et du cycle.",
+      "outcome": "Le bossage et les pieds de nervures refroidissent sur le même cycle que le reste de la pièce ; les retassures aux pieds de nervures ont disparu et la classe de cycle s'est améliorée d'environ un cinquième.",
       "specs": [
-        "Plaque de base du moule et composants standard : inchangés",
-        "Insert en acier à outils imprimé, détensionné et fini de manière conventionnelle",
-        "Classe d'effet : temps de cycle −20 %, gauchissement dans la tolérance du plan"
+        "Bloc de validation transparent et insert imprimé en acier à outil",
+        "Canaux suivant les surfaces du bossage et des nervures à distance de paroi constante",
+        "Vérification : essai d'écoulement et de pression, MMT, rapport d'essai T1"
       ]
     },
-    "multi-cavity-injection-mold": {
-      "title": "Moule à canaux chauffants huit empreintes pour un boîtier de diagnostic",
-      "sector": "Médical et diagnostics — boîtier de consommable",
-      "summary": "Un moule huit empreintes à obturateurs pour un boîtier de diagnostic dont la face d'étanchéité devait rester plane et le plan de joint exempt de bavures.",
-      "scope": "Nouveau moule huit empreintes à canaux chauffants, à obturateurs, avec fenêtre de process documentée et rapport dimensionnel pour chaque empreinte.",
-      "challenge": "La face d'étanchéité portait une exigence de planéité de 0.05 mm avec une condition d'absence de bavure au plan de joint. La presse disponible limitait l'encombrement du moule, et les positions d'injection devaient éloigner toute amorce de matière d'une surface visible.",
-      "approach": "Le DFM a signalé trois points : un déficit de dépouille sur une paroi interne, une ligne de soudure traversant la zone d'étanchéité et une position d'injection qui laisserait une trace sur une face esthétique. La pièce et l'implantation des injections ont été ajustées avec le client. Le moule a été réalisé avec des inserts d'empreinte en acier à outils à chaud trempé, une géométrie de plan de joint découpée au fil, un éventage fin et des obturateurs séquentiels.",
-      "verification": "Deux séries d'essais avec étude de la fenêtre de process sur la température matière, la température du moule et la pression de maintien. Douze caractéristiques critiques ont été mesurées sur cinq pièces par empreinte ; planéité et bavures ont été contrôlées sur chaque empreinte.",
-      "outcome": "La fenêtre de process a été documentée et la pièce libérée après le deuxième essai. Le moule est livré avec une fiche de réglage et un rapport de contrôle qui se réfèrent à la même numérotation d'empreintes que celle utilisée sur la presse du client.",
+    "aluminium-3d-printed-bracket": {
+      "title": "Support en aluminium imprimé en LPBF avec nervures optimisées par topologie",
+      "sector": "Équipement industriel — support allégé",
+      "summary": "Un support composé de trois pièces usinées et douze fixations est devenu une seule pièce imprimée en aluminium, avec des nervures organiques et des supports en treillis intégrés.",
+      "scope": "Consolidation de pièces sur une pièce en aluminium obtenue par fusion sur lit de poudre : préparation du plateau d'impression, impression, détensionnement, usinage des interfaces et contrôle.",
+      "challenge": "Le support d'origine était trop lourd et nécessitait douze fixations. L'usinage conventionnel ne permettait pas de réaliser les trajets de nervures courbes, et les faces de montage exigeaient toujours des tolérances serrées de planéité et d'alésage.",
+      "approach": "Nous avons redessiné la disposition des nervures en fonction des chemins de charge et fusionné les trois pièces en une seule géométrie. La pièce a été imprimée en AlSi10Mg avec une stratégie de supports laissant les faces d'étanchéité et de montage usinables. Après impression, les faces ont été usinées, les trous alésés et la pièce détensionnée.",
+      "verification": "Contrôle dimensionnel des interfaces de montage usinées, contrôles de densité et de dureté, contrôle visuel des transitions entre treillis et nervures, et contrôle d'ajustement sur l'ensemble.",
+      "outcome": "Sur l'ensemble, le nombre de pièces est passé de trois éléments et douze fixations à une pièce et quatre fixations. Les interfaces usinées respectent la tolérance du plan et la disposition des nervures maintient la rigidité là où le chemin de charge l'exige.",
       "specs": [
-        "8 empreintes, obturation séquentielle, canaux chauffants",
-        "Inserts d'empreinte en acier à outils à chaud trempé, plan de joint découpé au fil",
-        "12 caractéristiques critiques reportées pour chacune des 8 empreintes"
+        "Fusion sur lit de poudre AlSi10Mg, un support consolidé",
+        "Faces de montage usinées et trous alésés après impression",
+        "Contrôle : rapport MMT, enregistrements de densité et de dureté"
       ]
     },
-    "progressive-stamping-die": {
-      "title": "Outil d'emboutissage progressif pour un blindage de connecteur en inox de 0.4 mm",
-      "sector": "Électrique — blindage de connecteur",
-      "summary": "Un blindage inox à quatre pliages sur une bande de 8 mm : hauteur de bavure, angle de pliage et face visible non marquée devaient être tenus dès la première course.",
-      "scope": "Nouvel outil progressif, du plan de bande à l'approbation de la première pièce, avec liste des pièces d'usure pour la maintenance sur la presse du client.",
-      "challenge": "Bande inox de 0.4 mm avec quatre pliages, dont deux sur un rayon serré, une limite de bavure et une face esthétique ne pouvant montrer aucune marque d'avance ni de bande porteuse. Le retour élastique devait être compensé dans les postes plutôt que corrigé par tâtonnement.",
-      "approach": "La bande a été implantée en huit postes avec un concept de bande porteuse maintenant l'avance du côté non visible. Le pliage a été réparti en postes successifs avec compensation du retour élastique ; poinçons et inserts ont été réalisés en acier rapide de métallurgie des poudres, et l'outil complet a été construit autour des données de presse du client.",
-      "verification": "Première pièce mesurée par rapport au plan, hauteur de bavure contrôlée sur dix pièces, angles de pliage mesurés sur les deux pliages critiques, et essai de 2 000 courses avec photographies de bande.",
-      "outcome": "Un ajustement de poste a été nécessaire après les premières courses ; l'outil a ensuite réalisé l'essai complet de 2 000 courses sans réaffûtage et a été livré avec les premières pièces et une liste de pièces d'usure.",
+    "cnc-machined-aluminium-housing": {
+      "title": "Boîtier en aluminium usiné CNC avec alésages sur cinq faces",
+      "sector": "Équipement industriel — boîtier en aluminium",
+      "summary": "Un boîtier en 6061-T6 avec alésages sur cinq faces, une bride mince et une gorge d'étanchéité, usiné dans la masse en deux montages avec palpage en cours d'usinage.",
+      "scope": "Usinage à partir d'un bloc, palpage en cours d'usinage et contrôle final d'un boîtier soumis à essai hydraulique.",
+      "challenge": "Les alésages et les piquages taraudés se situent sur cinq faces, deux faces de montage doivent rester parallèles, et la bride mince pouvait se déformer au serrage. La série allait d'une pièce à vingt.",
+      "approach": "Un montage en queue d'aronde a donné accès à cinq faces lors du premier montage ; le second montage a fini l'alésage principal et la gorge d'étanchéité. Le palpage dans la machine a établi la référence et contrôlé la bride avant les passes de finition, et un serrage léger a maintenu la paroi mince stable.",
+      "verification": "Rapport MMT sur les positions d'alésage, les faces parallèles et la gorge d'étanchéité ; contrôle de l'état de surface sur la face d'étanchéité ; essai hydraulique de la pièce finie.",
+      "outcome": "La première pièce a été validée après une correction de décalage d'outil. Le plan en deux montages a supprimé une troisième manutention, et la série a été livrée avec des rapports de contrôle par pièce.",
       "specs": [
-        "Bande inox de 0.4 mm, 8 postes, bande porteuse du côté non visible",
-        "Hauteur de bavure et angle de pliage reportés sur les premières pièces",
-        "Poinçons et inserts en acier rapide PM"
+        "Bloc 6061-T6, deux montages sur usinage 5 axes",
+        "Faces parallèles et positions d'alésage rapportées par MMT",
+        "Essai hydraulique et contrôle de l'état de surface sur la face d'étanchéité"
       ]
     },
-    "five-axis-cnc-housing": {
-      "title": "Boîtier de collecteur usiné 5 axes avec quatorze canaux croisés",
-      "sector": "Équipement industriel — fluidique",
-      "summary": "Un boîtier de collecteur en 6061-T6 avec canaux internes en intersection, une exigence de position vraie sur l'implantation des orifices et une face d'étanchéité devant tenir la pression.",
-      "scope": "Usinage de 1 à 25 pièces dans la masse, avec rapport CMM et essai d'étanchéité sur chaque pièce.",
-      "challenge": "Poches profondes avec un rapport profondeur/largeur de 5:1, quatorze canaux en intersection nécessitant un ébavurage, une exigence de position vraie sur l'implantation des orifices et une face d'étanchéité à 0.02 mm de planéité. La taille de lot ne justifiait pas de montages dédiés.",
-      "approach": "Le plan de process a retenu deux montages sur une machine 5 axes : un montage en queue d'aronde donnant accès à cinq faces, puis une opération intérieure pour les portées d'étanchéité. Les canaux en intersection ont été ébavurés avec un outillage à longue portée et contrôlés à l'endoscope avant la deuxième opération.",
-      "verification": "Rapport CMM sur l'implantation des orifices, la profondeur des poches et les faces d'étanchéité ; rugosité contrôlée sur la face d'étanchéité ; essai d'étanchéité à 6 bar pendant trois minutes sur chaque pièce.",
-      "outcome": "La première pièce a été approuvée après une correction de la routine d'ébavurage. Le plan en deux montages a supprimé un troisième montage, et le lot a été expédié avec un rapport CMM par pièce et le certificat matière.",
+    "stamping-die-set": {
+      "title": "Outil d'emboutissage de précision pour une pièce en tôle poinçonnée",
+      "sector": "Électrique — pièce en tôle poinçonnée",
+      "summary": "Un outil d'emboutissage avec inserts trempés, quatre colonnes de guidage et poinçons remplaçables : de l'implantation de bande à l'approbation de la première pièce, avec mesure de la hauteur de bavure sur le bord coupé.",
+      "scope": "Nouvel outil d'emboutissage basé sur l'implantation de bande, les données de presse et le plan de la pièce du client : conception de l'outil, usinage, traitement thermique, assemblage et essais.",
+      "challenge": "La pièce était un support mince avec une rangée de trous rapprochés et une patte pliée. La hauteur de bavure, la position des trous et une face esthétique visible devaient être tenues sur de longues séries, et l'outil devait s'adapter à la fenêtre de presse existante du client.",
+      "approach": "Nous avons d'abord vérifié l'implantation de bande et la séquence des postes, isolé l'étape de formage sensible sur un poste distinct, et utilisé des inserts trempés et des poinçons remplaçables pour les postes à forte usure. L'outil a été construit autour de la table de presse du client et calé avec un jeu de coupe parallèle.",
+      "verification": "Rapport dimensionnel de la première pièce, hauteur de bavure mesurée sur dix pièces, photographies de bande et essai de courte durée avant expédition.",
+      "outcome": "La première pièce a respecté la position des trous et les limites de bavure après un réglage de poste. L'outil est livré avec une liste de pièces d'usure et les poinçons enregistrés par poste, afin que les pièces de maintenance puissent être recommandées par numéro.",
       "specs": [
-        "Masse 6061-T6, deux montages en usinage 5 axes",
-        "Implantation des orifices et face d'étanchéité reportées par CMM",
-        "Essai d'étanchéité 6 bar / 3 min sur chaque pièce"
+        "Inserts trempés, poinçons remplaçables, quatre colonnes de guidage",
+        "Implantation de bande et séquence de formage revues avec le client",
+        "Rapport de première pièce, mesures de hauteur de bavure et photographies de bande"
       ]
     },
-    "metal-printed-insert": {
-      "title": "Insert de noyau imprimé en métal pour un noyau étroit entre nervures profondes",
-      "sector": "Électronique grand public — châssis structurel",
-      "summary": "Un noyau de 3.2 mm de large entre quatre nervures profondes ne pouvait pas être refroidi par perçage. Imprimer l'insert a permis de faire passer les canaux près de la surface de l'empreinte et le long des nervures.",
-      "scope": "Insert de noyau imprimé dans un moule hybride : géométrie de refroidissement imprimée, plaque de base et composants standard conventionnels.",
-      "challenge": "Le noyau mesurait 3.2 mm de large et 28 mm de haut, avec des nervures des deux côtés. Une chicane conventionnelle laissait les racines de nervures trop chaudes, provoquant des collages à l'éjection, alors qu'un perçage plus proche de la surface aurait laissé trop peu d'acier dans le noyau.",
-      "approach": "Deux canaux conformes parallèles ont été tracés sur la hauteur des nervures, maintenus à distance constante de la surface de l'empreinte avec une paroi définie entre eux. L'insert a été imprimé en acier à outils 1.2709, détensionné et usiné de finition pour s'ajuster à la plaque de base existante.",
-      "verification": "Essai en pression des deux circuits, contrôle en coupe du premier insert pour documenter l'épaisseur de paroi, vérification CMM de la géométrie de l'insert et essai comparatif par rapport au cycle précédent.",
-      "outcome": "Le collage aux racines de nervures a été résolu et la classe de cycle améliorée d'environ un quart. Le rapport de coupe a documenté l'épaisseur de paroi obtenue entre canal et empreinte, que le client a classée avec la documentation de l'outil.",
+    "mold-core-cnc-machining": {
+      "title": "Usinage CNC d'un grand bloc de noyau de moule",
+      "sector": "Moulage par injection — usinage de noyau de moule",
+      "summary": "Ébauche et finition d'un bloc de noyau de moule profond : ébauche adaptative sur la matière, semi-finition 5 axes et coins polis prêts pour l'ajustage.",
+      "scope": "Programmation et usinage CNC du bloc de noyau, de la matière brute à l'état prêt à l'ajustage, y compris la conception des montages et la finition de la surface d'empreinte.",
+      "challenge": "L'empreinte est profonde avec des parois raides et des rayons de coin serrés. Trop de matière laissée en finition aurait déformé la paroi, et les arêtes d'étanchéité polies ne peuvent pas être reprises après trempe.",
+      "approach": "Nous avons construit la stratégie de trajectoire en fonction de la profondeur et de l'épaisseur de paroi : ébauche adaptative avec une surépaisseur d'usinage définie, semi-finition 5 axes à engagement constant, et finition à avance réduite près des arêtes d'étanchéité. Les datums ont été établis sur une référence cinq faces avant la première coupe.",
+      "verification": "Palpage dans la machine entre l'ébauche et la finition, contrôle MMT des surfaces principales et des rayons de coin, et contrôle de l'état de surface et de l'ajustement avant transfert du bloc à l'assemblage.",
+      "outcome": "Le bloc est arrivé à l'assemblage avec le défaut de battement d'outil corrigé et consigné sur la fiche de mise en train ; le plan de surépaisseurs de finition a maintenu la paroi mince stable et les coins ont atteint les rayons du plan.",
       "specs": [
-        "Noyau de 3.2 mm de large, 28 mm de haut, nervures des deux côtés",
-        "Deux canaux conformes parallèles suivant la hauteur des nervures",
-        "Acier à outils 1.2709, détensionné, fini de manière conventionnelle"
-      ]
-    },
-    "integrated-tooling-program": {
-      "title": "Programme d'outillage intégré : moule, insert imprimé, inserts de rechange et montage d'essai",
-      "sector": "Automobile et industrie — programme multi-pièces",
-      "summary": "Un programme réunissant un moule quatre empreintes, un insert de refroidissement imprimé, des inserts de rechange usinés et un montage d'essai — le tout nécessaire la même semaine dans une fenêtre de presse fixe.",
-      "scope": "Production coordonnée d'outillages et de composants sous un seul numéro d'affaire et un seul jeu de documents.",
-      "challenge": "La fenêtre de presse du client était fixe et ne pouvait pas être décalée. Outillage, insert imprimé, inserts de rechange et montage d'essai devaient arriver ensemble, et l'équipe de validation du client exigeait une documentation dans son propre format.",
-      "approach": "Une seule fiche de gamme pour tout le programme. Les inserts imprimés ont été planifiés avant la plaque de base afin de ne pas se trouver sur le chemin critique ; les inserts de rechange ont été usinés selon le même schéma de références ; le montage a été modélisé à partir des mêmes données 3D. Des rapports d'avancement hebdomadaires avec photographies ont tenu les ingénieurs du client informés.",
-      "verification": "Rapports de contrôle par pièce, un essai pour chaque empreinte et des points de validation convenus à l'avance : DFM, conception, première pièce et photographies d'expédition.",
-      "outcome": "Tous les éléments ont atteint l'essai la même semaine et la fenêtre de presse a été respectée. Le client a reçu un seul dossier documentaire référencé à un numéro d'affaire unique.",
-      "specs": [
-        "Moule 4 empreintes, insert de refroidissement imprimé, 2 inserts de rechange usinés, 1 montage d'essai",
-        "Schéma de références commun à tous les composants",
-        "Un numéro d'affaire, un jeu de documents, rapports d'avancement hebdomadaires"
+        "Ébauche, semi-finition 5 axes et finition à partir d'une seule référence",
+        "Palpage dans la machine avant finition, MMT après usinage",
+        "Fiche de mise en train et liste d'outils émises pour les commandes répétées"
       ]
     }
   }
