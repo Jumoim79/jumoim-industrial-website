@@ -1,0 +1,9 @@
+﻿# Vercel 部署忽略清单（UBMP 2027-01-03 加入：只上传运行时需要的源码/资源）
+_archive
+_quarantine
+deploy
+docs
+out
+*.zip
+README*.md
+AGENTS.md
